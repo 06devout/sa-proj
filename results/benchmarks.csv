@@ -1,21 +1,27 @@
 case,origin,expected,actual,symbolic_seconds,random_found,random_runs,replay_verified
-leap_century_mutant,CPython-derived mutant,different,different,0.085872,3,3,True
-leap_refactor,CPython-derived refactor,equivalent,equivalent,0.004572,0,3,
-leapdays_off_by_one,CPython-derived mutant,different,different,0.084322,3,3,True
-leapdays_refactor,CPython-derived refactor,equivalent,equivalent,0.003339,0,3,
-days_century_sign,CPython-derived mutant,different,different,0.08567,3,3,True
-days_refactor,CPython-derived refactor,equivalent,equivalent,0.004024,0,3,
-compare_equal_mutant,CPython-derived mutant,different,different,0.084331,0,3,True
-compare_refactor,CPython-derived refactor,equivalent,equivalent,0.002526,0,3,
-rare_boundary,synthetic,different,different,0.087931,0,3,True
-discount_boundary,synthetic,different,different,0.100219,0,3,True
-overlapping_priority,synthetic,different,different,0.083935,3,3,True
-exception_type,synthetic,different,different,0.083351,3,3,True
-clamp_refactor,synthetic,equivalent,equivalent,0.002309,0,3,
-signed_division,synthetic,different,different,0.082303,3,3,True
-loop_refactor,synthetic,equivalent,equivalent,0.016806,0,3,
-loop_mutant,synthetic,different,different,0.096405,3,3,True
-loop_unbounded,synthetic,incomplete,incomplete,0.007177,0,0,
-nonlinear_rejected,synthetic,unsupported,unsupported,0.000677,0,0,
-helper_refactor,synthetic,equivalent,equivalent,0.00192,0,3,
-helper_mutant,synthetic,different,different,0.083744,3,3,True
+leap_century_mutant,CPython-derived mutant,different,different,0.088256,3,3,True
+leap_refactor,CPython-derived refactor,equivalent,equivalent,0.005571,0,3,
+leapdays_off_by_one,CPython-derived mutant,different,different,0.109184,3,3,True
+leapdays_refactor,CPython-derived refactor,equivalent,equivalent,0.00334,0,3,
+days_century_sign,CPython-derived mutant,different,different,0.090066,3,3,True
+days_refactor,CPython-derived refactor,equivalent,equivalent,0.004391,0,3,
+compare_equal_mutant,CPython-derived mutant,different,different,0.089628,0,3,True
+compare_refactor,CPython-derived refactor,equivalent,equivalent,0.002695,0,3,
+rare_boundary,synthetic,different,different,0.087025,0,3,True
+discount_boundary,synthetic,different,different,0.090661,0,3,True
+overlapping_priority,synthetic,different,different,0.087866,3,3,True
+exception_type,synthetic,different,different,0.085058,3,3,True
+clamp_refactor,synthetic,equivalent,equivalent,0.002914,0,3,
+signed_division,synthetic,different,different,0.08615,3,3,True
+loop_refactor,synthetic,equivalent,equivalent,0.006332,0,3,
+loop_mutant,synthetic,different,different,0.095962,3,3,True
+loop_unbounded,synthetic,equivalent,equivalent,0.007449,0,3,
+while_unbounded,synthetic,equivalent,equivalent,0.005216,0,3,
+while_stride_two,synthetic,equivalent,equivalent,0.00375,0,3,
+negative_range_unbounded,synthetic,equivalent,equivalent,0.004461,0,3,
+loop_dependent_fallback,synthetic,incomplete,incomplete,0.008811,0,0,
+sum_unbounded_refactor,synthetic,equivalent,equivalent,0.008804,0,3,
+sum_unbounded_mutant,synthetic,different,different,0.092847,3,3,True
+nonlinear_rejected,synthetic,unsupported,unsupported,0.000947,0,0,
+helper_refactor,synthetic,equivalent,equivalent,0.001866,0,3,
+helper_mutant,synthetic,different,different,0.086405,3,3,True

@@ -284,12 +284,108 @@
     "bounds": {
       "n": [
         0,
-        1000000
+        1000
+      ]
+    },
+    "expected": "equivalent",
+    "origin": "synthetic",
+    "loop_bound": 0
+  },
+  {
+    "name": "while_unbounded",
+    "old": "cases/while_unbounded/old.py",
+    "new": "cases/while_unbounded/new.py",
+    "function": "f",
+    "assume": "True",
+    "bounds": {
+      "n": [
+        -1000,
+        1000
+      ]
+    },
+    "expected": "equivalent",
+    "origin": "synthetic",
+    "loop_bound": 0
+  },
+  {
+    "name": "while_stride_two",
+    "old": "cases/while_stride_two/old.py",
+    "new": "cases/while_stride_two/new.py",
+    "function": "f",
+    "assume": "True",
+    "bounds": {
+      "n": [
+        -1000,
+        1000
+      ]
+    },
+    "expected": "equivalent",
+    "origin": "synthetic",
+    "loop_bound": 0
+  },
+  {
+    "name": "negative_range_unbounded",
+    "old": "cases/negative_range_unbounded/old.py",
+    "new": "cases/negative_range_unbounded/new.py",
+    "function": "f",
+    "assume": "True",
+    "bounds": {
+      "n": [
+        -1000,
+        1000
+      ]
+    },
+    "expected": "equivalent",
+    "origin": "synthetic",
+    "loop_bound": 0
+  },
+  {
+    "name": "loop_dependent_fallback",
+    "old": "cases/loop_dependent_fallback/old.py",
+    "new": "cases/loop_dependent_fallback/new.py",
+    "function": "f",
+    "assume": "n >= 0",
+    "bounds": {
+      "n": [
+        0,
+        1000
       ]
     },
     "expected": "incomplete",
     "origin": "synthetic",
     "loop_bound": 4
+  },
+  {
+    "name": "sum_unbounded_refactor",
+    "old": "cases/sum_unbounded_refactor/old.py",
+    "new": "cases/sum_unbounded_refactor/new.py",
+    "function": "f",
+    "assume": "True",
+    "bounds": {
+      "n": [
+        -1000,
+        1000
+      ]
+    },
+    "expected": "equivalent",
+    "origin": "synthetic",
+    "loop_bound": 0
+  },
+  {
+    "name": "sum_unbounded_mutant",
+    "old": "cases/sum_unbounded_mutant/old.py",
+    "new": "cases/sum_unbounded_mutant/new.py",
+    "function": "f",
+    "assume": "True",
+    "bounds": {
+      "n": [
+        -1000,
+        1000
+      ]
+    },
+    "expected": "different",
+    "origin": "synthetic",
+    "loop_bound": 0
   },
   {
     "name": "nonlinear_rejected",

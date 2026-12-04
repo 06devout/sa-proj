@@ -9,6 +9,7 @@
 | 局部赋值和状态合并 | `Executor.merge_states` | 开关交叉验证、分支消融 |
 | SMT 剪枝与增量求解 | `Executor.feasible`、路径对查询 | 不可行条件消融、UNKNOWN 故障注入 |
 | 过程间摘要与缓存 | `Executor.call` | 嵌套调用、零参数、缓存命中测试与消融 |
+| 归纳循环摘要 | `analyzer/loops.py` | 无界计数与求和、正负步长、五项义务、错误候选拒绝与 SMT-LIB 重查 |
 | 有界循环与覆盖完整性 | `Executor.loop`、覆盖查询 | 恰好达到上限、未完成、无限循环、嵌套循环 |
 | 正负 range、break/continue | `Executor.loop/block` | 独立 Python 结果核对 |
 | 整数除法和取模 | `Executor.expression` | 负整数穷举、CPython 日历案例 |
@@ -17,7 +18,7 @@
 | 可独立运行的反例测试 | `export_test` | 生成后运行、已有文件保留测试 |
 | 资源限制与未完成状态 | `Options`、API 状态分类 | 状态/路径对预算、循环上限、求解与复核超时 |
 | 真实来源评估 | `benchmarks/` | 4 个固定上游函数、哈希和函数体 AST 核对 |
-| 对照与消融实验 | `scripts/run_benchmarks.py` | 20 案例、15 消融运行、同预算随机基线 |
+| 对照与消融实验 | `scripts/run_benchmarks.py` | 26 案例、17 消融运行、同预算随机基线 |
 | 人类可读报告 | `REPORT.md` | 覆盖算法、语义、证据、结果和局限 |
 | 一键复现 | `scripts/verify.py` | `results/verification.json` |
 | CI 配置 | `.github/workflows/ci.yml` | 本地同命令已执行；远程尚待仓库推送后执行 |
@@ -31,3 +32,7 @@
 ## 验证边界
 
 本地记录来自 Python 3.9.6 和 Z3 4.13.4。未在本机执行 GitHub Actions 的 Ubuntu/Python 3.12 环境。源码子集、等价观察定义和完整性条件详见 README 与报告。该核对覆盖当前实现声明的功能，未来扩展语义时需同步扩展验证。
+
+## 无界循环验证
+
+`analyzer/loops.py` 的归纳摘要专门验证包含 24 组常量累加配置与 8 组等差累加配置，每组核对 11 个 CPython 输入。无界案例在展开次数 0 时检查摘要有效性，关闭摘要时检查 incomplete 状态。故意注入错误的迭代次数，检查候选被拒绝。每项已接受证书的五项 SMT-LIB 查询均可独立重查；评估证书的实际重查数量见 `rechecked_loop_obligations`。

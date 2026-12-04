@@ -34,6 +34,24 @@ test_unknown_during_difference_search (test_engine.EngineTests) ... ok
 test_unsupported_in_dead_branch (test_engine.EngineTests) ... ok
 test_zero_argument_helper (test_engine.EngineTests) ... ok
 test_zero_iteration_target_is_undefined (test_engine.EngineTests) ... ok
+test_arithmetic_progression_sum_is_unbounded (test_loops.LoopSummaryTests) ... ok
+test_bad_inferred_trip_count_is_rejected (test_loops.LoopSummaryTests) ... ok
+test_difference_is_replayed (test_loops.LoopSummaryTests) ... ok
+test_helper_summary_includes_loop_proof (test_loops.LoopSummaryTests) ... ok
+test_inclusive_and_reverse_guards (test_loops.LoopSummaryTests) ... ok
+test_invariant_symbolic_increment (test_loops.LoopSummaryTests) ... ok
+test_negative_range_and_target_overwrite (test_loops.LoopSummaryTests) ... ok
+test_nontranslation_and_nonterminating_fall_back (test_loops.LoopSummaryTests) ... ok
+test_partial_helpers_in_loop_headers_use_coverage_fallback (test_loops.LoopSummaryTests) ... ok
+test_progression_sums_against_python (test_loops.LoopSummaryTests) ... ok
+test_proof_queries_are_independently_replayable (test_loops.LoopSummaryTests) ... ok
+test_range_endpoints_are_snapshots (test_loops.LoopSummaryTests) ... ok
+test_range_target_type_is_overwritten_before_body (test_loops.LoopSummaryTests) ... ok
+test_small_domain_independent_oracle (test_loops.LoopSummaryTests) ... ok
+test_total_builtin_in_header_preserves_bounded_semantics (test_loops.LoopSummaryTests) ... ok
+test_unbounded_for_translation (test_loops.LoopSummaryTests) ... ok
+test_unbounded_while_translation (test_loops.LoopSummaryTests) ... ok
+test_uninitialized_range_target_is_preserved (test_loops.LoopSummaryTests) ... ok
 test_assignment (test_semdiff.ComparisonTests) ... ok
 test_boolean (test_semdiff.ComparisonTests) ... ok
 test_boundary (test_semdiff.ComparisonTests) ... ok
@@ -45,6 +63,6 @@ test_refactoring (test_semdiff.ComparisonTests) ... ok
 test_rejections (test_semdiff.ComparisonTests) ... ok
 
 ----------------------------------------------------------------------
-Ran 45 tests in 13.622s
+Ran 63 tests in 16.583s
 
 OK

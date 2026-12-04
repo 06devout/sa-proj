@@ -51,7 +51,9 @@
         "pruned": 0,
         "merged": 0,
         "summary_builds": 0,
-        "summary_hits": 0
+        "summary_hits": 0,
+        "loop_summaries": 0,
+        "loop_proof_checks": 0
       },
       {
         "states": 3,
@@ -59,9 +61,15 @@
         "pruned": 0,
         "merged": 0,
         "summary_builds": 0,
-        "summary_hits": 0
+        "summary_hits": 0,
+        "loop_summaries": 0,
+        "loop_proof_checks": 0
       }
     ],
-    "elapsed_seconds": 0.086875
+    "loop_proofs": [
+      [],
+      []
+    ],
+    "elapsed_seconds": 0.094024
   }
 }

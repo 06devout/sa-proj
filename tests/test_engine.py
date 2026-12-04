@@ -20,6 +20,7 @@ class EngineTests(unittest.TestCase):
         a, b = self.root / 'old.py', self.root / 'new.py'
         a.write_text(before)
         b.write_text(before if after is None else after)
+        kwargs.setdefault('accelerate', False)
         return compare(a, b, 'f', **kwargs)
 
     def test_helpers_and_cache(self):

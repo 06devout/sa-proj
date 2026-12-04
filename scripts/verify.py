@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / 'scripts'))
 from run_benchmarks import run
+import z3
 
 
 def main():
@@ -33,6 +34,16 @@ def main():
     if not result.wasSuccessful():
         return 1
     data = run(output)
+    checked_obligations = 0
+    for case in data['cases']:
+        for version in case['symbolic']['stats']['loop_proofs']:
+            for proof in version:
+                for query in proof['smt2'].values():
+                    solver = z3.Solver()
+                    solver.set(timeout=5000)
+                    solver.add(z3.parse_smt2_string(query))
+                    assert solver.check() == z3.unsat, proof
+                    checked_obligations += 1
     # Exercise the real CLI and generated standalone regression artifact end to end.
     import tempfile
     with tempfile.TemporaryDirectory() as directory:
@@ -47,11 +58,25 @@ def main():
         (output / 'demo.json').write_text(json.dumps(demo, indent=2) + '\n')
         process = subprocess.run([sys.executable, str(generated)], capture_output=True, text=True)
         assert process.returncode == 0, process.stderr
+    loop_demo = {}
+    for mode, flags, expected in [('inductive', [], 0), ('bounded_only', ['--no-accelerate'], 2)]:
+        command = [sys.executable, str(ROOT / 'semdiff.py'), str(ROOT / 'examples/loop_before.py'),
+                   str(ROOT / 'examples/loop_after.py'), '--function', 'sum_indices',
+                   '--assume', 'n >= 0', '--loop-bound', '0'] + flags
+        process = subprocess.run(command, capture_output=True, text=True)
+        assert process.returncode == expected, process.stderr
+        loop_demo[mode] = json.loads(process.stdout)
+    assert loop_demo['inductive']['status'] == 'equivalent'
+    assert loop_demo['bounded_only']['status'] == 'incomplete'
+    (output / 'loop_demo.json').write_text(json.dumps(loop_demo, indent=2) + '\n')
     summary = {'passed': True, 'python': platform.python_version(), 'unit_tests': result.testsRun,
                'benchmark_cases': len(data['cases']), 'ablation_runs': len(data['ablations']),
                'exhaustive_generated_pairs': 80, 'exhaustive_inputs_per_generated_pair': 81,
                'optimization_modes_per_generated_pair': 2,
-               'standalone_counterexample_test': 'passed',
+               'loop_oracle_configurations': 24, 'loop_oracle_inputs_per_configuration': 11,
+               'progression_oracle_configurations': 8, 'progression_oracle_inputs_per_configuration': 11,
+               'rechecked_loop_obligations': checked_obligations,
+               'standalone_counterexample_test': 'passed', 'unbounded_loop_cli': 'passed',
                'elapsed_seconds': round(time.perf_counter() - started, 3)}
     (output / 'verification.json').write_text(json.dumps(summary, indent=2) + '\n')
     print(json.dumps(summary, indent=2))

@@ -24,6 +24,7 @@ class Options:
     prune: bool = True
     merge: bool = True
     summaries: bool = True
+    accelerate: bool = True
 
     def validate(self):
         if self.timeout <= 0 or self.loop_bound < 0 or self.max_states <= 0 or self.max_pairs <= 0:
@@ -151,8 +152,10 @@ class Executor:
         self.solver.set(timeout=options.timeout)
         self.solver.add(domain)
         self.stats = {'states': 0, 'solver_checks': 0, 'pruned': 0, 'merged': 0,
-                      'summary_builds': 0, 'summary_hits': 0}
+                      'summary_builds': 0, 'summary_hits': 0,
+                      'loop_summaries': 0, 'loop_proof_checks': 0}
         self.cache = {}
+        self.loop_proofs = []
         self.truncated = []
         self.pending_truncations = []
         self.assumptions_only = False
@@ -392,6 +395,13 @@ class Executor:
     def loop(self, node, initial, outcomes):
         if node.orelse:
             fail(node, 'loop else clauses are unsupported')
+        if self.options.accelerate:
+            from .loops import summarize
+            summary = summarize(self, node, initial)
+            if summary is not None:
+                self.stats['loop_summaries'] += 1
+                self.loop_proofs.append(summary.certificate)
+                return summary.states
         range_values = None
         if isinstance(node, ast.For):
             call = node.iter

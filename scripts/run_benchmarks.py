@@ -91,6 +91,16 @@ def ablations():
                 assert result['status'] == 'equivalent', (name, mode, result)
                 stats = result['stats']['versions'][0]
                 rows.append({'fixture': name, 'mode': mode, 'seconds': result['stats']['elapsed_seconds'], **stats})
+    source = 'def f(n: int):\n i = 0\n total = 0\n while i < n:\n  total += 3\n  i += 1\n return total'
+    with tempfile.TemporaryDirectory() as directory:
+        path = Path(directory) / 'loop.py'
+        path.write_text(source)
+        for mode, config in [('all', {}), ('no_accelerate', {'accelerate': False})]:
+            result = compare(path, path, 'f', assume='n >= 0', loop_bound=0, **config)
+            expected = 'equivalent' if mode == 'all' else 'incomplete'
+            assert result['status'] == expected, result
+            rows.append({'fixture': 'unbounded_loop', 'mode': mode, 'seconds': result['stats']['elapsed_seconds'],
+                         **result['stats']['versions'][0], 'status': result['status']})
     return rows
 
 
@@ -127,10 +137,10 @@ def run(output, repeats=3):
         result = row['symbolic']
         random_result = f"{sum(r['found'] for r in row['random'])}/{len(row['random'])}" if row['random'] else '未比较'
         lines.append(f"| {row['name']} | {result['status']} | {result['stats']['elapsed_seconds']:.4f} | {random_result} |")
-    lines.extend(['', '## 优化消融', '', '每个配置比较相同函数的两个副本，全部结论应为 equivalent。状态数、检查数等统计只展示旧版执行器，秒数包含两版及最终比较。', '',
-                  '| 场景 | 配置 | 状态 | SMT 检查 | 合并 | 摘要构建 | 摘要命中 | 秒 |', '|---|---|---:|---:|---:|---:|---:|---:|'])
+    lines.extend(['', '## 优化消融', '', '每个配置比较相同函数的两个副本。无界循环关闭摘要时返回 incomplete，其余均为 equivalent。状态数、检查数等统计只展示旧版执行器，秒数包含两版及最终比较。', '',
+                  '| 场景 | 配置 | 状态 | SMT 检查 | 合并 | 摘要构建 | 摘要命中 | 循环摘要 | 结果 | 秒 |', '|---|---|---:|---:|---:|---:|---:|---:|---|---:|'])
     for row in ablation_rows:
-        lines.append(f"| {row['fixture']} | {row['mode']} | {row['states']} | {row['solver_checks']} | {row['merged']} | {row['summary_builds']} | {row['summary_hits']} | {row['seconds']:.4f} |")
+        lines.append(f"| {row['fixture']} | {row['mode']} | {row['states']} | {row['solver_checks']} | {row['merged']} | {row['summary_builds']} | {row['summary_hits']} | {row['loop_summaries']} | {row.get('status', 'equivalent')} | {row['seconds']:.4f} |")
     (output / 'RESULTS.md').write_text('\n'.join(lines) + '\n')
     return data
 

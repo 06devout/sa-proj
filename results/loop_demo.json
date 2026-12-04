@@ -1,0 +1,136 @@
+{
+  "inductive": {
+    "status": "equivalent",
+    "scope": "all inputs satisfying the constraint",
+    "paths": [
+      1,
+      2
+    ],
+    "stats": {
+      "pair_checks": 1,
+      "pairs_considered": 2,
+      "versions": [
+        {
+          "states": 8,
+          "solver_checks": 8,
+          "pruned": 0,
+          "merged": 0,
+          "summary_builds": 0,
+          "summary_hits": 0,
+          "loop_summaries": 1,
+          "loop_proof_checks": 5
+        },
+        {
+          "states": 7,
+          "solver_checks": 7,
+          "pruned": 0,
+          "merged": 0,
+          "summary_builds": 0,
+          "summary_hits": 0,
+          "loop_summaries": 1,
+          "loop_proof_checks": 5
+        }
+      ],
+      "loop_proofs": [
+        [
+          {
+            "line": 4,
+            "kind": "While",
+            "method": "inductive_affine",
+            "counter": "i",
+            "step": 1,
+            "iterations": "If(n <= 0, 0, n)",
+            "invariant": {
+              "total": "(iteration!4*(-1 + iteration!4))/2",
+              "i": "iteration!4"
+            },
+            "obligations": {
+              "initialization": "proved",
+              "preservation": "proved",
+              "guard_before_exit": "proved",
+              "exit": "proved",
+              "termination": "proved"
+            },
+            "ranking_function": "iterations - iteration",
+            "smt2": {
+              "initialization": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (<= 0 n)))\n(assert\n true)\n(assert\n (let (($x47 (= 0 0)))\n(let (($x48 (and $x47 $x47)))\n(not $x48))))\n(check-sat)\n",
+              "preservation": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!4 () Int)\n(assert\n (and (<= 0 n)))\n(assert\n true)\n(assert\n (let ((?x61 (div (* iteration!4 (+ 1 iteration!4)) 2)))\n(let ((?x56 (div (* iteration!4 (+ (- 1) iteration!4)) 2)))\n(let ((?x43 (+ ?x56 iteration!4)))\n(let (($x49 (and (= (+ iteration!4 1) (+ 1 iteration!4)) (= ?x43 ?x61))))\n(let (($x53 (>= iteration!4 0)))\n(let (($x51 (and $x53 (< iteration!4 (ite (<= n 0) 0 n)))))\n(let (($x52 (=> $x51 $x49)))\n(not $x52)))))))))\n(check-sat)\n",
+              "guard_before_exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!4 () Int)\n(assert\n (and (<= 0 n)))\n(assert\n true)\n(assert\n (let (($x53 (>= iteration!4 0)))\n(let (($x51 (and $x53 (< iteration!4 (ite (<= n 0) 0 n)))))\n(let (($x62 (=> $x51 (and (< iteration!4 n)))))\n(not $x62)))))\n(check-sat)\n",
+              "exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (<= 0 n)))\n(assert\n true)\n(assert\n (let (($x74 (not (and (< (ite (<= n 0) 0 n) n)))))\n(not $x74)))\n(check-sat)\n",
+              "termination": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (<= 0 n)))\n(assert\n true)\n(assert\n (let (($x45 (<= n 0)))\n(let ((?x50 (ite $x45 0 n)))\n(let (($x75 (>= ?x50 0)))\n(not $x75)))))\n(check-sat)\n"
+            }
+          }
+        ],
+        [
+          {
+            "line": 3,
+            "kind": "For",
+            "method": "inductive_affine",
+            "counter": "index",
+            "step": 1,
+            "iterations": "If(n <= 0, 0, n)",
+            "invariant": {
+              "total": "(iteration!8*(-1 + iteration!8))/2"
+            },
+            "obligations": {
+              "initialization": "proved",
+              "preservation": "proved",
+              "guard_before_exit": "proved",
+              "exit": "proved",
+              "termination": "proved"
+            },
+            "ranking_function": "iterations - iteration",
+            "smt2": {
+              "initialization": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (<= 0 n)))\n(assert\n true)\n(assert\n (let (($x41 (and (= 0 0))))\n(not $x41)))\n(check-sat)\n",
+              "preservation": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!8 () Int)\n(assert\n (and (<= 0 n)))\n(assert\n true)\n(assert\n (let ((?x59 (div (* iteration!8 (+ 1 iteration!8)) 2)))\n(let ((?x43 (+ 0 (* iteration!8 1))))\n(let ((?x63 (div (* iteration!8 (+ (- 1) iteration!8)) 2)))\n(let ((?x34 (+ ?x63 ?x43)))\n(let (($x61 (and (= ?x34 ?x59))))\n(let (($x49 (>= iteration!8 0)))\n(let (($x55 (and $x49 (< iteration!8 (ite (<= n 0) 0 n)))))\n(let (($x40 (=> $x55 $x61)))\n(not $x40))))))))))\n(check-sat)\n",
+              "guard_before_exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!8 () Int)\n(assert\n (and (<= 0 n)))\n(assert\n true)\n(assert\n (let (($x49 (>= iteration!8 0)))\n(let (($x55 (and $x49 (< iteration!8 (ite (<= n 0) 0 n)))))\n(let (($x64 (=> $x55 (< (+ 0 (* iteration!8 1)) n))))\n(not $x64)))))\n(check-sat)\n",
+              "exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (<= 0 n)))\n(assert\n true)\n(assert\n (let (($x52 (not (< (+ 0 (* (ite (<= n 0) 0 n) 1)) n))))\n(not $x52)))\n(check-sat)\n",
+              "termination": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (<= 0 n)))\n(assert\n true)\n(assert\n (let (($x45 (<= n 0)))\n(let ((?x50 (ite $x45 0 n)))\n(let (($x47 (>= ?x50 0)))\n(not $x47)))))\n(check-sat)\n"
+            }
+          }
+        ]
+      ],
+      "elapsed_seconds": 0.013399
+    }
+  },
+  "bounded_only": {
+    "status": "incomplete",
+    "reason": "Loop bound reached or helper coverage unresolved",
+    "loop_bound": 0,
+    "paths": [
+      1,
+      1
+    ],
+    "stats": {
+      "pair_checks": 0,
+      "pairs_considered": 1,
+      "versions": [
+        {
+          "states": 4,
+          "solver_checks": 6,
+          "pruned": 0,
+          "merged": 0,
+          "summary_builds": 0,
+          "summary_hits": 0,
+          "loop_summaries": 0,
+          "loop_proof_checks": 0
+        },
+        {
+          "states": 3,
+          "solver_checks": 5,
+          "pruned": 0,
+          "merged": 0,
+          "summary_builds": 0,
+          "summary_hits": 0,
+          "loop_summaries": 0,
+          "loop_proof_checks": 0
+        }
+      ],
+      "loop_proofs": [
+        [],
+        []
+      ],
+      "elapsed_seconds": 0.005345
+    }
+  }
+}

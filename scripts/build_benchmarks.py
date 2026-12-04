@@ -104,7 +104,21 @@ def leapdays(y1: int, y2: int):
     return total'''
     add('loop_refactor', loop, 'def f(n: int):\n return n * 3', assume='0 <= n <= 12', bounds={'n': [0, 12]}, expected='equivalent', loop_bound=12)
     add('loop_mutant', loop, loop.replace('total += 3', 'total += 4'), assume='0 <= n <= 12', bounds={'n': [0, 12]}, loop_bound=12)
-    add('loop_unbounded', loop, loop, assume='n >= 0', bounds={'n': [0, 1000000]}, expected='incomplete', loop_bound=4)
+    add('loop_unbounded', loop, loop, assume='n >= 0', bounds={'n': [0, 1000]}, expected='equivalent', loop_bound=0)
+    while_loop = 'def f(n: int):\n i = 0\n total = 0\n while i < n:\n  total += 3\n  i += 1\n return total'
+    add('while_unbounded', while_loop, 'def f(n: int):\n return max(n, 0) * 3',
+        bounds={'n': [-1000, 1000]}, expected='equivalent', loop_bound=0)
+    add('while_stride_two', 'def f(n: int):\n i = 0\n while i <= n:\n  i += 2\n return i',
+        'def f(n: int):\n return max(0, n // 2 + 1) * 2', bounds={'n': [-1000, 1000]}, expected='equivalent', loop_bound=0)
+    add('negative_range_unbounded', 'def f(n: int):\n total = 0\n for i in range(n, 0, -3):\n  total += 2\n return total',
+        'def f(n: int):\n return max(0, (n + 2) // 3) * 2', bounds={'n': [-1000, 1000]}, expected='equivalent', loop_bound=0)
+    dependent_loop = 'def f(n: int):\n i = 0\n total = 1\n while i < n:\n  total *= 2\n  i += 1\n return total'
+    add('loop_dependent_fallback', dependent_loop, dependent_loop, assume='n >= 0',
+        bounds={'n': [0, 1000]}, expected='incomplete', loop_bound=4)
+    sum_for = 'def f(n: int):\n total = 0\n for i in range(n):\n  total += i\n return total'
+    sum_while = 'def f(n: int):\n i = 0\n total = 0\n while i < n:\n  total += i\n  i += 1\n return total'
+    add('sum_unbounded_refactor', sum_for, sum_while, bounds={'n': [-1000, 1000]}, expected='equivalent', loop_bound=0)
+    add('sum_unbounded_mutant', sum_for, sum_while.replace('total += i', 'total += i + 1'), bounds={'n': [-1000, 1000]}, loop_bound=0)
     add('nonlinear_rejected', 'def f(x: int):\n return x * x', 'def f(x: int):\n return x * x', expected='unsupported')
     source = '''def helper(x: int):
     if x < 0:

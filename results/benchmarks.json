@@ -61,7 +61,9 @@
               "pruned": 0,
               "merged": 0,
               "summary_builds": 0,
-              "summary_hits": 0
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
             },
             {
               "states": 2,
@@ -69,27 +71,33 @@
               "pruned": 0,
               "merged": 0,
               "summary_builds": 0,
-              "summary_hits": 0
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
             }
           ],
-          "elapsed_seconds": 0.085872
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.088256
         }
       },
       "random": [
         {
           "found": true,
           "samples": 196,
-          "seconds": 0.0001921669999997988
+          "seconds": 0.000202292000000881
         },
         {
           "found": true,
           "samples": 70,
-          "seconds": 6.424999999943282e-05
+          "seconds": 7.212500000264299e-05
         },
         {
           "found": true,
           "samples": 108,
-          "seconds": 0.00010733400000084714
+          "seconds": 0.00011541699999995103
         }
       ]
     },
@@ -114,7 +122,9 @@
               "pruned": 0,
               "merged": 0,
               "summary_builds": 0,
-              "summary_hits": 0
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
             },
             {
               "states": 5,
@@ -122,27 +132,33 @@
               "pruned": 0,
               "merged": 0,
               "summary_builds": 0,
-              "summary_hits": 0
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
             }
           ],
-          "elapsed_seconds": 0.004572
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.005571
         }
       },
       "random": [
         {
           "found": false,
-          "samples": 4758,
-          "seconds": 0.004572375000000406
+          "samples": 5816,
+          "seconds": 0.0055719579999973234
         },
         {
           "found": false,
-          "samples": 4724,
-          "seconds": 0.004572749999999459
+          "samples": 5547,
+          "seconds": 0.005571166999999377
         },
         {
           "found": false,
-          "samples": 4579,
-          "seconds": 0.004572542000000013
+          "samples": 5402,
+          "seconds": 0.005572041000000638
         }
       ]
     },
@@ -153,18 +169,18 @@
       "symbolic": {
         "status": "different",
         "inputs": {
-          "y1": 400,
-          "y2": 400
+          "y1": 1,
+          "y2": 2000
         },
         "old": {
           "kind": "return",
-          "value": 0,
+          "value": 484,
           "type": "int",
           "line": 6
         },
         "new": {
           "kind": "return",
-          "value": 1,
+          "value": 485,
           "type": "int",
           "line": 6
         },
@@ -172,7 +188,7 @@
           "verified": true,
           "old": {
             "kind": "return",
-            "value": 0,
+            "value": 484,
             "type": "int",
             "trace": [
               4,
@@ -182,7 +198,7 @@
           },
           "new": {
             "kind": "return",
-            "value": 1,
+            "value": 485,
             "type": "int",
             "trace": [
               4,
@@ -206,7 +222,9 @@
               "pruned": 0,
               "merged": 0,
               "summary_builds": 0,
-              "summary_hits": 0
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
             },
             {
               "states": 4,
@@ -214,27 +232,33 @@
               "pruned": 0,
               "merged": 0,
               "summary_builds": 0,
-              "summary_hits": 0
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
             }
           ],
-          "elapsed_seconds": 0.084322
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.109184
         }
       },
       "random": [
         {
           "found": true,
           "samples": 3,
-          "seconds": 2.4124999999486363e-05
+          "seconds": 2.1999999997746045e-05
         },
         {
           "found": true,
           "samples": 2,
-          "seconds": 6.582999999338313e-06
+          "seconds": 7.2909999992987196e-06
         },
         {
           "found": true,
           "samples": 7,
-          "seconds": 2.712499999901752e-05
+          "seconds": 2.824999999972988e-05
         }
       ]
     },
@@ -259,7 +283,9 @@
               "pruned": 0,
               "merged": 0,
               "summary_builds": 0,
-              "summary_hits": 0
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
             },
             {
               "states": 2,
@@ -267,27 +293,33 @@
               "pruned": 0,
               "merged": 0,
               "summary_builds": 1,
-              "summary_hits": 1
+              "summary_hits": 1,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
             }
           ],
-          "elapsed_seconds": 0.003339
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.00334
         }
       },
       "random": [
         {
           "found": false,
-          "samples": 1325,
-          "seconds": 0.0033392920000014925
+          "samples": 1305,
+          "seconds": 0.0033410420000024033
         },
         {
           "found": false,
           "samples": 1334,
-          "seconds": 0.003339874999999992
+          "seconds": 0.0033402080000008993
         },
         {
           "found": false,
-          "samples": 1279,
-          "seconds": 0.0033391250000001094
+          "samples": 1298,
+          "seconds": 0.00334054100000003
         }
       ]
     },
@@ -348,7 +380,9 @@
               "pruned": 0,
               "merged": 0,
               "summary_builds": 0,
-              "summary_hits": 0
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
             },
             {
               "states": 3,
@@ -356,27 +390,33 @@
               "pruned": 0,
               "merged": 0,
               "summary_builds": 0,
-              "summary_hits": 0
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
             }
           ],
-          "elapsed_seconds": 0.08567
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.090066
         }
       },
       "random": [
         {
           "found": true,
           "samples": 1,
-          "seconds": 1.279199999970615e-05
+          "seconds": 1.8374999999792863e-05
         },
         {
           "found": true,
           "samples": 1,
-          "seconds": 4.083000000321135e-06
+          "seconds": 3.5000000018214905e-06
         },
         {
           "found": true,
           "samples": 1,
-          "seconds": 2.4170000010315107e-06
+          "seconds": 2.4999999972408204e-06
         }
       ]
     },
@@ -401,7 +441,9 @@
               "pruned": 0,
               "merged": 0,
               "summary_builds": 0,
-              "summary_hits": 0
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
             },
             {
               "states": 3,
@@ -409,27 +451,33 @@
               "pruned": 0,
               "merged": 0,
               "summary_builds": 0,
-              "summary_hits": 0
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
             }
           ],
-          "elapsed_seconds": 0.004024
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.004391
         }
       },
       "random": [
         {
           "found": false,
-          "samples": 3952,
-          "seconds": 0.004024833000000783
+          "samples": 3979,
+          "seconds": 0.0043917499999999166
         },
         {
           "found": false,
-          "samples": 3889,
-          "seconds": 0.004024541999999798
+          "samples": 4086,
+          "seconds": 0.004391417000000786
         },
         {
           "found": false,
-          "samples": 3914,
-          "seconds": 0.004024874999998929
+          "samples": 4012,
+          "seconds": 0.00439154200000047
         }
       ]
     },
@@ -489,7 +537,9 @@
               "pruned": 0,
               "merged": 0,
               "summary_builds": 0,
-              "summary_hits": 0
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
             },
             {
               "states": 1,
@@ -497,27 +547,33 @@
               "pruned": 0,
               "merged": 0,
               "summary_builds": 0,
-              "summary_hits": 0
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
             }
           ],
-          "elapsed_seconds": 0.084331
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.089628
         }
       },
       "random": [
         {
           "found": false,
-          "samples": 66872,
-          "seconds": 0.08433183400000033
+          "samples": 70238,
+          "seconds": 0.08962829200000044
         },
         {
           "found": false,
-          "samples": 67860,
-          "seconds": 0.08433187500000017
+          "samples": 69325,
+          "seconds": 0.0896283750000002
         },
         {
           "found": false,
-          "samples": 67462,
-          "seconds": 0.08433150000000111
+          "samples": 68818,
+          "seconds": 0.08962908299999839
         }
       ]
     },
@@ -542,7 +598,9 @@
               "pruned": 0,
               "merged": 0,
               "summary_builds": 0,
-              "summary_hits": 0
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
             },
             {
               "states": 5,
@@ -550,27 +608,33 @@
               "pruned": 0,
               "merged": 0,
               "summary_builds": 0,
-              "summary_hits": 0
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
             }
           ],
-          "elapsed_seconds": 0.002526
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.002695
         }
       },
       "random": [
         {
           "found": false,
-          "samples": 2046,
-          "seconds": 0.002526583999999943
+          "samples": 2082,
+          "seconds": 0.0026954999999979634
         },
         {
           "found": false,
-          "samples": 2110,
-          "seconds": 0.0025272090000001413
+          "samples": 2211,
+          "seconds": 0.0026954159999981187
         },
         {
           "found": false,
-          "samples": 2102,
-          "seconds": 0.0025266249999997825
+          "samples": 2193,
+          "seconds": 0.0026955420000014385
         }
       ]
     },
@@ -629,7 +693,9 @@
               "pruned": 0,
               "merged": 0,
               "summary_builds": 0,
-              "summary_hits": 0
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
             },
             {
               "states": 1,
@@ -637,27 +703,33 @@
               "pruned": 0,
               "merged": 0,
               "summary_builds": 0,
-              "summary_hits": 0
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
             }
           ],
-          "elapsed_seconds": 0.087931
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.087025
         }
       },
       "random": [
         {
           "found": false,
-          "samples": 100979,
-          "seconds": 0.08793137500000014
+          "samples": 99396,
+          "seconds": 0.08702524999999994
         },
         {
           "found": false,
-          "samples": 101802,
-          "seconds": 0.08793183300000074
+          "samples": 99280,
+          "seconds": 0.08702566699999892
         },
         {
           "found": false,
-          "samples": 101075,
-          "seconds": 0.08793125000000046
+          "samples": 99662,
+          "seconds": 0.08702587500000192
         }
       ]
     },
@@ -717,7 +789,9 @@
               "pruned": 0,
               "merged": 0,
               "summary_builds": 0,
-              "summary_hits": 0
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
             },
             {
               "states": 1,
@@ -725,27 +799,33 @@
               "pruned": 0,
               "merged": 0,
               "summary_builds": 0,
-              "summary_hits": 0
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
             }
           ],
-          "elapsed_seconds": 0.100219
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.090661
         }
       },
       "random": [
         {
           "found": false,
-          "samples": 47351,
-          "seconds": 0.10021970899999921
+          "samples": 41305,
+          "seconds": 0.09066125000000014
         },
         {
           "found": false,
-          "samples": 46941,
-          "seconds": 0.10021950000000146
+          "samples": 42103,
+          "seconds": 0.0906614999999995
         },
         {
           "found": false,
-          "samples": 46212,
-          "seconds": 0.10021949999999968
+          "samples": 40837,
+          "seconds": 0.0906619589999984
         }
       ]
     },
@@ -806,7 +886,9 @@
               "pruned": 0,
               "merged": 0,
               "summary_builds": 0,
-              "summary_hits": 0
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
             },
             {
               "states": 5,
@@ -814,27 +896,33 @@
               "pruned": 1,
               "merged": 0,
               "summary_builds": 0,
-              "summary_hits": 0
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
             }
           ],
-          "elapsed_seconds": 0.083935
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.087866
         }
       },
       "random": [
         {
           "found": true,
           "samples": 1,
-          "seconds": 1.0540999999975043e-05
+          "seconds": 1.1499999999387e-05
         },
         {
           "found": true,
           "samples": 2,
-          "seconds": 4.083999998627519e-06
+          "seconds": 4.04099999684604e-06
         },
         {
           "found": true,
           "samples": 1,
-          "seconds": 1.958000000357174e-06
+          "seconds": 2.0410000018955543e-06
         }
       ]
     },
@@ -894,7 +982,9 @@
               "pruned": 0,
               "merged": 0,
               "summary_builds": 0,
-              "summary_hits": 0
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
             },
             {
               "states": 3,
@@ -902,27 +992,33 @@
               "pruned": 0,
               "merged": 0,
               "summary_builds": 0,
-              "summary_hits": 0
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
             }
           ],
-          "elapsed_seconds": 0.083351
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.085058
         }
       },
       "random": [
         {
           "found": true,
           "samples": 3,
-          "seconds": 1.4584000000539277e-05
+          "seconds": 2.3041999998696383e-05
         },
         {
           "found": true,
           "samples": 1,
-          "seconds": 3.041000001147154e-06
+          "seconds": 3.1250000027682745e-06
         },
         {
           "found": true,
           "samples": 3,
-          "seconds": 4.8340000002866645e-06
+          "seconds": 6.582999997561956e-06
         }
       ]
     },
@@ -947,7 +1043,9 @@
               "pruned": 0,
               "merged": 0,
               "summary_builds": 0,
-              "summary_hits": 0
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
             },
             {
               "states": 5,
@@ -955,27 +1053,33 @@
               "pruned": 0,
               "merged": 0,
               "summary_builds": 0,
-              "summary_hits": 0
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
             }
           ],
-          "elapsed_seconds": 0.002309
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.002914
         }
       },
       "random": [
         {
           "found": false,
-          "samples": 2276,
-          "seconds": 0.0023095830000006146
+          "samples": 2929,
+          "seconds": 0.0029141250000002117
         },
         {
           "found": false,
-          "samples": 2348,
-          "seconds": 0.002309666999998683
+          "samples": 2948,
+          "seconds": 0.0029141250000002117
         },
         {
           "found": false,
-          "samples": 2451,
-          "seconds": 0.0023093330000012458
+          "samples": 2930,
+          "seconds": 0.0029144579999993425
         }
       ]
     },
@@ -986,7 +1090,7 @@
       "symbolic": {
         "status": "different",
         "inputs": {
-          "x": 1
+          "x": 3
         },
         "old": {
           "kind": "return",
@@ -1034,7 +1138,9 @@
               "pruned": 0,
               "merged": 0,
               "summary_builds": 0,
-              "summary_hits": 0
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
             },
             {
               "states": 1,
@@ -1042,27 +1148,33 @@
               "pruned": 0,
               "merged": 0,
               "summary_builds": 0,
-              "summary_hits": 0
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
             }
           ],
-          "elapsed_seconds": 0.082303
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.08615
         }
       },
       "random": [
         {
           "found": true,
           "samples": 1,
-          "seconds": 1.1208000000095808e-05
+          "seconds": 1.1290999999857831e-05
         },
         {
           "found": true,
           "samples": 1,
-          "seconds": 2.5829999987792007e-06
+          "seconds": 3.9170000007970884e-06
         },
         {
           "found": true,
           "samples": 2,
-          "seconds": 3.082999999293179e-06
+          "seconds": 3.375000002137085e-06
         }
       ]
     },
@@ -1082,12 +1194,14 @@
           "pairs_considered": 2,
           "versions": [
             {
-              "states": 16,
-              "solver_checks": 42,
-              "pruned": 1,
-              "merged": 11,
+              "states": 7,
+              "solver_checks": 7,
+              "pruned": 0,
+              "merged": 0,
               "summary_builds": 0,
-              "summary_hits": 0
+              "summary_hits": 0,
+              "loop_summaries": 1,
+              "loop_proof_checks": 5
             },
             {
               "states": 1,
@@ -1095,27 +1209,60 @@
               "pruned": 0,
               "merged": 0,
               "summary_builds": 0,
-              "summary_hits": 0
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
             }
           ],
-          "elapsed_seconds": 0.016806
+          "loop_proofs": [
+            [
+              {
+                "line": 3,
+                "kind": "For",
+                "method": "inductive_affine",
+                "counter": "i",
+                "step": 1,
+                "iterations": "If(n <= 0, 0, n)",
+                "invariant": {
+                  "total": "3*iteration!2406"
+                },
+                "obligations": {
+                  "initialization": "proved",
+                  "preservation": "proved",
+                  "guard_before_exit": "proved",
+                  "exit": "proved",
+                  "termination": "proved"
+                },
+                "ranking_function": "iterations - iteration",
+                "smt2": {
+                  "initialization": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (<= 0 n) (>= 12 n)))\n(assert\n true)\n(assert\n (let (($x276 (and (= 0 0))))\n(not $x276)))\n(check-sat)\n",
+                  "preservation": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2406 () Int)\n(assert\n (and (<= 0 n) (>= 12 n)))\n(assert\n true)\n(assert\n (let ((?x321 (* 3 iteration!2406)))\n(let ((?x184 (+ 3 ?x321)))\n(let ((?x326 (+ ?x321 3)))\n(let (($x358 (and (= ?x326 ?x184))))\n(let (($x192 (>= iteration!2406 0)))\n(let (($x178 (and $x192 (< iteration!2406 (ite (<= n 0) 0 n)))))\n(let (($x1763 (=> $x178 $x358)))\n(not $x1763)))))))))\n(check-sat)\n",
+                  "guard_before_exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2406 () Int)\n(assert\n (and (<= 0 n) (>= 12 n)))\n(assert\n true)\n(assert\n (let (($x192 (>= iteration!2406 0)))\n(let (($x178 (and $x192 (< iteration!2406 (ite (<= n 0) 0 n)))))\n(let (($x264 (=> $x178 (< (+ 0 (* iteration!2406 1)) n))))\n(not $x264)))))\n(check-sat)\n",
+                  "exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (<= 0 n) (>= 12 n)))\n(assert\n true)\n(assert\n (let (($x244 (not (< (+ 0 (* (ite (<= n 0) 0 n) 1)) n))))\n(not $x244)))\n(check-sat)\n",
+                  "termination": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (<= 0 n) (>= 12 n)))\n(assert\n true)\n(assert\n (let (($x341 (<= n 0)))\n(let ((?x174 (ite $x341 0 n)))\n(let (($x318 (>= ?x174 0)))\n(not $x318)))))\n(check-sat)\n"
+                }
+              }
+            ],
+            []
+          ],
+          "elapsed_seconds": 0.006332
         }
       },
       "random": [
         {
           "found": false,
-          "samples": 11474,
-          "seconds": 0.016806834000000492
+          "samples": 6002,
+          "seconds": 0.006332167000000055
         },
         {
           "found": false,
-          "samples": 16766,
-          "seconds": 0.016806250000000134
+          "samples": 6238,
+          "seconds": 0.006332666999998793
         },
         {
           "found": false,
-          "samples": 16894,
-          "seconds": 0.016807000000000016
+          "samples": 6304,
+          "seconds": 0.006332582999998948
         }
       ]
     },
@@ -1126,17 +1273,17 @@
       "symbolic": {
         "status": "different",
         "inputs": {
-          "n": 12
+          "n": 1
         },
         "old": {
           "kind": "return",
-          "value": 36,
+          "value": 3,
           "type": "int",
           "line": 5
         },
         "new": {
           "kind": "return",
-          "value": 48,
+          "value": 4,
           "type": "int",
           "line": 5
         },
@@ -1144,32 +1291,10 @@
           "verified": true,
           "old": {
             "kind": "return",
-            "value": 36,
+            "value": 3,
             "type": "int",
             "trace": [
               2,
-              3,
-              4,
-              3,
-              4,
-              3,
-              4,
-              3,
-              4,
-              3,
-              4,
-              3,
-              4,
-              3,
-              4,
-              3,
-              4,
-              3,
-              4,
-              3,
-              4,
-              3,
-              4,
               3,
               4,
               3,
@@ -1178,32 +1303,10 @@
           },
           "new": {
             "kind": "return",
-            "value": 48,
+            "value": 4,
             "type": "int",
             "trace": [
               2,
-              3,
-              4,
-              3,
-              4,
-              3,
-              4,
-              3,
-              4,
-              3,
-              4,
-              3,
-              4,
-              3,
-              4,
-              3,
-              4,
-              3,
-              4,
-              3,
-              4,
-              3,
-              4,
               3,
               4,
               3,
@@ -1217,55 +1320,116 @@
           2
         ],
         "stats": {
-          "pair_checks": 3,
-          "pairs_considered": 4,
+          "pair_checks": 1,
+          "pairs_considered": 1,
           "versions": [
             {
-              "states": 16,
-              "solver_checks": 42,
-              "pruned": 1,
-              "merged": 11,
+              "states": 7,
+              "solver_checks": 7,
+              "pruned": 0,
+              "merged": 0,
               "summary_builds": 0,
-              "summary_hits": 0
+              "summary_hits": 0,
+              "loop_summaries": 1,
+              "loop_proof_checks": 5
             },
             {
-              "states": 16,
-              "solver_checks": 42,
-              "pruned": 1,
-              "merged": 11,
+              "states": 7,
+              "solver_checks": 7,
+              "pruned": 0,
+              "merged": 0,
               "summary_builds": 0,
-              "summary_hits": 0
+              "summary_hits": 0,
+              "loop_summaries": 1,
+              "loop_proof_checks": 5
             }
           ],
-          "elapsed_seconds": 0.096405
+          "loop_proofs": [
+            [
+              {
+                "line": 3,
+                "kind": "For",
+                "method": "inductive_affine",
+                "counter": "i",
+                "step": 1,
+                "iterations": "If(n <= 0, 0, n)",
+                "invariant": {
+                  "total": "3*iteration!2420"
+                },
+                "obligations": {
+                  "initialization": "proved",
+                  "preservation": "proved",
+                  "guard_before_exit": "proved",
+                  "exit": "proved",
+                  "termination": "proved"
+                },
+                "ranking_function": "iterations - iteration",
+                "smt2": {
+                  "initialization": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (<= 0 n) (>= 12 n)))\n(assert\n true)\n(assert\n (let (($x136 (and (= 0 0))))\n(not $x136)))\n(check-sat)\n",
+                  "preservation": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2420 () Int)\n(assert\n (and (<= 0 n) (>= 12 n)))\n(assert\n true)\n(assert\n (let ((?x78 (* 3 iteration!2420)))\n(let ((?x380 (+ 3 ?x78)))\n(let ((?x166 (+ ?x78 3)))\n(let (($x194 (and (= ?x166 ?x380))))\n(let (($x49 (>= iteration!2420 0)))\n(let (($x318 (and $x49 (< iteration!2420 (ite (<= n 0) 0 n)))))\n(let (($x174 (=> $x318 $x194)))\n(not $x174)))))))))\n(check-sat)\n",
+                  "guard_before_exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2420 () Int)\n(assert\n (and (<= 0 n) (>= 12 n)))\n(assert\n true)\n(assert\n (let (($x49 (>= iteration!2420 0)))\n(let (($x318 (and $x49 (< iteration!2420 (ite (<= n 0) 0 n)))))\n(let (($x419 (=> $x318 (< (+ 0 (* iteration!2420 1)) n))))\n(not $x419)))))\n(check-sat)\n",
+                  "exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (<= 0 n) (>= 12 n)))\n(assert\n true)\n(assert\n (let (($x88 (not (< (+ 0 (* (ite (<= n 0) 0 n) 1)) n))))\n(not $x88)))\n(check-sat)\n",
+                  "termination": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (<= 0 n) (>= 12 n)))\n(assert\n true)\n(assert\n (let (($x100 (<= n 0)))\n(let ((?x330 (ite $x100 0 n)))\n(let (($x77 (>= ?x330 0)))\n(not $x77)))))\n(check-sat)\n"
+                }
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "kind": "For",
+                "method": "inductive_affine",
+                "counter": "i",
+                "step": 1,
+                "iterations": "If(n <= 0, 0, n)",
+                "invariant": {
+                  "total": "4*iteration!2424"
+                },
+                "obligations": {
+                  "initialization": "proved",
+                  "preservation": "proved",
+                  "guard_before_exit": "proved",
+                  "exit": "proved",
+                  "termination": "proved"
+                },
+                "ranking_function": "iterations - iteration",
+                "smt2": {
+                  "initialization": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (<= 0 n) (>= 12 n)))\n(assert\n true)\n(assert\n (let (($x166 (and (= 0 0))))\n(not $x166)))\n(check-sat)\n",
+                  "preservation": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2424 () Int)\n(assert\n (and (<= 0 n) (>= 12 n)))\n(assert\n true)\n(assert\n (let ((?x290 (* 4 iteration!2424)))\n(let ((?x303 (+ 4 ?x290)))\n(let ((?x326 (+ ?x290 4)))\n(let (($x154 (and (= ?x326 ?x303))))\n(let (($x369 (>= iteration!2424 0)))\n(let (($x309 (and $x369 (< iteration!2424 (ite (<= n 0) 0 n)))))\n(let (($x74 (=> $x309 $x154)))\n(not $x74)))))))))\n(check-sat)\n",
+                  "guard_before_exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2424 () Int)\n(assert\n (and (<= 0 n) (>= 12 n)))\n(assert\n true)\n(assert\n (let (($x369 (>= iteration!2424 0)))\n(let (($x309 (and $x369 (< iteration!2424 (ite (<= n 0) 0 n)))))\n(let (($x184 (=> $x309 (< (+ 0 (* iteration!2424 1)) n))))\n(not $x184)))))\n(check-sat)\n",
+                  "exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (<= 0 n) (>= 12 n)))\n(assert\n true)\n(assert\n (let (($x49 (not (< (+ 0 (* (ite (<= n 0) 0 n) 1)) n))))\n(not $x49)))\n(check-sat)\n",
+                  "termination": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (<= 0 n) (>= 12 n)))\n(assert\n true)\n(assert\n (let (($x100 (<= n 0)))\n(let ((?x330 (ite $x100 0 n)))\n(let (($x88 (>= ?x330 0)))\n(not $x88)))))\n(check-sat)\n"
+                }
+              }
+            ]
+          ],
+          "elapsed_seconds": 0.095962
         }
       },
       "random": [
         {
           "found": true,
           "samples": 1,
-          "seconds": 1.1499999999387e-05
+          "seconds": 1.4624999998602561e-05
         },
         {
           "found": true,
           "samples": 2,
-          "seconds": 4.6249999989811386e-06
+          "seconds": 6.374999998115527e-06
         },
         {
           "found": true,
           "samples": 1,
-          "seconds": 2.4580000008711522e-06
+          "seconds": 2.5830000005555576e-06
         }
       ]
     },
     {
       "name": "loop_unbounded",
       "origin": "synthetic",
-      "expected": "incomplete",
+      "expected": "equivalent",
       "symbolic": {
-        "status": "incomplete",
-        "reason": "Loop bound reached or helper coverage unresolved",
-        "loop_bound": 4,
+        "status": "equivalent",
+        "scope": "all inputs satisfying the constraint",
         "paths": [
           2,
           2
@@ -1275,26 +1439,691 @@
           "pairs_considered": 4,
           "versions": [
             {
-              "states": 8,
-              "solver_checks": 18,
+              "states": 7,
+              "solver_checks": 7,
               "pruned": 0,
-              "merged": 3,
+              "merged": 0,
               "summary_builds": 0,
-              "summary_hits": 0
+              "summary_hits": 0,
+              "loop_summaries": 1,
+              "loop_proof_checks": 5
             },
             {
-              "states": 8,
-              "solver_checks": 18,
+              "states": 7,
+              "solver_checks": 7,
               "pruned": 0,
-              "merged": 3,
+              "merged": 0,
               "summary_builds": 0,
-              "summary_hits": 0
+              "summary_hits": 0,
+              "loop_summaries": 1,
+              "loop_proof_checks": 5
             }
           ],
-          "elapsed_seconds": 0.007177
+          "loop_proofs": [
+            [
+              {
+                "line": 3,
+                "kind": "For",
+                "method": "inductive_affine",
+                "counter": "i",
+                "step": 1,
+                "iterations": "If(n <= 0, 0, n)",
+                "invariant": {
+                  "total": "3*iteration!2429"
+                },
+                "obligations": {
+                  "initialization": "proved",
+                  "preservation": "proved",
+                  "guard_before_exit": "proved",
+                  "exit": "proved",
+                  "termination": "proved"
+                },
+                "ranking_function": "iterations - iteration",
+                "smt2": {
+                  "initialization": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (<= 0 n)))\n(assert\n true)\n(assert\n (let (($x276 (and (= 0 0))))\n(not $x276)))\n(check-sat)\n",
+                  "preservation": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2429 () Int)\n(assert\n (and (<= 0 n)))\n(assert\n true)\n(assert\n (let ((?x136 (* 3 iteration!2429)))\n(let ((?x413 (+ 3 ?x136)))\n(let ((?x264 (+ ?x136 3)))\n(let (($x299 (and (= ?x264 ?x413))))\n(let (($x194 (>= iteration!2429 0)))\n(let (($x207 (and $x194 (< iteration!2429 (ite (<= n 0) 0 n)))))\n(let (($x101 (=> $x207 $x299)))\n(not $x101)))))))))\n(check-sat)\n",
+                  "guard_before_exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2429 () Int)\n(assert\n (and (<= 0 n)))\n(assert\n true)\n(assert\n (let (($x194 (>= iteration!2429 0)))\n(let (($x207 (and $x194 (< iteration!2429 (ite (<= n 0) 0 n)))))\n(let (($x196 (=> $x207 (< (+ 0 (* iteration!2429 1)) n))))\n(not $x196)))))\n(check-sat)\n",
+                  "exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (<= 0 n)))\n(assert\n true)\n(assert\n (let (($x380 (not (< (+ 0 (* (ite (<= n 0) 0 n) 1)) n))))\n(not $x380)))\n(check-sat)\n",
+                  "termination": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (<= 0 n)))\n(assert\n true)\n(assert\n (let (($x355 (<= n 0)))\n(let ((?x12 (ite $x355 0 n)))\n(let (($x78 (>= ?x12 0)))\n(not $x78)))))\n(check-sat)\n"
+                }
+              }
+            ],
+            [
+              {
+                "line": 3,
+                "kind": "For",
+                "method": "inductive_affine",
+                "counter": "i",
+                "step": 1,
+                "iterations": "If(n <= 0, 0, n)",
+                "invariant": {
+                  "total": "3*iteration!2433"
+                },
+                "obligations": {
+                  "initialization": "proved",
+                  "preservation": "proved",
+                  "guard_before_exit": "proved",
+                  "exit": "proved",
+                  "termination": "proved"
+                },
+                "ranking_function": "iterations - iteration",
+                "smt2": {
+                  "initialization": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (<= 0 n)))\n(assert\n true)\n(assert\n (let (($x264 (and (= 0 0))))\n(not $x264)))\n(check-sat)\n",
+                  "preservation": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2433 () Int)\n(assert\n (and (<= 0 n)))\n(assert\n true)\n(assert\n (let ((?x321 (* 3 iteration!2433)))\n(let ((?x198 (+ 3 ?x321)))\n(let ((?x244 (+ ?x321 3)))\n(let (($x367 (and (= ?x244 ?x198))))\n(let (($x49 (>= iteration!2433 0)))\n(let (($x369 (and $x49 (< iteration!2433 (ite (<= n 0) 0 n)))))\n(let (($x309 (=> $x369 $x367)))\n(not $x309)))))))))\n(check-sat)\n",
+                  "guard_before_exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2433 () Int)\n(assert\n (and (<= 0 n)))\n(assert\n true)\n(assert\n (let (($x49 (>= iteration!2433 0)))\n(let (($x369 (and $x49 (< iteration!2433 (ite (<= n 0) 0 n)))))\n(let (($x303 (=> $x369 (< (+ 0 (* iteration!2433 1)) n))))\n(not $x303)))))\n(check-sat)\n",
+                  "exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (<= 0 n)))\n(assert\n true)\n(assert\n (let (($x380 (not (< (+ 0 (* (ite (<= n 0) 0 n) 1)) n))))\n(not $x380)))\n(check-sat)\n",
+                  "termination": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (<= 0 n)))\n(assert\n true)\n(assert\n (let (($x355 (<= n 0)))\n(let ((?x12 (ite $x355 0 n)))\n(let (($x207 (>= ?x12 0)))\n(not $x207)))))\n(check-sat)\n"
+                }
+              }
+            ]
+          ],
+          "elapsed_seconds": 0.007449
+        }
+      },
+      "random": [
+        {
+          "found": false,
+          "samples": 482,
+          "seconds": 0.007457708000000451
+        },
+        {
+          "found": false,
+          "samples": 473,
+          "seconds": 0.007451041999999575
+        },
+        {
+          "found": false,
+          "samples": 488,
+          "seconds": 0.007472582999998423
+        }
+      ]
+    },
+    {
+      "name": "while_unbounded",
+      "origin": "synthetic",
+      "expected": "equivalent",
+      "symbolic": {
+        "status": "equivalent",
+        "scope": "all inputs satisfying the constraint",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 8,
+              "solver_checks": 8,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 1,
+              "loop_proof_checks": 5
+            },
+            {
+              "states": 1,
+              "solver_checks": 1,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [
+              {
+                "line": 4,
+                "kind": "While",
+                "method": "inductive_affine",
+                "counter": "i",
+                "step": 1,
+                "iterations": "If(n <= 0, 0, n)",
+                "invariant": {
+                  "i": "iteration!2437",
+                  "total": "3*iteration!2437"
+                },
+                "obligations": {
+                  "initialization": "proved",
+                  "preservation": "proved",
+                  "guard_before_exit": "proved",
+                  "exit": "proved",
+                  "termination": "proved"
+                },
+                "ranking_function": "iterations - iteration",
+                "smt2": {
+                  "initialization": "; benchmark generated from python API\n(set-info :status unknown)\n(assert\n true)\n(assert\n true)\n(assert\n (let (($x207 (= 0 0)))\n(let (($x128 (and $x207 $x207)))\n(not $x128))))\n(check-sat)\n",
+                  "preservation": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun iteration!2437 () Int)\n(declare-fun n () Int)\n(assert\n true)\n(assert\n true)\n(assert\n (let ((?x326 (* 3 iteration!2437)))\n(let ((?x313 (+ 3 ?x326)))\n(let ((?x184 (+ ?x326 3)))\n(let (($x75 (and (= (+ iteration!2437 1) (+ 1 iteration!2437)) (= ?x184 ?x313))))\n(let (($x381 (>= iteration!2437 0)))\n(let (($x318 (and $x381 (< iteration!2437 (ite (<= n 0) 0 n)))))\n(let (($x106 (=> $x318 $x75)))\n(not $x106)))))))))\n(check-sat)\n",
+                  "guard_before_exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2437 () Int)\n(assert\n true)\n(assert\n true)\n(assert\n (let (($x381 (>= iteration!2437 0)))\n(let (($x318 (and $x381 (< iteration!2437 (ite (<= n 0) 0 n)))))\n(let (($x349 (=> $x318 (and (< iteration!2437 n)))))\n(not $x349)))))\n(check-sat)\n",
+                  "exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n true)\n(assert\n true)\n(assert\n (let (($x259 (not (and (< (ite (<= n 0) 0 n) n)))))\n(not $x259)))\n(check-sat)\n",
+                  "termination": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n true)\n(assert\n true)\n(assert\n (let (($x288 (<= n 0)))\n(let ((?x32 (ite $x288 0 n)))\n(let (($x136 (>= ?x32 0)))\n(not $x136)))))\n(check-sat)\n"
+                }
+              }
+            ],
+            []
+          ],
+          "elapsed_seconds": 0.005216
+        }
+      },
+      "random": [
+        {
+          "found": false,
+          "samples": 745,
+          "seconds": 0.005225583000001421
+        },
+        {
+          "found": false,
+          "samples": 750,
+          "seconds": 0.00521666699999912
+        },
+        {
+          "found": false,
+          "samples": 737,
+          "seconds": 0.005224458000000709
+        }
+      ]
+    },
+    {
+      "name": "while_stride_two",
+      "origin": "synthetic",
+      "expected": "equivalent",
+      "symbolic": {
+        "status": "equivalent",
+        "scope": "all inputs satisfying the constraint",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 5,
+              "solver_checks": 5,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 1,
+              "loop_proof_checks": 5
+            },
+            {
+              "states": 1,
+              "solver_checks": 1,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [
+              {
+                "line": 3,
+                "kind": "While",
+                "method": "inductive_affine",
+                "counter": "i",
+                "step": 2,
+                "iterations": "If(n >= 0, 1 + n/2, 0)",
+                "invariant": {
+                  "i": "2*iteration!2440"
+                },
+                "obligations": {
+                  "initialization": "proved",
+                  "preservation": "proved",
+                  "guard_before_exit": "proved",
+                  "exit": "proved",
+                  "termination": "proved"
+                },
+                "ranking_function": "iterations - iteration",
+                "smt2": {
+                  "initialization": "; benchmark generated from python API\n(set-info :status unknown)\n(assert\n true)\n(assert\n true)\n(assert\n (let (($x184 (and (= 0 0))))\n(not $x184)))\n(check-sat)\n",
+                  "preservation": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun iteration!2440 () Int)\n(declare-fun n () Int)\n(assert\n true)\n(assert\n true)\n(assert\n (let ((?x194 (* 2 iteration!2440)))\n(let ((?x171 (+ 2 ?x194)))\n(let ((?x12 (+ ?x194 2)))\n(let (($x326 (and (= ?x12 ?x171))))\n(let ((?x16 (ite (>= n 0) (+ 1 (div n 2)) 0)))\n(let (($x153 (>= iteration!2440 0)))\n(let (($x192 (and $x153 (< iteration!2440 ?x16))))\n(let (($x295 (=> $x192 $x326)))\n(not $x295))))))))))\n(check-sat)\n",
+                  "guard_before_exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2440 () Int)\n(assert\n true)\n(assert\n true)\n(assert\n (let ((?x345 (div n 2)))\n(let ((?x100 (+ 1 ?x345)))\n(let (($x313 (>= n 0)))\n(let ((?x16 (ite $x313 ?x100 0)))\n(let (($x153 (>= iteration!2440 0)))\n(let (($x192 (and $x153 (< iteration!2440 ?x16))))\n(let (($x318 (=> $x192 (and (<= (* 2 iteration!2440) n)))))\n(not $x318)))))))))\n(check-sat)\n",
+                  "exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n true)\n(assert\n true)\n(assert\n (let ((?x345 (div n 2)))\n(let ((?x100 (+ 1 ?x345)))\n(let (($x313 (>= n 0)))\n(let ((?x16 (ite $x313 ?x100 0)))\n(let ((?x349 (* 2 ?x16)))\n(let (($x330 (not (and (<= ?x349 n)))))\n(not $x330))))))))\n(check-sat)\n",
+                  "termination": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n true)\n(assert\n true)\n(assert\n (let (($x313 (>= n 0)))\n(let ((?x16 (ite $x313 (+ 1 (div n 2)) 0)))\n(let (($x356 (>= ?x16 0)))\n(not $x356)))))\n(check-sat)\n"
+                }
+              }
+            ],
+            []
+          ],
+          "elapsed_seconds": 0.00375
+        }
+      },
+      "random": [
+        {
+          "found": false,
+          "samples": 1302,
+          "seconds": 0.003755250000001098
+        },
+        {
+          "found": false,
+          "samples": 1318,
+          "seconds": 0.0037510420000010924
+        },
+        {
+          "found": false,
+          "samples": 1284,
+          "seconds": 0.0037511250000008545
+        }
+      ]
+    },
+    {
+      "name": "negative_range_unbounded",
+      "origin": "synthetic",
+      "expected": "equivalent",
+      "symbolic": {
+        "status": "equivalent",
+        "scope": "all inputs satisfying the constraint",
+        "paths": [
+          2,
+          1
+        ],
+        "stats": {
+          "pair_checks": 2,
+          "pairs_considered": 2,
+          "versions": [
+            {
+              "states": 7,
+              "solver_checks": 7,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 1,
+              "loop_proof_checks": 5
+            },
+            {
+              "states": 1,
+              "solver_checks": 1,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [
+              {
+                "line": 3,
+                "kind": "For",
+                "method": "inductive_affine",
+                "counter": "i",
+                "step": -3,
+                "iterations": "If(n <= 0, 0, (2 + n)/3)",
+                "invariant": {
+                  "total": "2*iteration!2444"
+                },
+                "obligations": {
+                  "initialization": "proved",
+                  "preservation": "proved",
+                  "guard_before_exit": "proved",
+                  "exit": "proved",
+                  "termination": "proved"
+                },
+                "ranking_function": "iterations - iteration",
+                "smt2": {
+                  "initialization": "; benchmark generated from python API\n(set-info :status unknown)\n(assert\n true)\n(assert\n true)\n(assert\n (let (($x321 (and (= 0 0))))\n(not $x321)))\n(check-sat)\n",
+                  "preservation": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun iteration!2444 () Int)\n(declare-fun n () Int)\n(assert\n true)\n(assert\n true)\n(assert\n (let ((?x78 (* 2 iteration!2444)))\n(let ((?x136 (+ 2 ?x78)))\n(let ((?x330 (+ ?x78 2)))\n(let (($x288 (and (= ?x330 ?x136))))\n(let ((?x171 (ite (<= n 0) 0 (div (+ 2 n) 3))))\n(let (($x192 (>= iteration!2444 0)))\n(let (($x318 (and $x192 (< iteration!2444 ?x171))))\n(let (($x295 (=> $x318 $x288)))\n(not $x295))))))))))\n(check-sat)\n",
+                  "guard_before_exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun iteration!2444 () Int)\n(declare-fun n () Int)\n(assert\n true)\n(assert\n true)\n(assert\n (let ((?x198 (+ 2 n)))\n(let ((?x381 (div ?x198 3)))\n(let (($x356 (<= n 0)))\n(let ((?x171 (ite $x356 0 ?x381)))\n(let (($x192 (>= iteration!2444 0)))\n(let (($x318 (and $x192 (< iteration!2444 ?x171))))\n(let (($x184 (=> $x318 (< 0 (+ n (* iteration!2444 (- 3)))))))\n(not $x184)))))))))\n(check-sat)\n",
+                  "exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n true)\n(assert\n true)\n(assert\n (let ((?x75 (+ n (* (ite (<= n 0) 0 (div (+ 2 n) 3)) (- 3)))))\n(let (($x380 (not (< 0 ?x75))))\n(not $x380))))\n(check-sat)\n",
+                  "termination": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n true)\n(assert\n true)\n(assert\n (let ((?x198 (+ 2 n)))\n(let ((?x381 (div ?x198 3)))\n(let (($x356 (<= n 0)))\n(let ((?x171 (ite $x356 0 ?x381)))\n(let (($x244 (>= ?x171 0)))\n(not $x244)))))))\n(check-sat)\n"
+                }
+              }
+            ],
+            []
+          ],
+          "elapsed_seconds": 0.004461
+        }
+      },
+      "random": [
+        {
+          "found": false,
+          "samples": 2089,
+          "seconds": 0.004462291999999479
+        },
+        {
+          "found": false,
+          "samples": 1912,
+          "seconds": 0.004464125000001928
+        },
+        {
+          "found": false,
+          "samples": 2077,
+          "seconds": 0.004464625000000666
+        }
+      ]
+    },
+    {
+      "name": "loop_dependent_fallback",
+      "origin": "synthetic",
+      "expected": "incomplete",
+      "symbolic": {
+        "status": "incomplete",
+        "reason": "Loop bound reached or helper coverage unresolved",
+        "loop_bound": 4,
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 14,
+              "solver_checks": 24,
+              "pruned": 0,
+              "merged": 4,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 14,
+              "solver_checks": 24,
+              "pruned": 0,
+              "merged": 4,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.008811
         }
       },
       "random": []
+    },
+    {
+      "name": "sum_unbounded_refactor",
+      "origin": "synthetic",
+      "expected": "equivalent",
+      "symbolic": {
+        "status": "equivalent",
+        "scope": "all inputs satisfying the constraint",
+        "paths": [
+          2,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 2,
+          "versions": [
+            {
+              "states": 7,
+              "solver_checks": 7,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 1,
+              "loop_proof_checks": 5
+            },
+            {
+              "states": 8,
+              "solver_checks": 8,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 1,
+              "loop_proof_checks": 5
+            }
+          ],
+          "loop_proofs": [
+            [
+              {
+                "line": 3,
+                "kind": "For",
+                "method": "inductive_affine",
+                "counter": "i",
+                "step": 1,
+                "iterations": "If(n <= 0, 0, n)",
+                "invariant": {
+                  "total": "(iteration!2455*(-1 + iteration!2455))/2"
+                },
+                "obligations": {
+                  "initialization": "proved",
+                  "preservation": "proved",
+                  "guard_before_exit": "proved",
+                  "exit": "proved",
+                  "termination": "proved"
+                },
+                "ranking_function": "iterations - iteration",
+                "smt2": {
+                  "initialization": "; benchmark generated from python API\n(set-info :status unknown)\n(assert\n true)\n(assert\n true)\n(assert\n (let (($x98 (and (= 0 0))))\n(not $x98)))\n(check-sat)\n",
+                  "preservation": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun iteration!2455 () Int)\n(declare-fun n () Int)\n(assert\n true)\n(assert\n true)\n(assert\n (let ((?x202 (div (* iteration!2455 (+ 1 iteration!2455)) 2)))\n(let ((?x76 (+ 0 (* iteration!2455 1))))\n(let ((?x308 (div (* iteration!2455 (+ (- 1) iteration!2455)) 2)))\n(let ((?x288 (+ ?x308 ?x76)))\n(let (($x209 (and (= ?x288 ?x202))))\n(let (($x408 (>= iteration!2455 0)))\n(let (($x166 (and $x408 (< iteration!2455 (ite (<= n 0) 0 n)))))\n(let (($x85 (=> $x166 $x209)))\n(not $x85))))))))))\n(check-sat)\n",
+                  "guard_before_exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2455 () Int)\n(assert\n true)\n(assert\n true)\n(assert\n (let (($x408 (>= iteration!2455 0)))\n(let (($x166 (and $x408 (< iteration!2455 (ite (<= n 0) 0 n)))))\n(let (($x293 (=> $x166 (< (+ 0 (* iteration!2455 1)) n))))\n(not $x293)))))\n(check-sat)\n",
+                  "exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n true)\n(assert\n true)\n(assert\n (let (($x349 (not (< (+ 0 (* (ite (<= n 0) 0 n) 1)) n))))\n(not $x349)))\n(check-sat)\n",
+                  "termination": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n true)\n(assert\n true)\n(assert\n (let (($x290 (<= n 0)))\n(let ((?x358 (ite $x290 0 n)))\n(let (($x381 (>= ?x358 0)))\n(not $x381)))))\n(check-sat)\n"
+                }
+              }
+            ],
+            [
+              {
+                "line": 4,
+                "kind": "While",
+                "method": "inductive_affine",
+                "counter": "i",
+                "step": 1,
+                "iterations": "If(n <= 0, 0, n)",
+                "invariant": {
+                  "i": "iteration!2459",
+                  "total": "(iteration!2459*(-1 + iteration!2459))/2"
+                },
+                "obligations": {
+                  "initialization": "proved",
+                  "preservation": "proved",
+                  "guard_before_exit": "proved",
+                  "exit": "proved",
+                  "termination": "proved"
+                },
+                "ranking_function": "iterations - iteration",
+                "smt2": {
+                  "initialization": "; benchmark generated from python API\n(set-info :status unknown)\n(assert\n true)\n(assert\n true)\n(assert\n (let (($x68 (= 0 0)))\n(let (($x100 (and $x68 $x68)))\n(not $x100))))\n(check-sat)\n",
+                  "preservation": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun iteration!2459 () Int)\n(declare-fun n () Int)\n(assert\n true)\n(assert\n true)\n(assert\n (let ((?x33 (div (* iteration!2459 (+ 1 iteration!2459)) 2)))\n(let ((?x89 (div (* iteration!2459 (+ (- 1) iteration!2459)) 2)))\n(let ((?x355 (+ ?x89 iteration!2459)))\n(let (($x96 (and (= (+ iteration!2459 1) (+ 1 iteration!2459)) (= ?x355 ?x33))))\n(let (($x322 (>= iteration!2459 0)))\n(let (($x162 (and $x322 (< iteration!2459 (ite (<= n 0) 0 n)))))\n(let (($x202 (=> $x162 $x96)))\n(not $x202)))))))))\n(check-sat)\n",
+                  "guard_before_exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2459 () Int)\n(assert\n true)\n(assert\n true)\n(assert\n (let (($x322 (>= iteration!2459 0)))\n(let (($x162 (and $x322 (< iteration!2459 (ite (<= n 0) 0 n)))))\n(let (($x118 (=> $x162 (and (< iteration!2459 n)))))\n(not $x118)))))\n(check-sat)\n",
+                  "exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n true)\n(assert\n true)\n(assert\n (let (($x198 (not (and (< (ite (<= n 0) 0 n) n)))))\n(not $x198)))\n(check-sat)\n",
+                  "termination": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n true)\n(assert\n true)\n(assert\n (let (($x290 (<= n 0)))\n(let ((?x358 (ite $x290 0 n)))\n(let (($x1810 (>= ?x358 0)))\n(not $x1810)))))\n(check-sat)\n"
+                }
+              }
+            ]
+          ],
+          "elapsed_seconds": 0.008804
+        }
+      },
+      "random": [
+        {
+          "found": false,
+          "samples": 825,
+          "seconds": 0.008821000000001078
+        },
+        {
+          "found": false,
+          "samples": 818,
+          "seconds": 0.008815208000001462
+        },
+        {
+          "found": false,
+          "samples": 778,
+          "seconds": 0.008824457999999424
+        }
+      ]
+    },
+    {
+      "name": "sum_unbounded_mutant",
+      "origin": "synthetic",
+      "expected": "different",
+      "symbolic": {
+        "status": "different",
+        "inputs": {
+          "n": 1
+        },
+        "old": {
+          "kind": "return",
+          "value": 0,
+          "type": "int",
+          "line": 5
+        },
+        "new": {
+          "kind": "return",
+          "value": 1,
+          "type": "int",
+          "line": 7
+        },
+        "replay": {
+          "verified": true,
+          "old": {
+            "kind": "return",
+            "value": 0,
+            "type": "int",
+            "trace": [
+              2,
+              3,
+              4,
+              3,
+              5
+            ]
+          },
+          "new": {
+            "kind": "return",
+            "value": 1,
+            "type": "int",
+            "trace": [
+              2,
+              3,
+              4,
+              5,
+              6,
+              4,
+              7
+            ]
+          }
+        },
+        "scope": "completed paths",
+        "paths": [
+          2,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 7,
+              "solver_checks": 7,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 1,
+              "loop_proof_checks": 5
+            },
+            {
+              "states": 8,
+              "solver_checks": 8,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 1,
+              "loop_proof_checks": 5
+            }
+          ],
+          "loop_proofs": [
+            [
+              {
+                "line": 3,
+                "kind": "For",
+                "method": "inductive_affine",
+                "counter": "i",
+                "step": 1,
+                "iterations": "If(n <= 0, 0, n)",
+                "invariant": {
+                  "total": "(iteration!2463*(-1 + iteration!2463))/2"
+                },
+                "obligations": {
+                  "initialization": "proved",
+                  "preservation": "proved",
+                  "guard_before_exit": "proved",
+                  "exit": "proved",
+                  "termination": "proved"
+                },
+                "ranking_function": "iterations - iteration",
+                "smt2": {
+                  "initialization": "; benchmark generated from python API\n(set-info :status unknown)\n(assert\n true)\n(assert\n true)\n(assert\n (let (($x308 (and (= 0 0))))\n(not $x308)))\n(check-sat)\n",
+                  "preservation": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun iteration!2463 () Int)\n(declare-fun n () Int)\n(assert\n true)\n(assert\n true)\n(assert\n (let ((?x12 (div (* iteration!2463 (+ 1 iteration!2463)) 2)))\n(let ((?x248 (+ 0 (* iteration!2463 1))))\n(let ((?x192 (div (* iteration!2463 (+ (- 1) iteration!2463)) 2)))\n(let ((?x316 (+ ?x192 ?x248)))\n(let (($x365 (and (= ?x316 ?x12))))\n(let (($x162 (>= iteration!2463 0)))\n(let (($x321 (and $x162 (< iteration!2463 (ite (<= n 0) 0 n)))))\n(let (($x8 (=> $x321 $x365)))\n(not $x8))))))))))\n(check-sat)\n",
+                  "guard_before_exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2463 () Int)\n(assert\n true)\n(assert\n true)\n(assert\n (let (($x162 (>= iteration!2463 0)))\n(let (($x321 (and $x162 (< iteration!2463 (ite (<= n 0) 0 n)))))\n(let (($x1810 (=> $x321 (< (+ 0 (* iteration!2463 1)) n))))\n(not $x1810)))))\n(check-sat)\n",
+                  "exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n true)\n(assert\n true)\n(assert\n (let (($x85 (not (< (+ 0 (* (ite (<= n 0) 0 n) 1)) n))))\n(not $x85)))\n(check-sat)\n",
+                  "termination": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n true)\n(assert\n true)\n(assert\n (let (($x374 (<= n 0)))\n(let ((?x16 (ite $x374 0 n)))\n(let (($x423 (>= ?x16 0)))\n(not $x423)))))\n(check-sat)\n"
+                }
+              }
+            ],
+            [
+              {
+                "line": 4,
+                "kind": "While",
+                "method": "inductive_affine",
+                "counter": "i",
+                "step": 1,
+                "iterations": "If(n <= 0, 0, n)",
+                "invariant": {
+                  "i": "iteration!2467",
+                  "total": "iteration!2467 + (iteration!2467*(-1 + iteration!2467))/2"
+                },
+                "obligations": {
+                  "initialization": "proved",
+                  "preservation": "proved",
+                  "guard_before_exit": "proved",
+                  "exit": "proved",
+                  "termination": "proved"
+                },
+                "ranking_function": "iterations - iteration",
+                "smt2": {
+                  "initialization": "; benchmark generated from python API\n(set-info :status unknown)\n(assert\n true)\n(assert\n true)\n(assert\n (let (($x12 (= 0 0)))\n(let (($x355 (and $x12 $x12)))\n(not $x355))))\n(check-sat)\n",
+                  "preservation": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun iteration!2467 () Int)\n(declare-fun n () Int)\n(assert\n true)\n(assert\n true)\n(assert\n (let ((?x198 (+ 1 iteration!2467 (div (* iteration!2467 (+ 1 iteration!2467)) 2))))\n(let ((?x194 (+ iteration!2467 1)))\n(let ((?x184 (+ iteration!2467 (div (* iteration!2467 (+ (- 1) iteration!2467)) 2))))\n(let ((?x315 (+ ?x184 ?x194)))\n(let (($x114 (and (= ?x194 (+ 1 iteration!2467)) (= ?x315 ?x198))))\n(let (($x196 (>= iteration!2467 0)))\n(let (($x33 (and $x196 (< iteration!2467 (ite (<= n 0) 0 n)))))\n(let (($x248 (=> $x33 $x114)))\n(not $x248))))))))))\n(check-sat)\n",
+                  "guard_before_exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2467 () Int)\n(assert\n true)\n(assert\n true)\n(assert\n (let (($x196 (>= iteration!2467 0)))\n(let (($x33 (and $x196 (< iteration!2467 (ite (<= n 0) 0 n)))))\n(let (($x77 (=> $x33 (and (< iteration!2467 n)))))\n(not $x77)))))\n(check-sat)\n",
+                  "exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n true)\n(assert\n true)\n(assert\n (let (($x174 (not (and (< (ite (<= n 0) 0 n) n)))))\n(not $x174)))\n(check-sat)\n",
+                  "termination": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n true)\n(assert\n true)\n(assert\n (let (($x374 (<= n 0)))\n(let ((?x16 (ite $x374 0 n)))\n(let (($x162 (>= ?x16 0)))\n(not $x162)))))\n(check-sat)\n"
+                }
+              }
+            ]
+          ],
+          "elapsed_seconds": 0.092847
+        }
+      },
+      "random": [
+        {
+          "found": true,
+          "samples": 1,
+          "seconds": 3.3667000000292546e-05
+        },
+        {
+          "found": true,
+          "samples": 2,
+          "seconds": 2.758300000138547e-05
+        },
+        {
+          "found": true,
+          "samples": 1,
+          "seconds": 1.2292000000968528e-05
+        }
+      ]
     },
     {
       "name": "nonlinear_rejected",
@@ -1313,10 +2142,15 @@
               "pruned": 0,
               "merged": 0,
               "summary_builds": 0,
-              "summary_hits": 0
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
             }
           ],
-          "elapsed_seconds": 0.000677
+          "loop_proofs": [
+            []
+          ],
+          "elapsed_seconds": 0.000947
         }
       },
       "random": []
@@ -1342,7 +2176,9 @@
               "pruned": 0,
               "merged": 0,
               "summary_builds": 1,
-              "summary_hits": 1
+              "summary_hits": 1,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
             },
             {
               "states": 1,
@@ -1350,27 +2186,33 @@
               "pruned": 0,
               "merged": 0,
               "summary_builds": 0,
-              "summary_hits": 0
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
             }
           ],
-          "elapsed_seconds": 0.00192
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.001866
         }
       },
       "random": [
         {
           "found": false,
-          "samples": 1883,
-          "seconds": 0.0019247500000005857
+          "samples": 1859,
+          "seconds": 0.0018665840000018363
         },
         {
           "found": false,
-          "samples": 1870,
-          "seconds": 0.0019205830000004198
+          "samples": 1854,
+          "seconds": 0.0018668750000010448
         },
         {
           "found": false,
-          "samples": 1931,
-          "seconds": 0.0019207500000000266
+          "samples": 1646,
+          "seconds": 0.0018672920000000204
         }
       ]
     },
@@ -1437,7 +2279,9 @@
               "pruned": 0,
               "merged": 0,
               "summary_builds": 1,
-              "summary_hits": 1
+              "summary_hits": 1,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
             },
             {
               "states": 4,
@@ -1445,27 +2289,33 @@
               "pruned": 0,
               "merged": 0,
               "summary_builds": 1,
-              "summary_hits": 1
+              "summary_hits": 1,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
             }
           ],
-          "elapsed_seconds": 0.083744
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.086405
         }
       },
       "random": [
         {
           "found": true,
           "samples": 3,
-          "seconds": 1.3457999999744175e-05
+          "seconds": 2.3999999999801958e-05
         },
         {
           "found": true,
           "samples": 1,
-          "seconds": 2.7920000000847267e-06
+          "seconds": 5.166000001111115e-06
         },
         {
           "found": true,
           "samples": 3,
-          "seconds": 4.666000000597137e-06
+          "seconds": 6.500000001352646e-06
         }
       ]
     }
@@ -1474,167 +2324,225 @@
     {
       "fixture": "branch_merging",
       "mode": "all",
-      "seconds": 0.009308,
+      "seconds": 0.009078,
       "states": 23,
       "solver_checks": 23,
       "pruned": 0,
       "merged": 7,
       "summary_builds": 0,
-      "summary_hits": 0
+      "summary_hits": 0,
+      "loop_summaries": 0,
+      "loop_proof_checks": 0
     },
     {
       "fixture": "branch_merging",
       "mode": "no_merge",
-      "seconds": 0.337331,
+      "seconds": 0.491139,
       "states": 216,
       "solver_checks": 216,
       "pruned": 30,
       "merged": 0,
       "summary_builds": 0,
-      "summary_hits": 0
+      "summary_hits": 0,
+      "loop_summaries": 0,
+      "loop_proof_checks": 0
     },
     {
       "fixture": "branch_merging",
       "mode": "no_prune",
-      "seconds": 0.006204,
+      "seconds": 0.006246,
       "states": 23,
       "solver_checks": 0,
       "pruned": 0,
       "merged": 7,
       "summary_builds": 0,
-      "summary_hits": 0
+      "summary_hits": 0,
+      "loop_summaries": 0,
+      "loop_proof_checks": 0
     },
     {
       "fixture": "branch_merging",
       "mode": "no_summaries",
-      "seconds": 0.008236,
+      "seconds": 0.008313,
       "states": 23,
       "solver_checks": 23,
       "pruned": 0,
       "merged": 7,
       "summary_builds": 0,
-      "summary_hits": 0
+      "summary_hits": 0,
+      "loop_summaries": 0,
+      "loop_proof_checks": 0
     },
     {
       "fixture": "branch_merging",
       "mode": "baseline",
-      "seconds": 0.471116,
+      "seconds": 0.473361,
       "states": 510,
       "solver_checks": 0,
       "pruned": 0,
       "merged": 0,
       "summary_builds": 0,
-      "summary_hits": 0
+      "summary_hits": 0,
+      "loop_summaries": 0,
+      "loop_proof_checks": 0
     },
     {
       "fixture": "infeasible_pruning",
       "mode": "all",
-      "seconds": 0.007644,
+      "seconds": 0.008033,
       "states": 23,
       "solver_checks": 23,
       "pruned": 7,
       "merged": 0,
       "summary_builds": 0,
-      "summary_hits": 0
+      "summary_hits": 0,
+      "loop_summaries": 0,
+      "loop_proof_checks": 0
     },
     {
       "fixture": "infeasible_pruning",
       "mode": "no_merge",
-      "seconds": 0.00708,
+      "seconds": 0.007224,
       "states": 23,
       "solver_checks": 23,
       "pruned": 7,
       "merged": 0,
       "summary_builds": 0,
-      "summary_hits": 0
+      "summary_hits": 0,
+      "loop_summaries": 0,
+      "loop_proof_checks": 0
     },
     {
       "fixture": "infeasible_pruning",
       "mode": "no_prune",
-      "seconds": 0.006293,
+      "seconds": 0.006335,
       "states": 23,
       "solver_checks": 0,
       "pruned": 0,
       "merged": 7,
       "summary_builds": 0,
-      "summary_hits": 0
+      "summary_hits": 0,
+      "loop_summaries": 0,
+      "loop_proof_checks": 0
     },
     {
       "fixture": "infeasible_pruning",
       "mode": "no_summaries",
-      "seconds": 0.006923,
+      "seconds": 0.006919,
       "states": 23,
       "solver_checks": 23,
       "pruned": 7,
       "merged": 0,
       "summary_builds": 0,
-      "summary_hits": 0
+      "summary_hits": 0,
+      "loop_summaries": 0,
+      "loop_proof_checks": 0
     },
     {
       "fixture": "infeasible_pruning",
       "mode": "baseline",
-      "seconds": 0.486757,
+      "seconds": 0.492175,
       "states": 510,
       "solver_checks": 0,
       "pruned": 0,
       "merged": 0,
       "summary_builds": 0,
-      "summary_hits": 0
+      "summary_hits": 0,
+      "loop_summaries": 0,
+      "loop_proof_checks": 0
     },
     {
       "fixture": "summary_reuse",
       "mode": "all",
-      "seconds": 0.00498,
+      "seconds": 0.005116,
       "states": 2,
       "solver_checks": 2,
       "pruned": 0,
       "merged": 0,
       "summary_builds": 1,
-      "summary_hits": 19
+      "summary_hits": 19,
+      "loop_summaries": 0,
+      "loop_proof_checks": 0
     },
     {
       "fixture": "summary_reuse",
       "mode": "no_merge",
-      "seconds": 0.004692,
+      "seconds": 0.004999,
       "states": 2,
       "solver_checks": 2,
       "pruned": 0,
       "merged": 0,
       "summary_builds": 1,
-      "summary_hits": 19
+      "summary_hits": 19,
+      "loop_summaries": 0,
+      "loop_proof_checks": 0
     },
     {
       "fixture": "summary_reuse",
       "mode": "no_prune",
-      "seconds": 0.004531,
+      "seconds": 0.00502,
       "states": 2,
       "solver_checks": 0,
       "pruned": 0,
       "merged": 0,
       "summary_builds": 1,
-      "summary_hits": 19
+      "summary_hits": 19,
+      "loop_summaries": 0,
+      "loop_proof_checks": 0
     },
     {
       "fixture": "summary_reuse",
       "mode": "no_summaries",
-      "seconds": 0.00808,
+      "seconds": 0.008552,
       "states": 21,
       "solver_checks": 21,
       "pruned": 0,
       "merged": 0,
       "summary_builds": 20,
-      "summary_hits": 0
+      "summary_hits": 0,
+      "loop_summaries": 0,
+      "loop_proof_checks": 0
     },
     {
       "fixture": "summary_reuse",
       "mode": "baseline",
-      "seconds": 0.007148,
+      "seconds": 0.006719,
       "states": 21,
       "solver_checks": 0,
       "pruned": 0,
       "merged": 0,
       "summary_builds": 20,
-      "summary_hits": 0
+      "summary_hits": 0,
+      "loop_summaries": 0,
+      "loop_proof_checks": 0
+    },
+    {
+      "fixture": "unbounded_loop",
+      "mode": "all",
+      "seconds": 0.007568,
+      "states": 8,
+      "solver_checks": 8,
+      "pruned": 0,
+      "merged": 0,
+      "summary_builds": 0,
+      "summary_hits": 0,
+      "loop_summaries": 1,
+      "loop_proof_checks": 5,
+      "status": "equivalent"
+    },
+    {
+      "fixture": "unbounded_loop",
+      "mode": "no_accelerate",
+      "seconds": 0.002866,
+      "states": 4,
+      "solver_checks": 6,
+      "pruned": 0,
+      "merged": 0,
+      "summary_builds": 0,
+      "summary_hits": 0,
+      "loop_summaries": 0,
+      "loop_proof_checks": 0,
+      "status": "incomplete"
     }
   ]
 }

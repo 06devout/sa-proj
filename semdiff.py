@@ -15,6 +15,7 @@ def main():
     parser.add_argument('--loop-bound', type=int, default=16)
     parser.add_argument('--max-states', type=int, default=20000)
     parser.add_argument('--max-pairs', type=int, default=100000)
+    parser.add_argument('--no-accelerate', action='store_true', help='Use bounded loop unfolding only')
     parser.add_argument('--no-prune', action='store_true')
     parser.add_argument('--no-merge', action='store_true')
     parser.add_argument('--no-summaries', action='store_true')
@@ -25,7 +26,7 @@ def main():
     result = compare(args.old, args.new, args.function, args.assume, args.timeout,
                      loop_bound=args.loop_bound, max_states=args.max_states, max_pairs=args.max_pairs,
                      prune=not args.no_prune, merge=not args.no_merge, summaries=not args.no_summaries,
-                     export=args.export_test)
+                     export=args.export_test, accelerate=not args.no_accelerate)
     print(json.dumps(result, ensure_ascii=False, indent=2))
     return {'equivalent': 0, 'different': 1}.get(result['status'], 2)
 

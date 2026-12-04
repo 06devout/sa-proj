@@ -1,12 +1,18 @@
 {
   "passed": true,
   "python": "3.9.6",
-  "unit_tests": 45,
-  "benchmark_cases": 20,
-  "ablation_runs": 15,
+  "unit_tests": 63,
+  "benchmark_cases": 26,
+  "ablation_runs": 17,
   "exhaustive_generated_pairs": 80,
   "exhaustive_inputs_per_generated_pair": 81,
   "optimization_modes_per_generated_pair": 2,
+  "loop_oracle_configurations": 24,
+  "loop_oracle_inputs_per_configuration": 11,
+  "progression_oracle_configurations": 8,
+  "progression_oracle_inputs_per_configuration": 11,
+  "rechecked_loop_obligations": 60,
   "standalone_counterexample_test": "passed",
-  "elapsed_seconds": 17.191
+  "unbounded_loop_cli": "passed",
+  "elapsed_seconds": 20.801
 }

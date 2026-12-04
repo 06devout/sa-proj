@@ -35,13 +35,14 @@ def differs(left, right):
 
 def compare(old, new, function, assume='True', timeout=5000, *, loop_bound=16,
             max_states=20000, max_pairs=100000, prune=True, merge=True, summaries=True,
-            export=None):
+            export=None, accelerate=True):
     started = time.perf_counter()
     stats = {'pair_checks': 0, 'pairs_considered': 0}
     executors = []
-    options = Options(timeout, loop_bound, max_states, max_pairs, prune, merge, summaries)
+    options = Options(timeout, loop_bound, max_states, max_pairs, prune, merge, summaries, accelerate)
     def finish(status, **details):
         stats['versions'] = [executor.stats for executor in executors]
+        stats['loop_proofs'] = [executor.loop_proofs for executor in executors]
         stats['elapsed_seconds'] = round(time.perf_counter() - started, 6)
         return {'status': status, **details, 'stats': stats}
     try:
