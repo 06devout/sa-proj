@@ -1,0 +1,67 @@
+{
+  "status": "different",
+  "inputs": {
+    "subtotal": 10000,
+    "discount": 2000
+  },
+  "old": {
+    "kind": "return",
+    "value": true,
+    "type": "bool",
+    "line": 2
+  },
+  "new": {
+    "kind": "return",
+    "value": false,
+    "type": "bool",
+    "line": 4
+  },
+  "replay": {
+    "verified": true,
+    "old": {
+      "kind": "return",
+      "value": true,
+      "type": "bool",
+      "trace": [
+        2
+      ]
+    },
+    "new": {
+      "kind": "return",
+      "value": false,
+      "type": "bool",
+      "trace": [
+        2,
+        4
+      ]
+    }
+  },
+  "scope": "completed paths",
+  "paths": [
+    1,
+    2
+  ],
+  "stats": {
+    "pair_checks": 2,
+    "pairs_considered": 2,
+    "versions": [
+      {
+        "states": 1,
+        "solver_checks": 1,
+        "pruned": 0,
+        "merged": 0,
+        "summary_builds": 0,
+        "summary_hits": 0
+      },
+      {
+        "states": 3,
+        "solver_checks": 3,
+        "pruned": 0,
+        "merged": 0,
+        "summary_builds": 0,
+        "summary_hits": 0
+      }
+    ],
+    "elapsed_seconds": 0.086875
+  }
+}

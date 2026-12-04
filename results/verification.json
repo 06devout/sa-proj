@@ -1,0 +1,12 @@
+{
+  "passed": true,
+  "python": "3.9.6",
+  "unit_tests": 45,
+  "benchmark_cases": 20,
+  "ablation_runs": 15,
+  "exhaustive_generated_pairs": 80,
+  "exhaustive_inputs_per_generated_pair": 81,
+  "optimization_modes_per_generated_pair": 2,
+  "standalone_counterexample_test": "passed",
+  "elapsed_seconds": 17.191
+}

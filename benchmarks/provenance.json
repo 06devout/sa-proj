@@ -1,0 +1,46 @@
+[
+  {
+    "function": "isleap",
+    "file": "calendar.py.txt",
+    "version": "CPython v3.13.0",
+    "original_lines": [
+      141,
+      143
+    ],
+    "sha256": "55743baf28c98e2bcf49a9be3922061f4daa9127b26443e34119b21794b2cccd",
+    "adaptation": "Added int parameter annotations only; function body AST unchanged"
+  },
+  {
+    "function": "leapdays",
+    "file": "calendar.py.txt",
+    "version": "CPython v3.13.0",
+    "original_lines": [
+      146,
+      151
+    ],
+    "sha256": "55743baf28c98e2bcf49a9be3922061f4daa9127b26443e34119b21794b2cccd",
+    "adaptation": "Added int parameter annotations only; function body AST unchanged"
+  },
+  {
+    "function": "_days_before_year",
+    "file": "pydatetime.py.txt",
+    "version": "CPython v3.13.0",
+    "original_lines": [
+      53,
+      56
+    ],
+    "sha256": "28cc6cdede1c10e581f5855a298717bcef07556450d2be9bfac0427eefdc5731",
+    "adaptation": "Added int parameter annotations only; function body AST unchanged"
+  },
+  {
+    "function": "_cmp",
+    "file": "pydatetime.py.txt",
+    "version": "CPython v3.13.0",
+    "original_lines": [
+      16,
+      17
+    ],
+    "sha256": "28cc6cdede1c10e581f5855a298717bcef07556450d2be9bfac0427eefdc5731",
+    "adaptation": "Added int parameter annotations only; function body AST unchanged"
+  }
+]

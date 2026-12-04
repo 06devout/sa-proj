@@ -1,0 +1,33 @@
+# 项目完整性核对
+
+此表以 README 声明的语言子集和功能为范围。所有本地执行证据由 `scripts/verify.py` 生成。
+
+| 交付 | 实现 | 验证 |
+|---|---|---|
+| 可直接运行的 CLI/API | `semdiff.py`、`analyzer/api.py` | CLI 退出码测试、`results/demo.json` |
+| 多参数分支与提前返回 | `Executor.block` | 阈值测试、生成程序独立穷举 |
+| 局部赋值和状态合并 | `Executor.merge_states` | 开关交叉验证、分支消融 |
+| SMT 剪枝与增量求解 | `Executor.feasible`、路径对查询 | 不可行条件消融、UNKNOWN 故障注入 |
+| 过程间摘要与缓存 | `Executor.call` | 嵌套调用、零参数、缓存命中测试与消融 |
+| 有界循环与覆盖完整性 | `Executor.loop`、覆盖查询 | 恰好达到上限、未完成、无限循环、嵌套循环 |
+| 正负 range、break/continue | `Executor.loop/block` | 独立 Python 结果核对 |
+| 整数除法和取模 | `Executor.expression` | 负整数穷举、CPython 日历案例 |
+| None 与异常观察 | `Outcome`、`differs` | 类型敏感、异常类、隐式返回测试 |
+| 每个反例实际复核 | `analyzer/replay.py` | different 结果强制复核、故障注入 |
+| 可独立运行的反例测试 | `export_test` | 生成后运行、已有文件保留测试 |
+| 资源限制与未完成状态 | `Options`、API 状态分类 | 状态/路径对预算、循环上限、求解与复核超时 |
+| 真实来源评估 | `benchmarks/` | 4 个固定上游函数、哈希和函数体 AST 核对 |
+| 对照与消融实验 | `scripts/run_benchmarks.py` | 20 案例、15 消融运行、同预算随机基线 |
+| 人类可读报告 | `REPORT.md` | 覆盖算法、语义、证据、结果和局限 |
+| 一键复现 | `scripts/verify.py` | `results/verification.json` |
+| CI 配置 | `.github/workflows/ci.yml` | 本地同命令已执行；远程尚待仓库推送后执行 |
+
+## 本地证据
+
+最终数量以 [验证摘要](results/verification.json) 为准。[测试日志](results/tests.txt) 列出每项测试，[实验表](results/RESULTS.md) 展示所有案例和消融结果，[原始数据](results/benchmarks.json) 保存状态、输入、复核、统计与随机测试记录。
+
+生成程序测试包含 80 对程序，每对 81 个输入，共 6480 组独立 CPython 输入核对。每对程序在两种优化配置下运行，共 160 次符号分析。另有 49 对阈值程序与多个专门回归用例。
+
+## 验证边界
+
+本地记录来自 Python 3.9.6 和 Z3 4.13.4。未在本机执行 GitHub Actions 的 Ubuntu/Python 3.12 环境。源码子集、等价观察定义和完整性条件详见 README 与报告。该核对覆盖当前实现声明的功能，未来扩展语义时需同步扩展验证。

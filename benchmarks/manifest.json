@@ -1,0 +1,342 @@
+[
+  {
+    "name": "leap_century_mutant",
+    "old": "cases/leap_century_mutant/old.py",
+    "new": "cases/leap_century_mutant/new.py",
+    "function": "isleap",
+    "assume": "1 <= year <= 9999",
+    "bounds": {
+      "year": [
+        1,
+        9999
+      ]
+    },
+    "expected": "different",
+    "origin": "CPython-derived mutant",
+    "loop_bound": 16
+  },
+  {
+    "name": "leap_refactor",
+    "old": "cases/leap_refactor/old.py",
+    "new": "cases/leap_refactor/new.py",
+    "function": "isleap",
+    "assume": "1 <= year <= 9999",
+    "bounds": {
+      "year": [
+        1,
+        9999
+      ]
+    },
+    "expected": "equivalent",
+    "origin": "CPython-derived refactor",
+    "loop_bound": 16
+  },
+  {
+    "name": "leapdays_off_by_one",
+    "old": "cases/leapdays_off_by_one/old.py",
+    "new": "cases/leapdays_off_by_one/new.py",
+    "function": "leapdays",
+    "assume": "1 <= y1 <= y2 <= 9999",
+    "bounds": {
+      "y1": [
+        1,
+        9999
+      ],
+      "y2": [
+        1,
+        9999
+      ]
+    },
+    "expected": "different",
+    "origin": "CPython-derived mutant",
+    "loop_bound": 16
+  },
+  {
+    "name": "leapdays_refactor",
+    "old": "cases/leapdays_refactor/old.py",
+    "new": "cases/leapdays_refactor/new.py",
+    "function": "leapdays",
+    "assume": "1 <= y1 <= y2 <= 9999",
+    "bounds": {
+      "y1": [
+        1,
+        9999
+      ],
+      "y2": [
+        1,
+        9999
+      ]
+    },
+    "expected": "equivalent",
+    "origin": "CPython-derived refactor",
+    "loop_bound": 16
+  },
+  {
+    "name": "days_century_sign",
+    "old": "cases/days_century_sign/old.py",
+    "new": "cases/days_century_sign/new.py",
+    "function": "_days_before_year",
+    "assume": "1 <= year <= 9999",
+    "bounds": {
+      "year": [
+        1,
+        9999
+      ]
+    },
+    "expected": "different",
+    "origin": "CPython-derived mutant",
+    "loop_bound": 16
+  },
+  {
+    "name": "days_refactor",
+    "old": "cases/days_refactor/old.py",
+    "new": "cases/days_refactor/new.py",
+    "function": "_days_before_year",
+    "assume": "1 <= year <= 9999",
+    "bounds": {
+      "year": [
+        1,
+        9999
+      ]
+    },
+    "expected": "equivalent",
+    "origin": "CPython-derived refactor",
+    "loop_bound": 16
+  },
+  {
+    "name": "compare_equal_mutant",
+    "old": "cases/compare_equal_mutant/old.py",
+    "new": "cases/compare_equal_mutant/new.py",
+    "function": "_cmp",
+    "assume": "-1000000 <= x <= 1000000 and -1000000 <= y <= 1000000",
+    "bounds": {
+      "x": [
+        -1000000,
+        1000000
+      ],
+      "y": [
+        -1000000,
+        1000000
+      ]
+    },
+    "expected": "different",
+    "origin": "CPython-derived mutant",
+    "loop_bound": 16
+  },
+  {
+    "name": "compare_refactor",
+    "old": "cases/compare_refactor/old.py",
+    "new": "cases/compare_refactor/new.py",
+    "function": "_cmp",
+    "assume": "True",
+    "bounds": {
+      "x": [
+        -1000000,
+        1000000
+      ],
+      "y": [
+        -1000000,
+        1000000
+      ]
+    },
+    "expected": "equivalent",
+    "origin": "CPython-derived refactor",
+    "loop_bound": 16
+  },
+  {
+    "name": "rare_boundary",
+    "old": "cases/rare_boundary/old.py",
+    "new": "cases/rare_boundary/new.py",
+    "function": "f",
+    "assume": "0 <= x <= 1000000000",
+    "bounds": {
+      "x": [
+        0,
+        1000000000
+      ]
+    },
+    "expected": "different",
+    "origin": "synthetic",
+    "loop_bound": 16
+  },
+  {
+    "name": "discount_boundary",
+    "old": "cases/discount_boundary/old.py",
+    "new": "cases/discount_boundary/new.py",
+    "function": "f",
+    "assume": "0 <= discount <= subtotal <= 1000000",
+    "bounds": {
+      "subtotal": [
+        0,
+        1000000
+      ],
+      "discount": [
+        0,
+        1000000
+      ]
+    },
+    "expected": "different",
+    "origin": "synthetic",
+    "loop_bound": 16
+  },
+  {
+    "name": "overlapping_priority",
+    "old": "cases/overlapping_priority/old.py",
+    "new": "cases/overlapping_priority/new.py",
+    "function": "f",
+    "assume": "True",
+    "bounds": {
+      "x": [
+        -1000000,
+        1000000
+      ]
+    },
+    "expected": "different",
+    "origin": "synthetic",
+    "loop_bound": 16
+  },
+  {
+    "name": "exception_type",
+    "old": "cases/exception_type/old.py",
+    "new": "cases/exception_type/new.py",
+    "function": "f",
+    "assume": "True",
+    "bounds": {
+      "x": [
+        -1000000,
+        1000000
+      ]
+    },
+    "expected": "different",
+    "origin": "synthetic",
+    "loop_bound": 16
+  },
+  {
+    "name": "clamp_refactor",
+    "old": "cases/clamp_refactor/old.py",
+    "new": "cases/clamp_refactor/new.py",
+    "function": "f",
+    "assume": "True",
+    "bounds": {
+      "x": [
+        -1000000,
+        1000000
+      ]
+    },
+    "expected": "equivalent",
+    "origin": "synthetic",
+    "loop_bound": 16
+  },
+  {
+    "name": "signed_division",
+    "old": "cases/signed_division/old.py",
+    "new": "cases/signed_division/new.py",
+    "function": "f",
+    "assume": "True",
+    "bounds": {
+      "x": [
+        -1000000,
+        1000000
+      ]
+    },
+    "expected": "different",
+    "origin": "synthetic",
+    "loop_bound": 16
+  },
+  {
+    "name": "loop_refactor",
+    "old": "cases/loop_refactor/old.py",
+    "new": "cases/loop_refactor/new.py",
+    "function": "f",
+    "assume": "0 <= n <= 12",
+    "bounds": {
+      "n": [
+        0,
+        12
+      ]
+    },
+    "expected": "equivalent",
+    "origin": "synthetic",
+    "loop_bound": 12
+  },
+  {
+    "name": "loop_mutant",
+    "old": "cases/loop_mutant/old.py",
+    "new": "cases/loop_mutant/new.py",
+    "function": "f",
+    "assume": "0 <= n <= 12",
+    "bounds": {
+      "n": [
+        0,
+        12
+      ]
+    },
+    "expected": "different",
+    "origin": "synthetic",
+    "loop_bound": 12
+  },
+  {
+    "name": "loop_unbounded",
+    "old": "cases/loop_unbounded/old.py",
+    "new": "cases/loop_unbounded/new.py",
+    "function": "f",
+    "assume": "n >= 0",
+    "bounds": {
+      "n": [
+        0,
+        1000000
+      ]
+    },
+    "expected": "incomplete",
+    "origin": "synthetic",
+    "loop_bound": 4
+  },
+  {
+    "name": "nonlinear_rejected",
+    "old": "cases/nonlinear_rejected/old.py",
+    "new": "cases/nonlinear_rejected/new.py",
+    "function": "f",
+    "assume": "True",
+    "bounds": {
+      "x": [
+        -1000000,
+        1000000
+      ]
+    },
+    "expected": "unsupported",
+    "origin": "synthetic",
+    "loop_bound": 16
+  },
+  {
+    "name": "helper_refactor",
+    "old": "cases/helper_refactor/old.py",
+    "new": "cases/helper_refactor/new.py",
+    "function": "f",
+    "assume": "True",
+    "bounds": {
+      "x": [
+        -1000000,
+        1000000
+      ]
+    },
+    "expected": "equivalent",
+    "origin": "synthetic",
+    "loop_bound": 16
+  },
+  {
+    "name": "helper_mutant",
+    "old": "cases/helper_mutant/old.py",
+    "new": "cases/helper_mutant/new.py",
+    "function": "f",
+    "assume": "True",
+    "bounds": {
+      "x": [
+        -1000000,
+        1000000
+      ]
+    },
+    "expected": "different",
+    "origin": "synthetic",
+    "loop_bound": 16
+  }
+]

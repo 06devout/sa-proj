@@ -1,0 +1,50 @@
+test_seeded_programs_against_exhaustive_python (test_differential.DifferentialTests) ... ok
+test_bounded_while (test_engine.EngineTests) ... ok
+test_break_continue_and_nested_loops (test_engine.EngineTests) ... ok
+test_budgets_and_invalid_options (test_engine.EngineTests) ... ok
+test_cli_exit_codes (test_engine.EngineTests) ... ok
+test_compile_validation_checks_unreachable_scoping_errors (test_engine.EngineTests) ... ok
+test_constraint_operators_are_validated (test_engine.EngineTests) ... ok
+test_duplicate_and_missing_functions (test_engine.EngineTests) ... ok
+test_empty_function_and_boolean_path (test_engine.EngineTests) ... ok
+test_explicit_exceptions (test_engine.EngineTests) ... ok
+test_expression_variants (test_engine.EngineTests) ... ok
+test_for_range_step_and_empty (test_engine.EngineTests) ... ok
+test_generated_standalone_test (test_engine.EngineTests) ... ok
+test_helper_loop_coverage (test_engine.EngineTests) ... ok
+test_helper_without_completed_return (test_engine.EngineTests) ... ok
+test_helpers_and_cache (test_engine.EngineTests) ... ok
+test_helpers_reject_raising_and_mixed_types (test_engine.EngineTests) ... ok
+test_infinite_loop_is_incomplete (test_engine.EngineTests) ... ok
+test_input_constraint_calls_rejected (test_engine.EngineTests) ... ok
+test_loop_difference_on_completed_paths (test_engine.EngineTests) ... ok
+test_merge_and_prune_preserve_behavior (test_engine.EngineTests) ... ok
+test_multiple_and_nested_partial_calls (test_engine.EngineTests) ... ok
+test_nested_helpers (test_engine.EngineTests) ... ok
+test_none_and_type_sensitive_returns (test_engine.EngineTests) ... ok
+test_pair_budget_includes_trivially_equal_pairs (test_engine.EngineTests) ... ok
+test_replay_excludes_module_side_effects (test_engine.EngineTests) ... ok
+test_replay_mismatch_fails_closed (test_engine.EngineTests) ... ok
+test_replay_timeout_fails_closed (test_engine.EngineTests) ... ok
+test_signed_floor_and_modulo (test_engine.EngineTests) ... ok
+test_solver_unknown_fails_closed (test_engine.EngineTests) ... ok
+test_strict_types_and_rejections (test_engine.EngineTests) ... ok
+test_unknown_during_coverage_check (test_engine.EngineTests) ... ok
+test_unknown_during_difference_search (test_engine.EngineTests) ... ok
+test_unsupported_in_dead_branch (test_engine.EngineTests) ... ok
+test_zero_argument_helper (test_engine.EngineTests) ... ok
+test_zero_iteration_target_is_undefined (test_engine.EngineTests) ... ok
+test_assignment (test_semdiff.ComparisonTests) ... ok
+test_boolean (test_semdiff.ComparisonTests) ... ok
+test_boundary (test_semdiff.ComparisonTests) ... ok
+test_domain (test_semdiff.ComparisonTests) ... ok
+test_empty (test_semdiff.ComparisonTests) ... ok
+test_exhaustive_thresholds (test_semdiff.ComparisonTests) ... ok
+test_modulo (test_semdiff.ComparisonTests) ... ok
+test_refactoring (test_semdiff.ComparisonTests) ... ok
+test_rejections (test_semdiff.ComparisonTests) ... ok
+
+----------------------------------------------------------------------
+Ran 45 tests in 13.622s
+
+OK

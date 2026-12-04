@@ -1,0 +1,1640 @@
+{
+  "environment": {
+    "python": "3.9.6",
+    "z3": "4.13.4",
+    "platform": "macOS-26.2-arm64-arm-64bit"
+  },
+  "random_repeats": 3,
+  "cases": [
+    {
+      "name": "leap_century_mutant",
+      "origin": "CPython-derived mutant",
+      "expected": "different",
+      "symbolic": {
+        "status": "different",
+        "inputs": {
+          "year": 100
+        },
+        "old": {
+          "kind": "return",
+          "value": false,
+          "type": "bool",
+          "line": 3
+        },
+        "new": {
+          "kind": "return",
+          "value": true,
+          "type": "bool",
+          "line": 3
+        },
+        "replay": {
+          "verified": true,
+          "old": {
+            "kind": "return",
+            "value": false,
+            "type": "bool",
+            "trace": [
+              3
+            ]
+          },
+          "new": {
+            "kind": "return",
+            "value": true,
+            "type": "bool",
+            "trace": [
+              3
+            ]
+          }
+        },
+        "scope": "completed paths",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0
+            },
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0
+            }
+          ],
+          "elapsed_seconds": 0.085872
+        }
+      },
+      "random": [
+        {
+          "found": true,
+          "samples": 196,
+          "seconds": 0.0001921669999997988
+        },
+        {
+          "found": true,
+          "samples": 70,
+          "seconds": 6.424999999943282e-05
+        },
+        {
+          "found": true,
+          "samples": 108,
+          "seconds": 0.00010733400000084714
+        }
+      ]
+    },
+    {
+      "name": "leap_refactor",
+      "origin": "CPython-derived refactor",
+      "expected": "equivalent",
+      "symbolic": {
+        "status": "equivalent",
+        "scope": "all inputs satisfying the constraint",
+        "paths": [
+          1,
+          3
+        ],
+        "stats": {
+          "pair_checks": 3,
+          "pairs_considered": 3,
+          "versions": [
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0
+            },
+            {
+              "states": 5,
+              "solver_checks": 5,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0
+            }
+          ],
+          "elapsed_seconds": 0.004572
+        }
+      },
+      "random": [
+        {
+          "found": false,
+          "samples": 4758,
+          "seconds": 0.004572375000000406
+        },
+        {
+          "found": false,
+          "samples": 4724,
+          "seconds": 0.004572749999999459
+        },
+        {
+          "found": false,
+          "samples": 4579,
+          "seconds": 0.004572542000000013
+        }
+      ]
+    },
+    {
+      "name": "leapdays_off_by_one",
+      "origin": "CPython-derived mutant",
+      "expected": "different",
+      "symbolic": {
+        "status": "different",
+        "inputs": {
+          "y1": 400,
+          "y2": 400
+        },
+        "old": {
+          "kind": "return",
+          "value": 0,
+          "type": "int",
+          "line": 6
+        },
+        "new": {
+          "kind": "return",
+          "value": 1,
+          "type": "int",
+          "line": 6
+        },
+        "replay": {
+          "verified": true,
+          "old": {
+            "kind": "return",
+            "value": 0,
+            "type": "int",
+            "trace": [
+              4,
+              5,
+              6
+            ]
+          },
+          "new": {
+            "kind": "return",
+            "value": 1,
+            "type": "int",
+            "trace": [
+              4,
+              5,
+              6
+            ]
+          }
+        },
+        "scope": "completed paths",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 4,
+              "solver_checks": 4,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0
+            },
+            {
+              "states": 4,
+              "solver_checks": 4,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0
+            }
+          ],
+          "elapsed_seconds": 0.084322
+        }
+      },
+      "random": [
+        {
+          "found": true,
+          "samples": 3,
+          "seconds": 2.4124999999486363e-05
+        },
+        {
+          "found": true,
+          "samples": 2,
+          "seconds": 6.582999999338313e-06
+        },
+        {
+          "found": true,
+          "samples": 7,
+          "seconds": 2.712499999901752e-05
+        }
+      ]
+    },
+    {
+      "name": "leapdays_refactor",
+      "origin": "CPython-derived refactor",
+      "expected": "equivalent",
+      "symbolic": {
+        "status": "equivalent",
+        "scope": "all inputs satisfying the constraint",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 4,
+              "solver_checks": 4,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0
+            },
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 1,
+              "summary_hits": 1
+            }
+          ],
+          "elapsed_seconds": 0.003339
+        }
+      },
+      "random": [
+        {
+          "found": false,
+          "samples": 1325,
+          "seconds": 0.0033392920000014925
+        },
+        {
+          "found": false,
+          "samples": 1334,
+          "seconds": 0.003339874999999992
+        },
+        {
+          "found": false,
+          "samples": 1279,
+          "seconds": 0.0033391250000001094
+        }
+      ]
+    },
+    {
+      "name": "days_century_sign",
+      "origin": "CPython-derived mutant",
+      "expected": "different",
+      "symbolic": {
+        "status": "different",
+        "inputs": {
+          "year": 101
+        },
+        "old": {
+          "kind": "return",
+          "value": 36524,
+          "type": "int",
+          "line": 4
+        },
+        "new": {
+          "kind": "return",
+          "value": 36526,
+          "type": "int",
+          "line": 4
+        },
+        "replay": {
+          "verified": true,
+          "old": {
+            "kind": "return",
+            "value": 36524,
+            "type": "int",
+            "trace": [
+              3,
+              4
+            ]
+          },
+          "new": {
+            "kind": "return",
+            "value": 36526,
+            "type": "int",
+            "trace": [
+              3,
+              4
+            ]
+          }
+        },
+        "scope": "completed paths",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 3,
+              "solver_checks": 3,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0
+            },
+            {
+              "states": 3,
+              "solver_checks": 3,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0
+            }
+          ],
+          "elapsed_seconds": 0.08567
+        }
+      },
+      "random": [
+        {
+          "found": true,
+          "samples": 1,
+          "seconds": 1.279199999970615e-05
+        },
+        {
+          "found": true,
+          "samples": 1,
+          "seconds": 4.083000000321135e-06
+        },
+        {
+          "found": true,
+          "samples": 1,
+          "seconds": 2.4170000010315107e-06
+        }
+      ]
+    },
+    {
+      "name": "days_refactor",
+      "origin": "CPython-derived refactor",
+      "expected": "equivalent",
+      "symbolic": {
+        "status": "equivalent",
+        "scope": "all inputs satisfying the constraint",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 3,
+              "solver_checks": 3,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0
+            },
+            {
+              "states": 3,
+              "solver_checks": 3,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0
+            }
+          ],
+          "elapsed_seconds": 0.004024
+        }
+      },
+      "random": [
+        {
+          "found": false,
+          "samples": 3952,
+          "seconds": 0.004024833000000783
+        },
+        {
+          "found": false,
+          "samples": 3889,
+          "seconds": 0.004024541999999798
+        },
+        {
+          "found": false,
+          "samples": 3914,
+          "seconds": 0.004024874999998929
+        }
+      ]
+    },
+    {
+      "name": "compare_equal_mutant",
+      "origin": "CPython-derived mutant",
+      "expected": "different",
+      "symbolic": {
+        "status": "different",
+        "inputs": {
+          "x": 0,
+          "y": 0
+        },
+        "old": {
+          "kind": "return",
+          "value": 0,
+          "type": "int",
+          "line": 2
+        },
+        "new": {
+          "kind": "return",
+          "value": 1,
+          "type": "int",
+          "line": 2
+        },
+        "replay": {
+          "verified": true,
+          "old": {
+            "kind": "return",
+            "value": 0,
+            "type": "int",
+            "trace": [
+              2
+            ]
+          },
+          "new": {
+            "kind": "return",
+            "value": 1,
+            "type": "int",
+            "trace": [
+              2
+            ]
+          }
+        },
+        "scope": "completed paths",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 1,
+              "solver_checks": 1,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0
+            },
+            {
+              "states": 1,
+              "solver_checks": 1,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0
+            }
+          ],
+          "elapsed_seconds": 0.084331
+        }
+      },
+      "random": [
+        {
+          "found": false,
+          "samples": 66872,
+          "seconds": 0.08433183400000033
+        },
+        {
+          "found": false,
+          "samples": 67860,
+          "seconds": 0.08433187500000017
+        },
+        {
+          "found": false,
+          "samples": 67462,
+          "seconds": 0.08433150000000111
+        }
+      ]
+    },
+    {
+      "name": "compare_refactor",
+      "origin": "CPython-derived refactor",
+      "expected": "equivalent",
+      "symbolic": {
+        "status": "equivalent",
+        "scope": "all inputs satisfying the constraint",
+        "paths": [
+          1,
+          3
+        ],
+        "stats": {
+          "pair_checks": 3,
+          "pairs_considered": 3,
+          "versions": [
+            {
+              "states": 1,
+              "solver_checks": 1,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0
+            },
+            {
+              "states": 5,
+              "solver_checks": 5,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0
+            }
+          ],
+          "elapsed_seconds": 0.002526
+        }
+      },
+      "random": [
+        {
+          "found": false,
+          "samples": 2046,
+          "seconds": 0.002526583999999943
+        },
+        {
+          "found": false,
+          "samples": 2110,
+          "seconds": 0.0025272090000001413
+        },
+        {
+          "found": false,
+          "samples": 2102,
+          "seconds": 0.0025266249999997825
+        }
+      ]
+    },
+    {
+      "name": "rare_boundary",
+      "origin": "synthetic",
+      "expected": "different",
+      "symbolic": {
+        "status": "different",
+        "inputs": {
+          "x": 123456789
+        },
+        "old": {
+          "kind": "return",
+          "value": true,
+          "type": "bool",
+          "line": 2
+        },
+        "new": {
+          "kind": "return",
+          "value": false,
+          "type": "bool",
+          "line": 2
+        },
+        "replay": {
+          "verified": true,
+          "old": {
+            "kind": "return",
+            "value": true,
+            "type": "bool",
+            "trace": [
+              2
+            ]
+          },
+          "new": {
+            "kind": "return",
+            "value": false,
+            "type": "bool",
+            "trace": [
+              2
+            ]
+          }
+        },
+        "scope": "completed paths",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 1,
+              "solver_checks": 1,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0
+            },
+            {
+              "states": 1,
+              "solver_checks": 1,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0
+            }
+          ],
+          "elapsed_seconds": 0.087931
+        }
+      },
+      "random": [
+        {
+          "found": false,
+          "samples": 100979,
+          "seconds": 0.08793137500000014
+        },
+        {
+          "found": false,
+          "samples": 101802,
+          "seconds": 0.08793183300000074
+        },
+        {
+          "found": false,
+          "samples": 101075,
+          "seconds": 0.08793125000000046
+        }
+      ]
+    },
+    {
+      "name": "discount_boundary",
+      "origin": "synthetic",
+      "expected": "different",
+      "symbolic": {
+        "status": "different",
+        "inputs": {
+          "subtotal": 10000,
+          "discount": 2000
+        },
+        "old": {
+          "kind": "return",
+          "value": true,
+          "type": "bool",
+          "line": 2
+        },
+        "new": {
+          "kind": "return",
+          "value": false,
+          "type": "bool",
+          "line": 2
+        },
+        "replay": {
+          "verified": true,
+          "old": {
+            "kind": "return",
+            "value": true,
+            "type": "bool",
+            "trace": [
+              2
+            ]
+          },
+          "new": {
+            "kind": "return",
+            "value": false,
+            "type": "bool",
+            "trace": [
+              2
+            ]
+          }
+        },
+        "scope": "completed paths",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 1,
+              "solver_checks": 1,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0
+            },
+            {
+              "states": 1,
+              "solver_checks": 1,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0
+            }
+          ],
+          "elapsed_seconds": 0.100219
+        }
+      },
+      "random": [
+        {
+          "found": false,
+          "samples": 47351,
+          "seconds": 0.10021970899999921
+        },
+        {
+          "found": false,
+          "samples": 46941,
+          "seconds": 0.10021950000000146
+        },
+        {
+          "found": false,
+          "samples": 46212,
+          "seconds": 0.10021949999999968
+        }
+      ]
+    },
+    {
+      "name": "overlapping_priority",
+      "origin": "synthetic",
+      "expected": "different",
+      "symbolic": {
+        "status": "different",
+        "inputs": {
+          "x": 100
+        },
+        "old": {
+          "kind": "return",
+          "value": 1,
+          "type": "int",
+          "line": 3
+        },
+        "new": {
+          "kind": "return",
+          "value": 2,
+          "type": "int",
+          "line": 3
+        },
+        "replay": {
+          "verified": true,
+          "old": {
+            "kind": "return",
+            "value": 1,
+            "type": "int",
+            "trace": [
+              2,
+              3
+            ]
+          },
+          "new": {
+            "kind": "return",
+            "value": 2,
+            "type": "int",
+            "trace": [
+              2,
+              3
+            ]
+          }
+        },
+        "scope": "completed paths",
+        "paths": [
+          3,
+          2
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 5,
+              "solver_checks": 5,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0
+            },
+            {
+              "states": 5,
+              "solver_checks": 5,
+              "pruned": 1,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0
+            }
+          ],
+          "elapsed_seconds": 0.083935
+        }
+      },
+      "random": [
+        {
+          "found": true,
+          "samples": 1,
+          "seconds": 1.0540999999975043e-05
+        },
+        {
+          "found": true,
+          "samples": 2,
+          "seconds": 4.083999998627519e-06
+        },
+        {
+          "found": true,
+          "samples": 1,
+          "seconds": 1.958000000357174e-06
+        }
+      ]
+    },
+    {
+      "name": "exception_type",
+      "origin": "synthetic",
+      "expected": "different",
+      "symbolic": {
+        "status": "different",
+        "inputs": {
+          "x": -1
+        },
+        "old": {
+          "kind": "exception",
+          "value": "AssertionError",
+          "type": "exception",
+          "line": 2
+        },
+        "new": {
+          "kind": "exception",
+          "value": "ValueError",
+          "type": "exception",
+          "line": 3
+        },
+        "replay": {
+          "verified": true,
+          "old": {
+            "kind": "exception",
+            "value": "AssertionError",
+            "type": "exception",
+            "trace": [
+              2
+            ]
+          },
+          "new": {
+            "kind": "exception",
+            "value": "ValueError",
+            "type": "exception",
+            "trace": [
+              2,
+              3
+            ]
+          }
+        },
+        "scope": "completed paths",
+        "paths": [
+          2,
+          2
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0
+            },
+            {
+              "states": 3,
+              "solver_checks": 3,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0
+            }
+          ],
+          "elapsed_seconds": 0.083351
+        }
+      },
+      "random": [
+        {
+          "found": true,
+          "samples": 3,
+          "seconds": 1.4584000000539277e-05
+        },
+        {
+          "found": true,
+          "samples": 1,
+          "seconds": 3.041000001147154e-06
+        },
+        {
+          "found": true,
+          "samples": 3,
+          "seconds": 4.8340000002866645e-06
+        }
+      ]
+    },
+    {
+      "name": "clamp_refactor",
+      "origin": "synthetic",
+      "expected": "equivalent",
+      "symbolic": {
+        "status": "equivalent",
+        "scope": "all inputs satisfying the constraint",
+        "paths": [
+          1,
+          3
+        ],
+        "stats": {
+          "pair_checks": 3,
+          "pairs_considered": 3,
+          "versions": [
+            {
+              "states": 1,
+              "solver_checks": 1,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0
+            },
+            {
+              "states": 5,
+              "solver_checks": 5,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0
+            }
+          ],
+          "elapsed_seconds": 0.002309
+        }
+      },
+      "random": [
+        {
+          "found": false,
+          "samples": 2276,
+          "seconds": 0.0023095830000006146
+        },
+        {
+          "found": false,
+          "samples": 2348,
+          "seconds": 0.002309666999998683
+        },
+        {
+          "found": false,
+          "samples": 2451,
+          "seconds": 0.0023093330000012458
+        }
+      ]
+    },
+    {
+      "name": "signed_division",
+      "origin": "synthetic",
+      "expected": "different",
+      "symbolic": {
+        "status": "different",
+        "inputs": {
+          "x": 1
+        },
+        "old": {
+          "kind": "return",
+          "value": 0,
+          "type": "int",
+          "line": 2
+        },
+        "new": {
+          "kind": "return",
+          "value": 1,
+          "type": "int",
+          "line": 2
+        },
+        "replay": {
+          "verified": true,
+          "old": {
+            "kind": "return",
+            "value": 0,
+            "type": "int",
+            "trace": [
+              2
+            ]
+          },
+          "new": {
+            "kind": "return",
+            "value": 1,
+            "type": "int",
+            "trace": [
+              2
+            ]
+          }
+        },
+        "scope": "completed paths",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 1,
+              "solver_checks": 1,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0
+            },
+            {
+              "states": 1,
+              "solver_checks": 1,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0
+            }
+          ],
+          "elapsed_seconds": 0.082303
+        }
+      },
+      "random": [
+        {
+          "found": true,
+          "samples": 1,
+          "seconds": 1.1208000000095808e-05
+        },
+        {
+          "found": true,
+          "samples": 1,
+          "seconds": 2.5829999987792007e-06
+        },
+        {
+          "found": true,
+          "samples": 2,
+          "seconds": 3.082999999293179e-06
+        }
+      ]
+    },
+    {
+      "name": "loop_refactor",
+      "origin": "synthetic",
+      "expected": "equivalent",
+      "symbolic": {
+        "status": "equivalent",
+        "scope": "all inputs satisfying the constraint",
+        "paths": [
+          2,
+          1
+        ],
+        "stats": {
+          "pair_checks": 2,
+          "pairs_considered": 2,
+          "versions": [
+            {
+              "states": 16,
+              "solver_checks": 42,
+              "pruned": 1,
+              "merged": 11,
+              "summary_builds": 0,
+              "summary_hits": 0
+            },
+            {
+              "states": 1,
+              "solver_checks": 1,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0
+            }
+          ],
+          "elapsed_seconds": 0.016806
+        }
+      },
+      "random": [
+        {
+          "found": false,
+          "samples": 11474,
+          "seconds": 0.016806834000000492
+        },
+        {
+          "found": false,
+          "samples": 16766,
+          "seconds": 0.016806250000000134
+        },
+        {
+          "found": false,
+          "samples": 16894,
+          "seconds": 0.016807000000000016
+        }
+      ]
+    },
+    {
+      "name": "loop_mutant",
+      "origin": "synthetic",
+      "expected": "different",
+      "symbolic": {
+        "status": "different",
+        "inputs": {
+          "n": 12
+        },
+        "old": {
+          "kind": "return",
+          "value": 36,
+          "type": "int",
+          "line": 5
+        },
+        "new": {
+          "kind": "return",
+          "value": 48,
+          "type": "int",
+          "line": 5
+        },
+        "replay": {
+          "verified": true,
+          "old": {
+            "kind": "return",
+            "value": 36,
+            "type": "int",
+            "trace": [
+              2,
+              3,
+              4,
+              3,
+              4,
+              3,
+              4,
+              3,
+              4,
+              3,
+              4,
+              3,
+              4,
+              3,
+              4,
+              3,
+              4,
+              3,
+              4,
+              3,
+              4,
+              3,
+              4,
+              3,
+              4,
+              3,
+              5
+            ]
+          },
+          "new": {
+            "kind": "return",
+            "value": 48,
+            "type": "int",
+            "trace": [
+              2,
+              3,
+              4,
+              3,
+              4,
+              3,
+              4,
+              3,
+              4,
+              3,
+              4,
+              3,
+              4,
+              3,
+              4,
+              3,
+              4,
+              3,
+              4,
+              3,
+              4,
+              3,
+              4,
+              3,
+              4,
+              3,
+              5
+            ]
+          }
+        },
+        "scope": "completed paths",
+        "paths": [
+          2,
+          2
+        ],
+        "stats": {
+          "pair_checks": 3,
+          "pairs_considered": 4,
+          "versions": [
+            {
+              "states": 16,
+              "solver_checks": 42,
+              "pruned": 1,
+              "merged": 11,
+              "summary_builds": 0,
+              "summary_hits": 0
+            },
+            {
+              "states": 16,
+              "solver_checks": 42,
+              "pruned": 1,
+              "merged": 11,
+              "summary_builds": 0,
+              "summary_hits": 0
+            }
+          ],
+          "elapsed_seconds": 0.096405
+        }
+      },
+      "random": [
+        {
+          "found": true,
+          "samples": 1,
+          "seconds": 1.1499999999387e-05
+        },
+        {
+          "found": true,
+          "samples": 2,
+          "seconds": 4.6249999989811386e-06
+        },
+        {
+          "found": true,
+          "samples": 1,
+          "seconds": 2.4580000008711522e-06
+        }
+      ]
+    },
+    {
+      "name": "loop_unbounded",
+      "origin": "synthetic",
+      "expected": "incomplete",
+      "symbolic": {
+        "status": "incomplete",
+        "reason": "Loop bound reached or helper coverage unresolved",
+        "loop_bound": 4,
+        "paths": [
+          2,
+          2
+        ],
+        "stats": {
+          "pair_checks": 2,
+          "pairs_considered": 4,
+          "versions": [
+            {
+              "states": 8,
+              "solver_checks": 18,
+              "pruned": 0,
+              "merged": 3,
+              "summary_builds": 0,
+              "summary_hits": 0
+            },
+            {
+              "states": 8,
+              "solver_checks": 18,
+              "pruned": 0,
+              "merged": 3,
+              "summary_builds": 0,
+              "summary_hits": 0
+            }
+          ],
+          "elapsed_seconds": 0.007177
+        }
+      },
+      "random": []
+    },
+    {
+      "name": "nonlinear_rejected",
+      "origin": "synthetic",
+      "expected": "unsupported",
+      "symbolic": {
+        "status": "unsupported",
+        "reason": "Line 2: multiplication needs a constant operand; division/modulo needs a positive constant divisor",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [
+            {
+              "states": 1,
+              "solver_checks": 1,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0
+            }
+          ],
+          "elapsed_seconds": 0.000677
+        }
+      },
+      "random": []
+    },
+    {
+      "name": "helper_refactor",
+      "origin": "synthetic",
+      "expected": "equivalent",
+      "symbolic": {
+        "status": "equivalent",
+        "scope": "all inputs satisfying the constraint",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 4,
+              "solver_checks": 4,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 1,
+              "summary_hits": 1
+            },
+            {
+              "states": 1,
+              "solver_checks": 1,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0
+            }
+          ],
+          "elapsed_seconds": 0.00192
+        }
+      },
+      "random": [
+        {
+          "found": false,
+          "samples": 1883,
+          "seconds": 0.0019247500000005857
+        },
+        {
+          "found": false,
+          "samples": 1870,
+          "seconds": 0.0019205830000004198
+        },
+        {
+          "found": false,
+          "samples": 1931,
+          "seconds": 0.0019207500000000266
+        }
+      ]
+    },
+    {
+      "name": "helper_mutant",
+      "origin": "synthetic",
+      "expected": "different",
+      "symbolic": {
+        "status": "different",
+        "inputs": {
+          "x": -2
+        },
+        "old": {
+          "kind": "return",
+          "value": 3,
+          "type": "int",
+          "line": 7
+        },
+        "new": {
+          "kind": "return",
+          "value": -3,
+          "type": "int",
+          "line": 7
+        },
+        "replay": {
+          "verified": true,
+          "old": {
+            "kind": "return",
+            "value": 3,
+            "type": "int",
+            "trace": [
+              2,
+              5,
+              6,
+              5,
+              6
+            ]
+          },
+          "new": {
+            "kind": "return",
+            "value": -3,
+            "type": "int",
+            "trace": [
+              2,
+              5,
+              6,
+              5,
+              6
+            ]
+          }
+        },
+        "scope": "completed paths",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 4,
+              "solver_checks": 4,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 1,
+              "summary_hits": 1
+            },
+            {
+              "states": 4,
+              "solver_checks": 4,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 1,
+              "summary_hits": 1
+            }
+          ],
+          "elapsed_seconds": 0.083744
+        }
+      },
+      "random": [
+        {
+          "found": true,
+          "samples": 3,
+          "seconds": 1.3457999999744175e-05
+        },
+        {
+          "found": true,
+          "samples": 1,
+          "seconds": 2.7920000000847267e-06
+        },
+        {
+          "found": true,
+          "samples": 3,
+          "seconds": 4.666000000597137e-06
+        }
+      ]
+    }
+  ],
+  "ablations": [
+    {
+      "fixture": "branch_merging",
+      "mode": "all",
+      "seconds": 0.009308,
+      "states": 23,
+      "solver_checks": 23,
+      "pruned": 0,
+      "merged": 7,
+      "summary_builds": 0,
+      "summary_hits": 0
+    },
+    {
+      "fixture": "branch_merging",
+      "mode": "no_merge",
+      "seconds": 0.337331,
+      "states": 216,
+      "solver_checks": 216,
+      "pruned": 30,
+      "merged": 0,
+      "summary_builds": 0,
+      "summary_hits": 0
+    },
+    {
+      "fixture": "branch_merging",
+      "mode": "no_prune",
+      "seconds": 0.006204,
+      "states": 23,
+      "solver_checks": 0,
+      "pruned": 0,
+      "merged": 7,
+      "summary_builds": 0,
+      "summary_hits": 0
+    },
+    {
+      "fixture": "branch_merging",
+      "mode": "no_summaries",
+      "seconds": 0.008236,
+      "states": 23,
+      "solver_checks": 23,
+      "pruned": 0,
+      "merged": 7,
+      "summary_builds": 0,
+      "summary_hits": 0
+    },
+    {
+      "fixture": "branch_merging",
+      "mode": "baseline",
+      "seconds": 0.471116,
+      "states": 510,
+      "solver_checks": 0,
+      "pruned": 0,
+      "merged": 0,
+      "summary_builds": 0,
+      "summary_hits": 0
+    },
+    {
+      "fixture": "infeasible_pruning",
+      "mode": "all",
+      "seconds": 0.007644,
+      "states": 23,
+      "solver_checks": 23,
+      "pruned": 7,
+      "merged": 0,
+      "summary_builds": 0,
+      "summary_hits": 0
+    },
+    {
+      "fixture": "infeasible_pruning",
+      "mode": "no_merge",
+      "seconds": 0.00708,
+      "states": 23,
+      "solver_checks": 23,
+      "pruned": 7,
+      "merged": 0,
+      "summary_builds": 0,
+      "summary_hits": 0
+    },
+    {
+      "fixture": "infeasible_pruning",
+      "mode": "no_prune",
+      "seconds": 0.006293,
+      "states": 23,
+      "solver_checks": 0,
+      "pruned": 0,
+      "merged": 7,
+      "summary_builds": 0,
+      "summary_hits": 0
+    },
+    {
+      "fixture": "infeasible_pruning",
+      "mode": "no_summaries",
+      "seconds": 0.006923,
+      "states": 23,
+      "solver_checks": 23,
+      "pruned": 7,
+      "merged": 0,
+      "summary_builds": 0,
+      "summary_hits": 0
+    },
+    {
+      "fixture": "infeasible_pruning",
+      "mode": "baseline",
+      "seconds": 0.486757,
+      "states": 510,
+      "solver_checks": 0,
+      "pruned": 0,
+      "merged": 0,
+      "summary_builds": 0,
+      "summary_hits": 0
+    },
+    {
+      "fixture": "summary_reuse",
+      "mode": "all",
+      "seconds": 0.00498,
+      "states": 2,
+      "solver_checks": 2,
+      "pruned": 0,
+      "merged": 0,
+      "summary_builds": 1,
+      "summary_hits": 19
+    },
+    {
+      "fixture": "summary_reuse",
+      "mode": "no_merge",
+      "seconds": 0.004692,
+      "states": 2,
+      "solver_checks": 2,
+      "pruned": 0,
+      "merged": 0,
+      "summary_builds": 1,
+      "summary_hits": 19
+    },
+    {
+      "fixture": "summary_reuse",
+      "mode": "no_prune",
+      "seconds": 0.004531,
+      "states": 2,
+      "solver_checks": 0,
+      "pruned": 0,
+      "merged": 0,
+      "summary_builds": 1,
+      "summary_hits": 19
+    },
+    {
+      "fixture": "summary_reuse",
+      "mode": "no_summaries",
+      "seconds": 0.00808,
+      "states": 21,
+      "solver_checks": 21,
+      "pruned": 0,
+      "merged": 0,
+      "summary_builds": 20,
+      "summary_hits": 0
+    },
+    {
+      "fixture": "summary_reuse",
+      "mode": "baseline",
+      "seconds": 0.007148,
+      "states": 21,
+      "solver_checks": 0,
+      "pruned": 0,
+      "merged": 0,
+      "summary_builds": 20,
+      "summary_hits": 0
+    }
+  ]
+}
