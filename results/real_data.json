@@ -1,0 +1,7090 @@
+{
+  "selected_sources": [
+    {
+      "name": "add",
+      "source": "def add(x: int, y: int):\n    \"\"\"Add two numbers x and y\n    >>> add(2, 3)\n    5\n    >>> add(5, 7)\n    12\n    \"\"\"\n    return x + y\n",
+      "origin": "HumanEval/53",
+      "constraint": "-20 <= x <= 20 and -20 <= y <= 20"
+    },
+    {
+      "name": "is_equal_to_sum_even",
+      "source": "def is_equal_to_sum_even(n: int):\n    \"\"\"Evaluate whether the given number n can be written as the sum of exactly 4 positive even numbers\n    Example\n    is_equal_to_sum_even(4) == False\n    is_equal_to_sum_even(6) == False\n    is_equal_to_sum_even(8) == True\n    \"\"\"\n    return n % 2 == 0 and n >= 8\n",
+      "origin": "HumanEval/138",
+      "constraint": "-20 <= n <= 20"
+    },
+    {
+      "name": "isleap",
+      "source": "def isleap(year: int):\n    \"\"\"Return True for leap years, False for non-leap years.\"\"\"\n    return year % 4 == 0 and (year % 100 != 0 or year % 400 == 0)\n",
+      "origin": "CPython v3.13.0",
+      "constraint": "1 <= year <= 999"
+    },
+    {
+      "name": "leapdays",
+      "source": "def leapdays(y1: int, y2: int):\n    \"\"\"Return number of leap years in range [y1, y2).\n       Assume y1 <= y2.\"\"\"\n    y1 -= 1\n    y2 -= 1\n    return y2 // 4 - y1 // 4 - (y2 // 100 - y1 // 100) + (y2 // 400 - y1 // 400)\n",
+      "origin": "CPython v3.13.0",
+      "constraint": "1 <= y1 <= 401 and 1 <= y2 <= 401"
+    },
+    {
+      "name": "_days_before_year",
+      "source": "def _days_before_year(year: int):\n    \"\"\"year -> number of days before January 1st of year.\"\"\"\n    y = year - 1\n    return y * 365 + y // 4 - y // 100 + y // 400\n",
+      "origin": "CPython v3.13.0",
+      "constraint": "1 <= year <= 999"
+    },
+    {
+      "name": "_cmp",
+      "source": "def _cmp(x: int, y: int):\n    return 0 if x == y else 1 if x > y else -1\n",
+      "origin": "CPython v3.13.0",
+      "constraint": "-20 <= x <= 20 and -20 <= y <= 20"
+    },
+    {
+      "name": "sum_of_digits",
+      "source": "def sum_of_digits(n: int) -> int:\n    \"\"\"\n    Find the sum of digits of a number.\n    >>> sum_of_digits(12345)\n    15\n    >>> sum_of_digits(123)\n    6\n    >>> sum_of_digits(-123)\n    6\n    >>> sum_of_digits(0)\n    0\n    \"\"\"\n    n = abs(n)\n    res = 0\n    while n > 0:\n        res += n % 10\n        n //= 10\n    return res\n",
+      "origin": "TheAlgorithms/Python",
+      "constraint": "-999 <= n <= 999"
+    }
+  ],
+  "sources": [
+    {
+      "file": "HumanEval.jsonl.gz",
+      "url": "https://raw.githubusercontent.com/openai/human-eval/b9453e8f1865df0a0057a1383767caa400acfbcf/data/HumanEval.jsonl.gz",
+      "revision": "b9453e8f1865df0a0057a1383767caa400acfbcf",
+      "sha256": "b796127e635a67f93fb35c04f4cb03cf06f38c8072ee7cee8833d7bee06979ef"
+    },
+    {
+      "file": "HUMANEVAL_LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/openai/human-eval/b9453e8f1865df0a0057a1383767caa400acfbcf/LICENSE",
+      "revision": "b9453e8f1865df0a0057a1383767caa400acfbcf",
+      "sha256": "bcba3de214851cce46ed5af42d6698044616eeace887c3231bc7a20474ab639e"
+    },
+    {
+      "file": "sum_of_digits.py.txt",
+      "url": "https://raw.githubusercontent.com/TheAlgorithms/Python/30507bbe41397065728167fb09aa820f9fce8dc7/maths/sum_of_digits.py",
+      "revision": "30507bbe41397065728167fb09aa820f9fce8dc7",
+      "sha256": "7137250ef6e246e088f24e58d3e0b8894b3b037ba38fd09ad6386c5706457d56"
+    },
+    {
+      "file": "THEALGORITHMS_LICENSE.txt",
+      "url": "https://raw.githubusercontent.com/TheAlgorithms/Python/30507bbe41397065728167fb09aa820f9fce8dc7/LICENSE.md",
+      "revision": "30507bbe41397065728167fb09aa820f9fce8dc7",
+      "sha256": "4395a1dc4bda1d6054c45b4d1230c709c7398e6d66f1d0aff4b22d95973bea56"
+    },
+    {
+      "file": "calendar_3_8.py.txt",
+      "url": "https://raw.githubusercontent.com/python/cpython/v3.8.0/Lib/calendar.py",
+      "revision": "v3.8.0",
+      "sha256": "3ef1adcb836f240e3ae9d00de4466735e6e92ec74620737bb51605a123510ec8"
+    },
+    {
+      "file": "datetime_3_8.py.txt",
+      "url": "https://raw.githubusercontent.com/python/cpython/v3.8.0/Lib/datetime.py",
+      "revision": "v3.8.0",
+      "sha256": "961a813b865d7495783e136a259476a12e85e96c0faf9f87e7e27786fd931c8b"
+    }
+  ],
+  "humaneval_audit": [
+    {
+      "task": "HumanEval/0",
+      "function": "has_close_elements",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 4: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000358
+        }
+      }
+    },
+    {
+      "task": "HumanEval/1",
+      "function": "separate_paren_groups",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 4: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000395
+        }
+      }
+    },
+    {
+      "task": "HumanEval/2",
+      "function": "truncate_number",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 3: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000206
+        }
+      }
+    },
+    {
+      "task": "HumanEval/3",
+      "function": "below_zero",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 4: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000273
+        }
+      }
+    },
+    {
+      "task": "HumanEval/4",
+      "function": "mean_absolute_deviation",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 4: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000414
+        }
+      }
+    },
+    {
+      "task": "HumanEval/5",
+      "function": "intersperse",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 4: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000349
+        }
+      }
+    },
+    {
+      "task": "HumanEval/6",
+      "function": "parse_nested_parens",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 4: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000368
+        }
+      }
+    },
+    {
+      "task": "HumanEval/7",
+      "function": "filter_by_substring",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 4: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000286
+        }
+      }
+    },
+    {
+      "task": "HumanEval/8",
+      "function": "sum_product",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 4: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.00027
+        }
+      }
+    },
+    {
+      "task": "HumanEval/9",
+      "function": "rolling_max",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 4: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000319
+        }
+      }
+    },
+    {
+      "task": "HumanEval/10",
+      "function": "make_palindrome",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 8: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000328
+        }
+      }
+    },
+    {
+      "task": "HumanEval/11",
+      "function": "string_xor",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 4: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000354
+        }
+      }
+    },
+    {
+      "task": "HumanEval/12",
+      "function": "longest",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 4: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000389
+        }
+      }
+    },
+    {
+      "task": "HumanEval/13",
+      "function": "greatest_common_divisor",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 11: Tuple is unsupported",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000284
+        }
+      }
+    },
+    {
+      "task": "HumanEval/14",
+      "function": "all_prefixes",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 4: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000323
+        }
+      }
+    },
+    {
+      "task": "HumanEval/15",
+      "function": "string_sequence",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 10: only direct positional calls are supported",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.00029
+        }
+      }
+    },
+    {
+      "task": "HumanEval/16",
+      "function": "count_distinct_characters",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 3: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000301
+        }
+      }
+    },
+    {
+      "task": "HumanEval/17",
+      "function": "parse_music",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 4: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000309
+        }
+      }
+    },
+    {
+      "task": "HumanEval/18",
+      "function": "how_many_times",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 3: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.0003
+        }
+      }
+    },
+    {
+      "task": "HumanEval/19",
+      "function": "sort_numbers",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 4: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000369
+        }
+      }
+    },
+    {
+      "task": "HumanEval/20",
+      "function": "find_closest_elements",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 4: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000404
+        }
+      }
+    },
+    {
+      "task": "HumanEval/21",
+      "function": "rescale_to_unit",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 4: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000304
+        }
+      }
+    },
+    {
+      "task": "HumanEval/22",
+      "function": "filter_integers",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 4: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000283
+        }
+      }
+    },
+    {
+      "task": "HumanEval/23",
+      "function": "strlen",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 3: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000227
+        }
+      }
+    },
+    {
+      "task": "HumanEval/24",
+      "function": "largest_divisor",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 8: call to 'reversed' is unsupported",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000298
+        }
+      }
+    },
+    {
+      "task": "HumanEval/25",
+      "function": "factorize",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 15: Import is unsupported",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000385
+        }
+      }
+    },
+    {
+      "task": "HumanEval/26",
+      "function": "remove_duplicates",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 4: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000324
+        }
+      }
+    },
+    {
+      "task": "HumanEval/27",
+      "function": "flip_case",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 3: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000215
+        }
+      }
+    },
+    {
+      "task": "HumanEval/28",
+      "function": "concatenate",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 4: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000286
+        }
+      }
+    },
+    {
+      "task": "HumanEval/29",
+      "function": "filter_by_prefix",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 4: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000353
+        }
+      }
+    },
+    {
+      "task": "HumanEval/30",
+      "function": "get_positive",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 3: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.00026
+        }
+      }
+    },
+    {
+      "task": "HumanEval/31",
+      "function": "is_prime",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 3: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000265
+        }
+      }
+    },
+    {
+      "task": "HumanEval/32",
+      "function": "find_zero",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 12: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000447
+        }
+      }
+    },
+    {
+      "task": "HumanEval/33",
+      "function": "sort_third",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 3: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000235
+        }
+      }
+    },
+    {
+      "task": "HumanEval/34",
+      "function": "unique",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 3: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000313
+        }
+      }
+    },
+    {
+      "task": "HumanEval/35",
+      "function": "max_element",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 3: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000244
+        }
+      }
+    },
+    {
+      "task": "HumanEval/36",
+      "function": "fizz_buzz",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 12: List is unsupported",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000352
+        }
+      }
+    },
+    {
+      "task": "HumanEval/37",
+      "function": "sort_even",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 3: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000365
+        }
+      }
+    },
+    {
+      "task": "HumanEval/38",
+      "function": "decode_cyclic",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 14: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000394
+        }
+      }
+    },
+    {
+      "task": "HumanEval/39",
+      "function": "prime_fib",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 17: Import is unsupported",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.00043
+        }
+      }
+    },
+    {
+      "task": "HumanEval/40",
+      "function": "triples_sum_to_zero",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 3: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000313
+        }
+      }
+    },
+    {
+      "task": "HumanEval/41",
+      "function": "car_race_collision",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line ?: Pow is unsupported",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000232
+        }
+      }
+    },
+    {
+      "task": "HumanEval/42",
+      "function": "incr_list",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 3: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000246
+        }
+      }
+    },
+    {
+      "task": "HumanEval/43",
+      "function": "pairs_sum_to_zero",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 3: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000288
+        }
+      }
+    },
+    {
+      "task": "HumanEval/44",
+      "function": "change_base",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 16: call to 'str' is unsupported",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000317
+        }
+      }
+    },
+    {
+      "task": "HumanEval/45",
+      "function": "triangle_area",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 3: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000234
+        }
+      }
+    },
+    {
+      "task": "HumanEval/46",
+      "function": "fib4",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 18: List is unsupported",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000393
+        }
+      }
+    },
+    {
+      "task": "HumanEval/47",
+      "function": "median",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 3: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000301
+        }
+      }
+    },
+    {
+      "task": "HumanEval/48",
+      "function": "is_palindrome",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 3: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.00028
+        }
+      }
+    },
+    {
+      "task": "HumanEval/49",
+      "function": "modp",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 18: multiplication needs a constant operand; division/modulo needs a positive constant divisor",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [
+            {
+              "states": 4,
+              "solver_checks": 4,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            []
+          ],
+          "elapsed_seconds": 0.001566
+        }
+      }
+    },
+    {
+      "task": "HumanEval/50",
+      "function": "decode_shift",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 10: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000382
+        }
+      }
+    },
+    {
+      "task": "HumanEval/51",
+      "function": "remove_vowels",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 3: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000283
+        }
+      }
+    },
+    {
+      "task": "HumanEval/52",
+      "function": "below_threshold",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 3: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.00025
+        }
+      }
+    },
+    {
+      "task": "HumanEval/53",
+      "function": "add",
+      "result": {
+        "status": "equivalent",
+        "scope": "all inputs satisfying the constraint",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.001871
+        }
+      }
+    },
+    {
+      "task": "HumanEval/54",
+      "function": "same_chars",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 3: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000178
+        }
+      }
+    },
+    {
+      "task": "HumanEval/55",
+      "function": "fib",
+      "result": {
+        "status": "unsupported",
+        "reason": "Recursive calls are unsupported",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000297
+        }
+      }
+    },
+    {
+      "task": "HumanEval/56",
+      "function": "correct_bracketing",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 3: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000306
+        }
+      }
+    },
+    {
+      "task": "HumanEval/57",
+      "function": "monotonic",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 3: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000271
+        }
+      }
+    },
+    {
+      "task": "HumanEval/58",
+      "function": "common",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 3: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000276
+        }
+      }
+    },
+    {
+      "task": "HumanEval/59",
+      "function": "largest_prime_factor",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 10: nested functions are unsupported",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000382
+        }
+      }
+    },
+    {
+      "task": "HumanEval/60",
+      "function": "sum_to_n",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 16: call to 'sum' is unsupported",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000246
+        }
+      }
+    },
+    {
+      "task": "HumanEval/61",
+      "function": "correct_bracketing",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 3: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000293
+        }
+      }
+    },
+    {
+      "task": "HumanEval/62",
+      "function": "derivative",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 3: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.00026
+        }
+      }
+    },
+    {
+      "task": "HumanEval/63",
+      "function": "fibfib",
+      "result": {
+        "status": "unsupported",
+        "reason": "Recursive calls are unsupported",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000373
+        }
+      }
+    },
+    {
+      "task": "HumanEval/64",
+      "function": "vowels_count",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 6: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000279
+        }
+      }
+    },
+    {
+      "task": "HumanEval/65",
+      "function": "circular_shift",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000322
+        }
+      }
+    },
+    {
+      "task": "HumanEval/66",
+      "function": "digitSum",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.00028
+        }
+      }
+    },
+    {
+      "task": "HumanEval/67",
+      "function": "fruit_distribution",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000296
+        }
+      }
+    },
+    {
+      "task": "HumanEval/68",
+      "function": "pluck",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.00031
+        }
+      }
+    },
+    {
+      "task": "HumanEval/69",
+      "function": "search",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000315
+        }
+      }
+    },
+    {
+      "task": "HumanEval/70",
+      "function": "strange_sort_list",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000423
+        }
+      }
+    },
+    {
+      "task": "HumanEval/71",
+      "function": "triangle_area",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000303
+        }
+      }
+    },
+    {
+      "task": "HumanEval/72",
+      "function": "will_it_fly",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000342
+        }
+      }
+    },
+    {
+      "task": "HumanEval/73",
+      "function": "smallest_change",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000318
+        }
+      }
+    },
+    {
+      "task": "HumanEval/74",
+      "function": "total_match",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000297
+        }
+      }
+    },
+    {
+      "task": "HumanEval/75",
+      "function": "is_multiply_prime",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000405
+        }
+      }
+    },
+    {
+      "task": "HumanEval/76",
+      "function": "is_simple_power",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000376
+        }
+      }
+    },
+    {
+      "task": "HumanEval/77",
+      "function": "iscube",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000286
+        }
+      }
+    },
+    {
+      "task": "HumanEval/78",
+      "function": "hex_key",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000306
+        }
+      }
+    },
+    {
+      "task": "HumanEval/79",
+      "function": "decimal_to_binary",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000238
+        }
+      }
+    },
+    {
+      "task": "HumanEval/80",
+      "function": "is_happy",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.00031
+        }
+      }
+    },
+    {
+      "task": "HumanEval/81",
+      "function": "numerical_letter_grade",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000466
+        }
+      }
+    },
+    {
+      "task": "HumanEval/82",
+      "function": "prime_length",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000272
+        }
+      }
+    },
+    {
+      "task": "HumanEval/83",
+      "function": "starts_one_ends",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000229
+        }
+      }
+    },
+    {
+      "task": "HumanEval/84",
+      "function": "solve",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000269
+        }
+      }
+    },
+    {
+      "task": "HumanEval/85",
+      "function": "add",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000345
+        }
+      }
+    },
+    {
+      "task": "HumanEval/86",
+      "function": "anti_shuffle",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000256
+        }
+      }
+    },
+    {
+      "task": "HumanEval/87",
+      "function": "get_row",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000349
+        }
+      }
+    },
+    {
+      "task": "HumanEval/88",
+      "function": "sort_array",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000257
+        }
+      }
+    },
+    {
+      "task": "HumanEval/89",
+      "function": "encrypt",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.00027
+        }
+      }
+    },
+    {
+      "task": "HumanEval/90",
+      "function": "next_smallest",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.00024
+        }
+      }
+    },
+    {
+      "task": "HumanEval/91",
+      "function": "is_bored",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.00026
+        }
+      }
+    },
+    {
+      "task": "HumanEval/92",
+      "function": "any_int",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.00032
+        }
+      }
+    },
+    {
+      "task": "HumanEval/93",
+      "function": "encode",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000324
+        }
+      }
+    },
+    {
+      "task": "HumanEval/94",
+      "function": "skjkasdkd",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 3: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000397
+        }
+      }
+    },
+    {
+      "task": "HumanEval/95",
+      "function": "check_dict_case",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000377
+        }
+      }
+    },
+    {
+      "task": "HumanEval/96",
+      "function": "count_up_to",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000306
+        }
+      }
+    },
+    {
+      "task": "HumanEval/97",
+      "function": "multiply",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000225
+        }
+      }
+    },
+    {
+      "task": "HumanEval/98",
+      "function": "count_upper",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000258
+        }
+      }
+    },
+    {
+      "task": "HumanEval/99",
+      "function": "closest_integer",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000364
+        }
+      }
+    },
+    {
+      "task": "HumanEval/100",
+      "function": "make_a_pile",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000246
+        }
+      }
+    },
+    {
+      "task": "HumanEval/101",
+      "function": "words_string",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000316
+        }
+      }
+    },
+    {
+      "task": "HumanEval/102",
+      "function": "choose_num",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.00027
+        }
+      }
+    },
+    {
+      "task": "HumanEval/103",
+      "function": "rounded_avg",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000274
+        }
+      }
+    },
+    {
+      "task": "HumanEval/104",
+      "function": "unique_digits",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000309
+        }
+      }
+    },
+    {
+      "task": "HumanEval/105",
+      "function": "by_length",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000343
+        }
+      }
+    },
+    {
+      "task": "HumanEval/106",
+      "function": "f",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000321
+        }
+      }
+    },
+    {
+      "task": "HumanEval/107",
+      "function": "even_odd_palindrome",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000377
+        }
+      }
+    },
+    {
+      "task": "HumanEval/108",
+      "function": "count_nums",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.00037
+        }
+      }
+    },
+    {
+      "task": "HumanEval/109",
+      "function": "move_one_ball",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000329
+        }
+      }
+    },
+    {
+      "task": "HumanEval/110",
+      "function": "exchange",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000317
+        }
+      }
+    },
+    {
+      "task": "HumanEval/111",
+      "function": "histogram",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000351
+        }
+      }
+    },
+    {
+      "task": "HumanEval/112",
+      "function": "reverse_delete",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000282
+        }
+      }
+    },
+    {
+      "task": "HumanEval/113",
+      "function": "odd_count",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000358
+        }
+      }
+    },
+    {
+      "task": "HumanEval/114",
+      "function": "minSubArraySum",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000351
+        }
+      }
+    },
+    {
+      "task": "HumanEval/115",
+      "function": "max_fill",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000272
+        }
+      }
+    },
+    {
+      "task": "HumanEval/116",
+      "function": "sort_array",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000261
+        }
+      }
+    },
+    {
+      "task": "HumanEval/117",
+      "function": "select_words",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000356
+        }
+      }
+    },
+    {
+      "task": "HumanEval/118",
+      "function": "get_closest_vowel",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000362
+        }
+      }
+    },
+    {
+      "task": "HumanEval/119",
+      "function": "match_parens",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.00036
+        }
+      }
+    },
+    {
+      "task": "HumanEval/120",
+      "function": "maximum",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000278
+        }
+      }
+    },
+    {
+      "task": "HumanEval/121",
+      "function": "solution",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000275
+        }
+      }
+    },
+    {
+      "task": "HumanEval/122",
+      "function": "add_elements",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.00026
+        }
+      }
+    },
+    {
+      "task": "HumanEval/123",
+      "function": "get_odd_collatz",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000345
+        }
+      }
+    },
+    {
+      "task": "HumanEval/124",
+      "function": "valid_date",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000462
+        }
+      }
+    },
+    {
+      "task": "HumanEval/125",
+      "function": "split_words",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000315
+        }
+      }
+    },
+    {
+      "task": "HumanEval/126",
+      "function": "is_sorted",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000366
+        }
+      }
+    },
+    {
+      "task": "HumanEval/127",
+      "function": "intersection",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000391
+        }
+      }
+    },
+    {
+      "task": "HumanEval/128",
+      "function": "prod_signs",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000336
+        }
+      }
+    },
+    {
+      "task": "HumanEval/129",
+      "function": "minPath",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000461
+        }
+      }
+    },
+    {
+      "task": "HumanEval/130",
+      "function": "tri",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000361
+        }
+      }
+    },
+    {
+      "task": "HumanEval/131",
+      "function": "digits",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000324
+        }
+      }
+    },
+    {
+      "task": "HumanEval/132",
+      "function": "is_nested",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000379
+        }
+      }
+    },
+    {
+      "task": "HumanEval/133",
+      "function": "sum_squares",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 3: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.00026
+        }
+      }
+    },
+    {
+      "task": "HumanEval/134",
+      "function": "check_if_last_char_is_a_letter",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000282
+        }
+      }
+    },
+    {
+      "task": "HumanEval/135",
+      "function": "can_arrange",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000286
+        }
+      }
+    },
+    {
+      "task": "HumanEval/136",
+      "function": "largest_smallest_integers",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.00032
+        }
+      }
+    },
+    {
+      "task": "HumanEval/137",
+      "function": "compare_one",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000333
+        }
+      }
+    },
+    {
+      "task": "HumanEval/138",
+      "function": "is_equal_to_sum_even",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000219
+        }
+      }
+    },
+    {
+      "task": "HumanEval/139",
+      "function": "special_factorial",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000209
+        }
+      }
+    },
+    {
+      "task": "HumanEval/140",
+      "function": "fix_spaces",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000405
+        }
+      }
+    },
+    {
+      "task": "HumanEval/141",
+      "function": "file_name_check",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000405
+        }
+      }
+    },
+    {
+      "task": "HumanEval/142",
+      "function": "sum_squares",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 4: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000339
+        }
+      }
+    },
+    {
+      "task": "HumanEval/143",
+      "function": "words_in_sentence",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000359
+        }
+      }
+    },
+    {
+      "task": "HumanEval/144",
+      "function": "simplify",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000333
+        }
+      }
+    },
+    {
+      "task": "HumanEval/145",
+      "function": "order_by_points",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.00037
+        }
+      }
+    },
+    {
+      "task": "HumanEval/146",
+      "function": "specialFilter",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000299
+        }
+      }
+    },
+    {
+      "task": "HumanEval/147",
+      "function": "get_max_triples",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000383
+        }
+      }
+    },
+    {
+      "task": "HumanEval/148",
+      "function": "bf",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000436
+        }
+      }
+    },
+    {
+      "task": "HumanEval/149",
+      "function": "sorted_list_sum",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000807
+        }
+      }
+    },
+    {
+      "task": "HumanEval/150",
+      "function": "x_or_y",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000293
+        }
+      }
+    },
+    {
+      "task": "HumanEval/151",
+      "function": "double_the_difference",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000279
+        }
+      }
+    },
+    {
+      "task": "HumanEval/152",
+      "function": "compare",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000257
+        }
+      }
+    },
+    {
+      "task": "HumanEval/153",
+      "function": "Strongest_Extension",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000481
+        }
+      }
+    },
+    {
+      "task": "HumanEval/154",
+      "function": "cycpattern_check",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000319
+        }
+      }
+    },
+    {
+      "task": "HumanEval/155",
+      "function": "even_odd_count",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000317
+        }
+      }
+    },
+    {
+      "task": "HumanEval/156",
+      "function": "int_to_mini_roman",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000383
+        }
+      }
+    },
+    {
+      "task": "HumanEval/157",
+      "function": "right_angle_triangle",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000241
+        }
+      }
+    },
+    {
+      "task": "HumanEval/158",
+      "function": "find_max",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000291
+        }
+      }
+    },
+    {
+      "task": "HumanEval/159",
+      "function": "eat",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000265
+        }
+      }
+    },
+    {
+      "task": "HumanEval/160",
+      "function": "do_algebra",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000312
+        }
+      }
+    },
+    {
+      "task": "HumanEval/161",
+      "function": "solve",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000347
+        }
+      }
+    },
+    {
+      "task": "HumanEval/162",
+      "function": "string_to_md5",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.000258
+        }
+      }
+    },
+    {
+      "task": "HumanEval/163",
+      "function": "generate_integers",
+      "result": {
+        "status": "unsupported",
+        "reason": "Line 2: parameters require int or bool annotations",
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.0003
+        }
+      }
+    }
+  ],
+  "official_reference_tests": [
+    {
+      "task": "HumanEval/0",
+      "passed": true,
+      "candidate_calls": 7
+    },
+    {
+      "task": "HumanEval/1",
+      "passed": true,
+      "candidate_calls": 4
+    },
+    {
+      "task": "HumanEval/2",
+      "passed": true,
+      "candidate_calls": 3
+    },
+    {
+      "task": "HumanEval/3",
+      "passed": true,
+      "candidate_calls": 6
+    },
+    {
+      "task": "HumanEval/4",
+      "passed": true,
+      "candidate_calls": 3
+    },
+    {
+      "task": "HumanEval/5",
+      "passed": true,
+      "candidate_calls": 3
+    },
+    {
+      "task": "HumanEval/6",
+      "passed": true,
+      "candidate_calls": 3
+    },
+    {
+      "task": "HumanEval/7",
+      "passed": true,
+      "candidate_calls": 4
+    },
+    {
+      "task": "HumanEval/8",
+      "passed": true,
+      "candidate_calls": 5
+    },
+    {
+      "task": "HumanEval/9",
+      "passed": true,
+      "candidate_calls": 4
+    },
+    {
+      "task": "HumanEval/10",
+      "passed": true,
+      "candidate_calls": 5
+    },
+    {
+      "task": "HumanEval/11",
+      "passed": true,
+      "candidate_calls": 3
+    },
+    {
+      "task": "HumanEval/12",
+      "passed": true,
+      "candidate_calls": 3
+    },
+    {
+      "task": "HumanEval/13",
+      "passed": true,
+      "candidate_calls": 4
+    },
+    {
+      "task": "HumanEval/14",
+      "passed": true,
+      "candidate_calls": 3
+    },
+    {
+      "task": "HumanEval/15",
+      "passed": true,
+      "candidate_calls": 3
+    },
+    {
+      "task": "HumanEval/16",
+      "passed": true,
+      "candidate_calls": 5
+    },
+    {
+      "task": "HumanEval/17",
+      "passed": true,
+      "candidate_calls": 5
+    },
+    {
+      "task": "HumanEval/18",
+      "passed": true,
+      "candidate_calls": 4
+    },
+    {
+      "task": "HumanEval/19",
+      "passed": true,
+      "candidate_calls": 5
+    },
+    {
+      "task": "HumanEval/20",
+      "passed": true,
+      "candidate_calls": 5
+    },
+    {
+      "task": "HumanEval/21",
+      "passed": true,
+      "candidate_calls": 5
+    },
+    {
+      "task": "HumanEval/22",
+      "passed": true,
+      "candidate_calls": 3
+    },
+    {
+      "task": "HumanEval/23",
+      "passed": true,
+      "candidate_calls": 3
+    },
+    {
+      "task": "HumanEval/24",
+      "passed": true,
+      "candidate_calls": 5
+    },
+    {
+      "task": "HumanEval/25",
+      "passed": true,
+      "candidate_calls": 8
+    },
+    {
+      "task": "HumanEval/26",
+      "passed": true,
+      "candidate_calls": 3
+    },
+    {
+      "task": "HumanEval/27",
+      "passed": true,
+      "candidate_calls": 3
+    },
+    {
+      "task": "HumanEval/28",
+      "passed": true,
+      "candidate_calls": 3
+    },
+    {
+      "task": "HumanEval/29",
+      "passed": true,
+      "candidate_calls": 2
+    },
+    {
+      "task": "HumanEval/30",
+      "passed": true,
+      "candidate_calls": 4
+    },
+    {
+      "task": "HumanEval/31",
+      "passed": true,
+      "candidate_calls": 13
+    },
+    {
+      "task": "HumanEval/32",
+      "passed": true,
+      "candidate_calls": 100
+    },
+    {
+      "task": "HumanEval/33",
+      "passed": true,
+      "candidate_calls": 7
+    },
+    {
+      "task": "HumanEval/34",
+      "passed": true,
+      "candidate_calls": 1
+    },
+    {
+      "task": "HumanEval/35",
+      "passed": true,
+      "candidate_calls": 2
+    },
+    {
+      "task": "HumanEval/36",
+      "passed": true,
+      "candidate_calls": 8
+    },
+    {
+      "task": "HumanEval/37",
+      "passed": true,
+      "candidate_calls": 3
+    },
+    {
+      "task": "HumanEval/38",
+      "passed": true,
+      "candidate_calls": 100
+    },
+    {
+      "task": "HumanEval/39",
+      "passed": true,
+      "candidate_calls": 10
+    },
+    {
+      "task": "HumanEval/40",
+      "passed": true,
+      "candidate_calls": 9
+    },
+    {
+      "task": "HumanEval/41",
+      "passed": true,
+      "candidate_calls": 5
+    },
+    {
+      "task": "HumanEval/42",
+      "passed": true,
+      "candidate_calls": 3
+    },
+    {
+      "task": "HumanEval/43",
+      "passed": true,
+      "candidate_calls": 9
+    },
+    {
+      "task": "HumanEval/44",
+      "passed": true,
+      "candidate_calls": 12
+    },
+    {
+      "task": "HumanEval/45",
+      "passed": true,
+      "candidate_calls": 3
+    },
+    {
+      "task": "HumanEval/46",
+      "passed": true,
+      "candidate_calls": 4
+    },
+    {
+      "task": "HumanEval/47",
+      "passed": true,
+      "candidate_calls": 5
+    },
+    {
+      "task": "HumanEval/48",
+      "passed": true,
+      "candidate_calls": 7
+    },
+    {
+      "task": "HumanEval/49",
+      "passed": true,
+      "candidate_calls": 7
+    },
+    {
+      "task": "HumanEval/50",
+      "passed": true,
+      "candidate_calls": 100
+    },
+    {
+      "task": "HumanEval/51",
+      "passed": true,
+      "candidate_calls": 7
+    },
+    {
+      "task": "HumanEval/52",
+      "passed": true,
+      "candidate_calls": 6
+    },
+    {
+      "task": "HumanEval/53",
+      "passed": true,
+      "candidate_calls": 105
+    },
+    {
+      "task": "HumanEval/54",
+      "passed": true,
+      "candidate_calls": 7
+    },
+    {
+      "task": "HumanEval/55",
+      "passed": true,
+      "candidate_calls": 5
+    },
+    {
+      "task": "HumanEval/56",
+      "passed": true,
+      "candidate_calls": 12
+    },
+    {
+      "task": "HumanEval/57",
+      "passed": true,
+      "candidate_calls": 8
+    },
+    {
+      "task": "HumanEval/58",
+      "passed": true,
+      "candidate_calls": 4
+    },
+    {
+      "task": "HumanEval/59",
+      "passed": true,
+      "candidate_calls": 5
+    },
+    {
+      "task": "HumanEval/60",
+      "passed": true,
+      "candidate_calls": 5
+    },
+    {
+      "task": "HumanEval/61",
+      "passed": true,
+      "candidate_calls": 12
+    },
+    {
+      "task": "HumanEval/62",
+      "passed": true,
+      "candidate_calls": 5
+    },
+    {
+      "task": "HumanEval/63",
+      "passed": true,
+      "candidate_calls": 7
+    },
+    {
+      "task": "HumanEval/64",
+      "passed": true,
+      "candidate_calls": 7
+    },
+    {
+      "task": "HumanEval/65",
+      "passed": true,
+      "candidate_calls": 5
+    },
+    {
+      "task": "HumanEval/66",
+      "passed": true,
+      "candidate_calls": 8
+    },
+    {
+      "task": "HumanEval/67",
+      "passed": true,
+      "candidate_calls": 7
+    },
+    {
+      "task": "HumanEval/68",
+      "passed": true,
+      "candidate_calls": 8
+    },
+    {
+      "task": "HumanEval/69",
+      "passed": true,
+      "candidate_calls": 25
+    },
+    {
+      "task": "HumanEval/70",
+      "passed": true,
+      "candidate_calls": 9
+    },
+    {
+      "task": "HumanEval/71",
+      "passed": true,
+      "candidate_calls": 9
+    },
+    {
+      "task": "HumanEval/72",
+      "passed": true,
+      "candidate_calls": 6
+    },
+    {
+      "task": "HumanEval/73",
+      "passed": true,
+      "candidate_calls": 8
+    },
+    {
+      "task": "HumanEval/74",
+      "passed": true,
+      "candidate_calls": 9
+    },
+    {
+      "task": "HumanEval/75",
+      "passed": true,
+      "candidate_calls": 10
+    },
+    {
+      "task": "HumanEval/76",
+      "passed": true,
+      "candidate_calls": 10
+    },
+    {
+      "task": "HumanEval/77",
+      "passed": true,
+      "candidate_calls": 8
+    },
+    {
+      "task": "HumanEval/78",
+      "passed": true,
+      "candidate_calls": 7
+    },
+    {
+      "task": "HumanEval/79",
+      "passed": true,
+      "candidate_calls": 4
+    },
+    {
+      "task": "HumanEval/80",
+      "passed": true,
+      "candidate_calls": 8
+    },
+    {
+      "task": "HumanEval/81",
+      "passed": true,
+      "candidate_calls": 6
+    },
+    {
+      "task": "HumanEval/82",
+      "passed": true,
+      "candidate_calls": 16
+    },
+    {
+      "task": "HumanEval/83",
+      "passed": true,
+      "candidate_calls": 5
+    },
+    {
+      "task": "HumanEval/84",
+      "passed": true,
+      "candidate_calls": 5
+    },
+    {
+      "task": "HumanEval/85",
+      "passed": true,
+      "candidate_calls": 4
+    },
+    {
+      "task": "HumanEval/86",
+      "passed": true,
+      "candidate_calls": 7
+    },
+    {
+      "task": "HumanEval/87",
+      "passed": true,
+      "candidate_calls": 6
+    },
+    {
+      "task": "HumanEval/88",
+      "passed": true,
+      "candidate_calls": 7
+    },
+    {
+      "task": "HumanEval/89",
+      "passed": true,
+      "candidate_calls": 8
+    },
+    {
+      "task": "HumanEval/90",
+      "passed": true,
+      "candidate_calls": 7
+    },
+    {
+      "task": "HumanEval/91",
+      "passed": true,
+      "candidate_calls": 6
+    },
+    {
+      "task": "HumanEval/92",
+      "passed": true,
+      "candidate_calls": 10
+    },
+    {
+      "task": "HumanEval/93",
+      "passed": true,
+      "candidate_calls": 5
+    },
+    {
+      "task": "HumanEval/94",
+      "passed": true,
+      "candidate_calls": 9
+    },
+    {
+      "task": "HumanEval/95",
+      "passed": true,
+      "candidate_calls": 7
+    },
+    {
+      "task": "HumanEval/96",
+      "passed": true,
+      "candidate_calls": 10
+    },
+    {
+      "task": "HumanEval/97",
+      "passed": true,
+      "candidate_calls": 8
+    },
+    {
+      "task": "HumanEval/98",
+      "passed": true,
+      "candidate_calls": 7
+    },
+    {
+      "task": "HumanEval/99",
+      "passed": true,
+      "candidate_calls": 5
+    },
+    {
+      "task": "HumanEval/100",
+      "passed": true,
+      "candidate_calls": 5
+    },
+    {
+      "task": "HumanEval/101",
+      "passed": true,
+      "candidate_calls": 6
+    },
+    {
+      "task": "HumanEval/102",
+      "passed": true,
+      "candidate_calls": 8
+    },
+    {
+      "task": "HumanEval/103",
+      "passed": true,
+      "candidate_calls": 12
+    },
+    {
+      "task": "HumanEval/104",
+      "passed": true,
+      "candidate_calls": 4
+    },
+    {
+      "task": "HumanEval/105",
+      "passed": true,
+      "candidate_calls": 5
+    },
+    {
+      "task": "HumanEval/106",
+      "passed": true,
+      "candidate_calls": 4
+    },
+    {
+      "task": "HumanEval/107",
+      "passed": true,
+      "candidate_calls": 8
+    },
+    {
+      "task": "HumanEval/108",
+      "passed": true,
+      "candidate_calls": 8
+    },
+    {
+      "task": "HumanEval/109",
+      "passed": true,
+      "candidate_calls": 5
+    },
+    {
+      "task": "HumanEval/110",
+      "passed": true,
+      "candidate_calls": 7
+    },
+    {
+      "task": "HumanEval/111",
+      "passed": true,
+      "candidate_calls": 8
+    },
+    {
+      "task": "HumanEval/112",
+      "passed": true,
+      "candidate_calls": 9
+    },
+    {
+      "task": "HumanEval/113",
+      "passed": true,
+      "candidate_calls": 3
+    },
+    {
+      "task": "HumanEval/114",
+      "passed": true,
+      "candidate_calls": 12
+    },
+    {
+      "task": "HumanEval/115",
+      "passed": true,
+      "candidate_calls": 5
+    },
+    {
+      "task": "HumanEval/116",
+      "passed": true,
+      "candidate_calls": 8
+    },
+    {
+      "task": "HumanEval/117",
+      "passed": true,
+      "candidate_calls": 7
+    },
+    {
+      "task": "HumanEval/118",
+      "passed": true,
+      "candidate_calls": 13
+    },
+    {
+      "task": "HumanEval/119",
+      "passed": true,
+      "candidate_calls": 12
+    },
+    {
+      "task": "HumanEval/120",
+      "passed": true,
+      "candidate_calls": 11
+    },
+    {
+      "task": "HumanEval/121",
+      "passed": true,
+      "candidate_calls": 7
+    },
+    {
+      "task": "HumanEval/122",
+      "passed": true,
+      "candidate_calls": 5
+    },
+    {
+      "task": "HumanEval/123",
+      "passed": true,
+      "candidate_calls": 4
+    },
+    {
+      "task": "HumanEval/124",
+      "passed": true,
+      "candidate_calls": 16
+    },
+    {
+      "task": "HumanEval/125",
+      "passed": true,
+      "candidate_calls": 8
+    },
+    {
+      "task": "HumanEval/126",
+      "passed": true,
+      "candidate_calls": 13
+    },
+    {
+      "task": "HumanEval/127",
+      "passed": true,
+      "candidate_calls": 8
+    },
+    {
+      "task": "HumanEval/128",
+      "passed": true,
+      "candidate_calls": 8
+    },
+    {
+      "task": "HumanEval/129",
+      "passed": true,
+      "candidate_calls": 11
+    },
+    {
+      "task": "HumanEval/130",
+      "passed": true,
+      "candidate_calls": 10
+    },
+    {
+      "task": "HumanEval/131",
+      "passed": true,
+      "candidate_calls": 7
+    },
+    {
+      "task": "HumanEval/132",
+      "passed": true,
+      "candidate_calls": 14
+    },
+    {
+      "task": "HumanEval/133",
+      "passed": true,
+      "candidate_calls": 12
+    },
+    {
+      "task": "HumanEval/134",
+      "passed": true,
+      "candidate_calls": 10
+    },
+    {
+      "task": "HumanEval/135",
+      "passed": true,
+      "candidate_calls": 5
+    },
+    {
+      "task": "HumanEval/136",
+      "passed": true,
+      "candidate_calls": 11
+    },
+    {
+      "task": "HumanEval/137",
+      "passed": true,
+      "candidate_calls": 8
+    },
+    {
+      "task": "HumanEval/138",
+      "passed": true,
+      "candidate_calls": 8
+    },
+    {
+      "task": "HumanEval/139",
+      "passed": true,
+      "candidate_calls": 4
+    },
+    {
+      "task": "HumanEval/140",
+      "passed": true,
+      "candidate_calls": 5
+    },
+    {
+      "task": "HumanEval/141",
+      "passed": true,
+      "candidate_calls": 26
+    },
+    {
+      "task": "HumanEval/142",
+      "passed": true,
+      "candidate_calls": 11
+    },
+    {
+      "task": "HumanEval/143",
+      "passed": true,
+      "candidate_calls": 7
+    },
+    {
+      "task": "HumanEval/144",
+      "passed": true,
+      "candidate_calls": 13
+    },
+    {
+      "task": "HumanEval/145",
+      "passed": true,
+      "candidate_calls": 6
+    },
+    {
+      "task": "HumanEval/146",
+      "passed": true,
+      "candidate_calls": 7
+    },
+    {
+      "task": "HumanEval/147",
+      "passed": true,
+      "candidate_calls": 4
+    },
+    {
+      "task": "HumanEval/148",
+      "passed": true,
+      "candidate_calls": 7
+    },
+    {
+      "task": "HumanEval/149",
+      "passed": true,
+      "candidate_calls": 7
+    },
+    {
+      "task": "HumanEval/150",
+      "passed": true,
+      "candidate_calls": 10
+    },
+    {
+      "task": "HumanEval/151",
+      "passed": true,
+      "candidate_calls": 7
+    },
+    {
+      "task": "HumanEval/152",
+      "passed": true,
+      "candidate_calls": 4
+    },
+    {
+      "task": "HumanEval/153",
+      "passed": true,
+      "candidate_calls": 9
+    },
+    {
+      "task": "HumanEval/154",
+      "passed": true,
+      "candidate_calls": 6
+    },
+    {
+      "task": "HumanEval/155",
+      "passed": true,
+      "candidate_calls": 8
+    },
+    {
+      "task": "HumanEval/156",
+      "passed": true,
+      "candidate_calls": 14
+    },
+    {
+      "task": "HumanEval/157",
+      "passed": true,
+      "candidate_calls": 11
+    },
+    {
+      "task": "HumanEval/158",
+      "passed": true,
+      "candidate_calls": 10
+    },
+    {
+      "task": "HumanEval/159",
+      "passed": true,
+      "candidate_calls": 6
+    },
+    {
+      "task": "HumanEval/160",
+      "passed": true,
+      "candidate_calls": 3
+    },
+    {
+      "task": "HumanEval/161",
+      "passed": true,
+      "candidate_calls": 8
+    },
+    {
+      "task": "HumanEval/162",
+      "passed": true,
+      "candidate_calls": 4
+    },
+    {
+      "task": "HumanEval/163",
+      "passed": true,
+      "candidate_calls": 4
+    }
+  ],
+  "comparisons": [
+    {
+      "function": "add",
+      "origin": "HumanEval/53",
+      "variant": "identity",
+      "input_count": 1681,
+      "constraint": "-20 <= x <= 20 and -20 <= y <= 20",
+      "oracle_equivalent": true,
+      "candidate_source": "def add(x: int, y: int):\n    \"\"\"Add two numbers x and y\n    >>> add(2, 3)\n    5\n    >>> add(5, 7)\n    12\n    \"\"\"\n    return x + y\n",
+      "analysis": {
+        "status": "equivalent",
+        "scope": "all inputs satisfying the constraint",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.002599
+        }
+      }
+    },
+    {
+      "function": "add",
+      "origin": "HumanEval/53",
+      "variant": "return_refactor",
+      "input_count": 1681,
+      "constraint": "-20 <= x <= 20 and -20 <= y <= 20",
+      "oracle_equivalent": true,
+      "candidate_source": "def add(x: int, y: int):\n    \"\"\"Add two numbers x and y\n    >>> add(2, 3)\n    5\n    >>> add(5, 7)\n    12\n    \"\"\"\n    return x + y if True else x + y",
+      "analysis": {
+        "status": "equivalent",
+        "scope": "all inputs satisfying the constraint",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.001918
+        }
+      }
+    },
+    {
+      "function": "add",
+      "origin": "HumanEval/53",
+      "variant": "subtract_mutant",
+      "input_count": 1681,
+      "constraint": "-20 <= x <= 20 and -20 <= y <= 20",
+      "oracle_equivalent": false,
+      "candidate_source": "def add(x: int, y: int):\n    \"\"\"Add two numbers x and y\n    >>> add(2, 3)\n    5\n    >>> add(5, 7)\n    12\n    \"\"\"\n    return x - y\n",
+      "analysis": {
+        "status": "different",
+        "inputs": {
+          "x": 0,
+          "y": -1
+        },
+        "old": {
+          "kind": "return",
+          "value": -1,
+          "type": "int",
+          "line": 8
+        },
+        "new": {
+          "kind": "return",
+          "value": 1,
+          "type": "int",
+          "line": 8
+        },
+        "replay": {
+          "verified": true,
+          "old": {
+            "kind": "return",
+            "value": -1,
+            "type": "int",
+            "trace": [
+              8
+            ]
+          },
+          "new": {
+            "kind": "return",
+            "value": 1,
+            "type": "int",
+            "trace": [
+              8
+            ]
+          }
+        },
+        "scope": "completed paths",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.082794
+        }
+      }
+    },
+    {
+      "function": "is_equal_to_sum_even",
+      "origin": "HumanEval/138",
+      "variant": "identity",
+      "input_count": 41,
+      "constraint": "-20 <= n <= 20",
+      "oracle_equivalent": true,
+      "candidate_source": "def is_equal_to_sum_even(n: int):\n    \"\"\"Evaluate whether the given number n can be written as the sum of exactly 4 positive even numbers\n    Example\n    is_equal_to_sum_even(4) == False\n    is_equal_to_sum_even(6) == False\n    is_equal_to_sum_even(8) == True\n    \"\"\"\n    return n % 2 == 0 and n >= 8\n",
+      "analysis": {
+        "status": "equivalent",
+        "scope": "all inputs satisfying the constraint",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.003325
+        }
+      }
+    },
+    {
+      "function": "is_equal_to_sum_even",
+      "origin": "HumanEval/138",
+      "variant": "return_refactor",
+      "input_count": 41,
+      "constraint": "-20 <= n <= 20",
+      "oracle_equivalent": true,
+      "candidate_source": "def is_equal_to_sum_even(n: int):\n    \"\"\"Evaluate whether the given number n can be written as the sum of exactly 4 positive even numbers\n    Example\n    is_equal_to_sum_even(4) == False\n    is_equal_to_sum_even(6) == False\n    is_equal_to_sum_even(8) == True\n    \"\"\"\n    return n % 2 == 0 and n >= 8 if True else n % 2 == 0 and n >= 8",
+      "analysis": {
+        "status": "equivalent",
+        "scope": "all inputs satisfying the constraint",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.002906
+        }
+      }
+    },
+    {
+      "function": "is_equal_to_sum_even",
+      "origin": "HumanEval/138",
+      "variant": "literal_0_plus_one",
+      "input_count": 41,
+      "constraint": "-20 <= n <= 20",
+      "oracle_equivalent": false,
+      "candidate_source": "def is_equal_to_sum_even(n: int):\n    \"\"\"Evaluate whether the given number n can be written as the sum of exactly 4 positive even numbers\n    Example\n    is_equal_to_sum_even(4) == False\n    is_equal_to_sum_even(6) == False\n    is_equal_to_sum_even(8) == True\n    \"\"\"\n    return n % 2 == 1 and n >= 8",
+      "analysis": {
+        "status": "different",
+        "inputs": {
+          "n": 8
+        },
+        "old": {
+          "kind": "return",
+          "value": true,
+          "type": "bool",
+          "line": 8
+        },
+        "new": {
+          "kind": "return",
+          "value": false,
+          "type": "bool",
+          "line": 8
+        },
+        "replay": {
+          "verified": true,
+          "old": {
+            "kind": "return",
+            "value": true,
+            "type": "bool",
+            "trace": [
+              8
+            ]
+          },
+          "new": {
+            "kind": "return",
+            "value": false,
+            "type": "bool",
+            "trace": [
+              8
+            ]
+          }
+        },
+        "scope": "completed paths",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.083349
+        }
+      }
+    },
+    {
+      "function": "is_equal_to_sum_even",
+      "origin": "HumanEval/138",
+      "variant": "literal_1_plus_one",
+      "input_count": 41,
+      "constraint": "-20 <= n <= 20",
+      "oracle_equivalent": false,
+      "candidate_source": "def is_equal_to_sum_even(n: int):\n    \"\"\"Evaluate whether the given number n can be written as the sum of exactly 4 positive even numbers\n    Example\n    is_equal_to_sum_even(4) == False\n    is_equal_to_sum_even(6) == False\n    is_equal_to_sum_even(8) == True\n    \"\"\"\n    return n % 2 == 0 and n >= 9",
+      "analysis": {
+        "status": "different",
+        "inputs": {
+          "n": 8
+        },
+        "old": {
+          "kind": "return",
+          "value": true,
+          "type": "bool",
+          "line": 8
+        },
+        "new": {
+          "kind": "return",
+          "value": false,
+          "type": "bool",
+          "line": 8
+        },
+        "replay": {
+          "verified": true,
+          "old": {
+            "kind": "return",
+            "value": true,
+            "type": "bool",
+            "trace": [
+              8
+            ]
+          },
+          "new": {
+            "kind": "return",
+            "value": false,
+            "type": "bool",
+            "trace": [
+              8
+            ]
+          }
+        },
+        "scope": "completed paths",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.083875
+        }
+      }
+    },
+    {
+      "function": "is_equal_to_sum_even",
+      "origin": "HumanEval/138",
+      "variant": "literal_2_plus_one",
+      "input_count": 41,
+      "constraint": "-20 <= n <= 20",
+      "oracle_equivalent": false,
+      "candidate_source": "def is_equal_to_sum_even(n: int):\n    \"\"\"Evaluate whether the given number n can be written as the sum of exactly 4 positive even numbers\n    Example\n    is_equal_to_sum_even(4) == False\n    is_equal_to_sum_even(6) == False\n    is_equal_to_sum_even(8) == True\n    \"\"\"\n    return n % 3 == 0 and n >= 8",
+      "analysis": {
+        "status": "different",
+        "inputs": {
+          "n": 8
+        },
+        "old": {
+          "kind": "return",
+          "value": true,
+          "type": "bool",
+          "line": 8
+        },
+        "new": {
+          "kind": "return",
+          "value": false,
+          "type": "bool",
+          "line": 8
+        },
+        "replay": {
+          "verified": true,
+          "old": {
+            "kind": "return",
+            "value": true,
+            "type": "bool",
+            "trace": [
+              8
+            ]
+          },
+          "new": {
+            "kind": "return",
+            "value": false,
+            "type": "bool",
+            "trace": [
+              8
+            ]
+          }
+        },
+        "scope": "completed paths",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.084174
+        }
+      }
+    },
+    {
+      "function": "is_equal_to_sum_even",
+      "origin": "HumanEval/138",
+      "variant": "comparison_0",
+      "input_count": 41,
+      "constraint": "-20 <= n <= 20",
+      "oracle_equivalent": false,
+      "candidate_source": "def is_equal_to_sum_even(n: int):\n    \"\"\"Evaluate whether the given number n can be written as the sum of exactly 4 positive even numbers\n    Example\n    is_equal_to_sum_even(4) == False\n    is_equal_to_sum_even(6) == False\n    is_equal_to_sum_even(8) == True\n    \"\"\"\n    return n % 2 != 0 and n >= 8",
+      "analysis": {
+        "status": "different",
+        "inputs": {
+          "n": 8
+        },
+        "old": {
+          "kind": "return",
+          "value": true,
+          "type": "bool",
+          "line": 8
+        },
+        "new": {
+          "kind": "return",
+          "value": false,
+          "type": "bool",
+          "line": 8
+        },
+        "replay": {
+          "verified": true,
+          "old": {
+            "kind": "return",
+            "value": true,
+            "type": "bool",
+            "trace": [
+              8
+            ]
+          },
+          "new": {
+            "kind": "return",
+            "value": false,
+            "type": "bool",
+            "trace": [
+              8
+            ]
+          }
+        },
+        "scope": "completed paths",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.0833
+        }
+      }
+    },
+    {
+      "function": "is_equal_to_sum_even",
+      "origin": "HumanEval/138",
+      "variant": "comparison_1",
+      "input_count": 41,
+      "constraint": "-20 <= n <= 20",
+      "oracle_equivalent": false,
+      "candidate_source": "def is_equal_to_sum_even(n: int):\n    \"\"\"Evaluate whether the given number n can be written as the sum of exactly 4 positive even numbers\n    Example\n    is_equal_to_sum_even(4) == False\n    is_equal_to_sum_even(6) == False\n    is_equal_to_sum_even(8) == True\n    \"\"\"\n    return n % 2 == 0 and n > 8",
+      "analysis": {
+        "status": "different",
+        "inputs": {
+          "n": 8
+        },
+        "old": {
+          "kind": "return",
+          "value": true,
+          "type": "bool",
+          "line": 8
+        },
+        "new": {
+          "kind": "return",
+          "value": false,
+          "type": "bool",
+          "line": 8
+        },
+        "replay": {
+          "verified": true,
+          "old": {
+            "kind": "return",
+            "value": true,
+            "type": "bool",
+            "trace": [
+              8
+            ]
+          },
+          "new": {
+            "kind": "return",
+            "value": false,
+            "type": "bool",
+            "trace": [
+              8
+            ]
+          }
+        },
+        "scope": "completed paths",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.084675
+        }
+      }
+    },
+    {
+      "function": "isleap",
+      "origin": "CPython v3.13.0",
+      "variant": "identity",
+      "input_count": 999,
+      "constraint": "1 <= year <= 999",
+      "oracle_equivalent": true,
+      "candidate_source": "def isleap(year: int):\n    \"\"\"Return True for leap years, False for non-leap years.\"\"\"\n    return year % 4 == 0 and (year % 100 != 0 or year % 400 == 0)\n",
+      "analysis": {
+        "status": "equivalent",
+        "scope": "all inputs satisfying the constraint",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.003775
+        }
+      }
+    },
+    {
+      "function": "isleap",
+      "origin": "CPython v3.13.0",
+      "variant": "return_refactor",
+      "input_count": 999,
+      "constraint": "1 <= year <= 999",
+      "oracle_equivalent": true,
+      "candidate_source": "def isleap(year: int):\n    \"\"\"Return True for leap years, False for non-leap years.\"\"\"\n    return year % 4 == 0 and (year % 100 != 0 or year % 400 == 0) if True else year % 4 == 0 and (year % 100 != 0 or year % 400 == 0)",
+      "analysis": {
+        "status": "equivalent",
+        "scope": "all inputs satisfying the constraint",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.003215
+        }
+      }
+    },
+    {
+      "function": "isleap",
+      "origin": "CPython v3.13.0",
+      "variant": "literal_0_plus_one",
+      "input_count": 999,
+      "constraint": "1 <= year <= 999",
+      "oracle_equivalent": false,
+      "candidate_source": "def isleap(year: int):\n    \"\"\"Return True for leap years, False for non-leap years.\"\"\"\n    return year % 4 == 1 and (year % 100 != 0 or year % 400 == 0)",
+      "analysis": {
+        "status": "different",
+        "inputs": {
+          "year": 1
+        },
+        "old": {
+          "kind": "return",
+          "value": false,
+          "type": "bool",
+          "line": 3
+        },
+        "new": {
+          "kind": "return",
+          "value": true,
+          "type": "bool",
+          "line": 3
+        },
+        "replay": {
+          "verified": true,
+          "old": {
+            "kind": "return",
+            "value": false,
+            "type": "bool",
+            "trace": [
+              3
+            ]
+          },
+          "new": {
+            "kind": "return",
+            "value": true,
+            "type": "bool",
+            "trace": [
+              3
+            ]
+          }
+        },
+        "scope": "completed paths",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.083674
+        }
+      }
+    },
+    {
+      "function": "isleap",
+      "origin": "CPython v3.13.0",
+      "variant": "literal_1_plus_one",
+      "input_count": 999,
+      "constraint": "1 <= year <= 999",
+      "oracle_equivalent": false,
+      "candidate_source": "def isleap(year: int):\n    \"\"\"Return True for leap years, False for non-leap years.\"\"\"\n    return year % 5 == 0 and (year % 100 != 0 or year % 400 == 0)",
+      "analysis": {
+        "status": "different",
+        "inputs": {
+          "year": 5
+        },
+        "old": {
+          "kind": "return",
+          "value": false,
+          "type": "bool",
+          "line": 3
+        },
+        "new": {
+          "kind": "return",
+          "value": true,
+          "type": "bool",
+          "line": 3
+        },
+        "replay": {
+          "verified": true,
+          "old": {
+            "kind": "return",
+            "value": false,
+            "type": "bool",
+            "trace": [
+              3
+            ]
+          },
+          "new": {
+            "kind": "return",
+            "value": true,
+            "type": "bool",
+            "trace": [
+              3
+            ]
+          }
+        },
+        "scope": "completed paths",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.084599
+        }
+      }
+    },
+    {
+      "function": "isleap",
+      "origin": "CPython v3.13.0",
+      "variant": "literal_2_plus_one",
+      "input_count": 999,
+      "constraint": "1 <= year <= 999",
+      "oracle_equivalent": false,
+      "candidate_source": "def isleap(year: int):\n    \"\"\"Return True for leap years, False for non-leap years.\"\"\"\n    return year % 4 == 0 and (year % 100 != 1 or year % 400 == 0)",
+      "analysis": {
+        "status": "different",
+        "inputs": {
+          "year": 100
+        },
+        "old": {
+          "kind": "return",
+          "value": false,
+          "type": "bool",
+          "line": 3
+        },
+        "new": {
+          "kind": "return",
+          "value": true,
+          "type": "bool",
+          "line": 3
+        },
+        "replay": {
+          "verified": true,
+          "old": {
+            "kind": "return",
+            "value": false,
+            "type": "bool",
+            "trace": [
+              3
+            ]
+          },
+          "new": {
+            "kind": "return",
+            "value": true,
+            "type": "bool",
+            "trace": [
+              3
+            ]
+          }
+        },
+        "scope": "completed paths",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.084116
+        }
+      }
+    },
+    {
+      "function": "isleap",
+      "origin": "CPython v3.13.0",
+      "variant": "literal_3_plus_one",
+      "input_count": 999,
+      "constraint": "1 <= year <= 999",
+      "oracle_equivalent": false,
+      "candidate_source": "def isleap(year: int):\n    \"\"\"Return True for leap years, False for non-leap years.\"\"\"\n    return year % 4 == 0 and (year % 100 != 0 or year % 400 == 1)",
+      "analysis": {
+        "status": "different",
+        "inputs": {
+          "year": 400
+        },
+        "old": {
+          "kind": "return",
+          "value": true,
+          "type": "bool",
+          "line": 3
+        },
+        "new": {
+          "kind": "return",
+          "value": false,
+          "type": "bool",
+          "line": 3
+        },
+        "replay": {
+          "verified": true,
+          "old": {
+            "kind": "return",
+            "value": true,
+            "type": "bool",
+            "trace": [
+              3
+            ]
+          },
+          "new": {
+            "kind": "return",
+            "value": false,
+            "type": "bool",
+            "trace": [
+              3
+            ]
+          }
+        },
+        "scope": "completed paths",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.084358
+        }
+      }
+    },
+    {
+      "function": "isleap",
+      "origin": "CPython v3.13.0",
+      "variant": "literal_4_plus_one",
+      "input_count": 999,
+      "constraint": "1 <= year <= 999",
+      "oracle_equivalent": false,
+      "candidate_source": "def isleap(year: int):\n    \"\"\"Return True for leap years, False for non-leap years.\"\"\"\n    return year % 4 == 0 and (year % 101 != 0 or year % 400 == 0)",
+      "analysis": {
+        "status": "different",
+        "inputs": {
+          "year": 100
+        },
+        "old": {
+          "kind": "return",
+          "value": false,
+          "type": "bool",
+          "line": 3
+        },
+        "new": {
+          "kind": "return",
+          "value": true,
+          "type": "bool",
+          "line": 3
+        },
+        "replay": {
+          "verified": true,
+          "old": {
+            "kind": "return",
+            "value": false,
+            "type": "bool",
+            "trace": [
+              3
+            ]
+          },
+          "new": {
+            "kind": "return",
+            "value": true,
+            "type": "bool",
+            "trace": [
+              3
+            ]
+          }
+        },
+        "scope": "completed paths",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.084871
+        }
+      }
+    },
+    {
+      "function": "isleap",
+      "origin": "CPython v3.13.0",
+      "variant": "comparison_0",
+      "input_count": 999,
+      "constraint": "1 <= year <= 999",
+      "oracle_equivalent": false,
+      "candidate_source": "def isleap(year: int):\n    \"\"\"Return True for leap years, False for non-leap years.\"\"\"\n    return year % 4 != 0 and (year % 100 != 0 or year % 400 == 0)",
+      "analysis": {
+        "status": "different",
+        "inputs": {
+          "year": 1
+        },
+        "old": {
+          "kind": "return",
+          "value": false,
+          "type": "bool",
+          "line": 3
+        },
+        "new": {
+          "kind": "return",
+          "value": true,
+          "type": "bool",
+          "line": 3
+        },
+        "replay": {
+          "verified": true,
+          "old": {
+            "kind": "return",
+            "value": false,
+            "type": "bool",
+            "trace": [
+              3
+            ]
+          },
+          "new": {
+            "kind": "return",
+            "value": true,
+            "type": "bool",
+            "trace": [
+              3
+            ]
+          }
+        },
+        "scope": "completed paths",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.083431
+        }
+      }
+    },
+    {
+      "function": "isleap",
+      "origin": "CPython v3.13.0",
+      "variant": "comparison_1",
+      "input_count": 999,
+      "constraint": "1 <= year <= 999",
+      "oracle_equivalent": false,
+      "candidate_source": "def isleap(year: int):\n    \"\"\"Return True for leap years, False for non-leap years.\"\"\"\n    return year % 4 == 0 and (year % 100 == 0 or year % 400 == 0)",
+      "analysis": {
+        "status": "different",
+        "inputs": {
+          "year": 100
+        },
+        "old": {
+          "kind": "return",
+          "value": false,
+          "type": "bool",
+          "line": 3
+        },
+        "new": {
+          "kind": "return",
+          "value": true,
+          "type": "bool",
+          "line": 3
+        },
+        "replay": {
+          "verified": true,
+          "old": {
+            "kind": "return",
+            "value": false,
+            "type": "bool",
+            "trace": [
+              3
+            ]
+          },
+          "new": {
+            "kind": "return",
+            "value": true,
+            "type": "bool",
+            "trace": [
+              3
+            ]
+          }
+        },
+        "scope": "completed paths",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.085033
+        }
+      }
+    },
+    {
+      "function": "isleap",
+      "origin": "CPython v3.13.0",
+      "variant": "comparison_2",
+      "input_count": 999,
+      "constraint": "1 <= year <= 999",
+      "oracle_equivalent": false,
+      "candidate_source": "def isleap(year: int):\n    \"\"\"Return True for leap years, False for non-leap years.\"\"\"\n    return year % 4 == 0 and (year % 100 != 0 or year % 400 != 0)",
+      "analysis": {
+        "status": "different",
+        "inputs": {
+          "year": 100
+        },
+        "old": {
+          "kind": "return",
+          "value": false,
+          "type": "bool",
+          "line": 3
+        },
+        "new": {
+          "kind": "return",
+          "value": true,
+          "type": "bool",
+          "line": 3
+        },
+        "replay": {
+          "verified": true,
+          "old": {
+            "kind": "return",
+            "value": false,
+            "type": "bool",
+            "trace": [
+              3
+            ]
+          },
+          "new": {
+            "kind": "return",
+            "value": true,
+            "type": "bool",
+            "trace": [
+              3
+            ]
+          }
+        },
+        "scope": "completed paths",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.086648
+        }
+      }
+    },
+    {
+      "function": "leapdays",
+      "origin": "CPython v3.13.0",
+      "variant": "identity",
+      "input_count": 160801,
+      "constraint": "1 <= y1 <= 401 and 1 <= y2 <= 401",
+      "oracle_equivalent": true,
+      "candidate_source": "def leapdays(y1: int, y2: int):\n    \"\"\"Return number of leap years in range [y1, y2).\n       Assume y1 <= y2.\"\"\"\n    y1 -= 1\n    y2 -= 1\n    return y2 // 4 - y1 // 4 - (y2 // 100 - y1 // 100) + (y2 // 400 - y1 // 400)\n",
+      "analysis": {
+        "status": "equivalent",
+        "scope": "all inputs satisfying the constraint",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 4,
+              "solver_checks": 4,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 4,
+              "solver_checks": 4,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.00371
+        }
+      }
+    },
+    {
+      "function": "leapdays",
+      "origin": "CPython v3.13.0",
+      "variant": "return_refactor",
+      "input_count": 160801,
+      "constraint": "1 <= y1 <= 401 and 1 <= y2 <= 401",
+      "oracle_equivalent": true,
+      "candidate_source": "def leapdays(y1: int, y2: int):\n    \"\"\"Return number of leap years in range [y1, y2).\n       Assume y1 <= y2.\"\"\"\n    y1 -= 1\n    y2 -= 1\n    return y2 // 4 - y1 // 4 - (y2 // 100 - y1 // 100) + (y2 // 400 - y1 // 400) if True else y2 // 4 - y1 // 4 - (y2 // 100 - y1 // 100) + (y2 // 400 - y1 // 400)",
+      "analysis": {
+        "status": "equivalent",
+        "scope": "all inputs satisfying the constraint",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 4,
+              "solver_checks": 4,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 4,
+              "solver_checks": 4,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.003912
+        }
+      }
+    },
+    {
+      "function": "leapdays",
+      "origin": "CPython v3.13.0",
+      "variant": "literal_0_plus_one",
+      "input_count": 160801,
+      "constraint": "1 <= y1 <= 401 and 1 <= y2 <= 401",
+      "oracle_equivalent": false,
+      "candidate_source": "def leapdays(y1: int, y2: int):\n    \"\"\"Return number of leap years in range [y1, y2).\n       Assume y1 <= y2.\"\"\"\n    y1 -= 2\n    y2 -= 1\n    return y2 // 4 - y1 // 4 - (y2 // 100 - y1 // 100) + (y2 // 400 - y1 // 400)",
+      "analysis": {
+        "status": "different",
+        "inputs": {
+          "y1": 1,
+          "y2": 1
+        },
+        "old": {
+          "kind": "return",
+          "value": 0,
+          "type": "int",
+          "line": 6
+        },
+        "new": {
+          "kind": "return",
+          "value": 1,
+          "type": "int",
+          "line": 6
+        },
+        "replay": {
+          "verified": true,
+          "old": {
+            "kind": "return",
+            "value": 0,
+            "type": "int",
+            "trace": [
+              4,
+              5,
+              6
+            ]
+          },
+          "new": {
+            "kind": "return",
+            "value": 1,
+            "type": "int",
+            "trace": [
+              4,
+              5,
+              6
+            ]
+          }
+        },
+        "scope": "completed paths",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 4,
+              "solver_checks": 4,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 4,
+              "solver_checks": 4,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.0895
+        }
+      }
+    },
+    {
+      "function": "leapdays",
+      "origin": "CPython v3.13.0",
+      "variant": "literal_1_plus_one",
+      "input_count": 160801,
+      "constraint": "1 <= y1 <= 401 and 1 <= y2 <= 401",
+      "oracle_equivalent": false,
+      "candidate_source": "def leapdays(y1: int, y2: int):\n    \"\"\"Return number of leap years in range [y1, y2).\n       Assume y1 <= y2.\"\"\"\n    y1 -= 1\n    y2 -= 2\n    return y2 // 4 - y1 // 4 - (y2 // 100 - y1 // 100) + (y2 // 400 - y1 // 400)",
+      "analysis": {
+        "status": "different",
+        "inputs": {
+          "y1": 1,
+          "y2": 1
+        },
+        "old": {
+          "kind": "return",
+          "value": 0,
+          "type": "int",
+          "line": 6
+        },
+        "new": {
+          "kind": "return",
+          "value": -1,
+          "type": "int",
+          "line": 6
+        },
+        "replay": {
+          "verified": true,
+          "old": {
+            "kind": "return",
+            "value": 0,
+            "type": "int",
+            "trace": [
+              4,
+              5,
+              6
+            ]
+          },
+          "new": {
+            "kind": "return",
+            "value": -1,
+            "type": "int",
+            "trace": [
+              4,
+              5,
+              6
+            ]
+          }
+        },
+        "scope": "completed paths",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 4,
+              "solver_checks": 4,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 4,
+              "solver_checks": 4,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.089922
+        }
+      }
+    },
+    {
+      "function": "leapdays",
+      "origin": "CPython v3.13.0",
+      "variant": "literal_2_plus_one",
+      "input_count": 160801,
+      "constraint": "1 <= y1 <= 401 and 1 <= y2 <= 401",
+      "oracle_equivalent": false,
+      "candidate_source": "def leapdays(y1: int, y2: int):\n    \"\"\"Return number of leap years in range [y1, y2).\n       Assume y1 <= y2.\"\"\"\n    y1 -= 1\n    y2 -= 1\n    return y2 // 4 - y1 // 4 - (y2 // 100 - y1 // 100) + (y2 // 401 - y1 // 400)",
+      "analysis": {
+        "status": "different",
+        "inputs": {
+          "y1": 1,
+          "y2": 401
+        },
+        "old": {
+          "kind": "return",
+          "value": 97,
+          "type": "int",
+          "line": 6
+        },
+        "new": {
+          "kind": "return",
+          "value": 96,
+          "type": "int",
+          "line": 6
+        },
+        "replay": {
+          "verified": true,
+          "old": {
+            "kind": "return",
+            "value": 97,
+            "type": "int",
+            "trace": [
+              4,
+              5,
+              6
+            ]
+          },
+          "new": {
+            "kind": "return",
+            "value": 96,
+            "type": "int",
+            "trace": [
+              4,
+              5,
+              6
+            ]
+          }
+        },
+        "scope": "completed paths",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 4,
+              "solver_checks": 4,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 4,
+              "solver_checks": 4,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.083953
+        }
+      }
+    },
+    {
+      "function": "leapdays",
+      "origin": "CPython v3.13.0",
+      "variant": "literal_3_plus_one",
+      "input_count": 160801,
+      "constraint": "1 <= y1 <= 401 and 1 <= y2 <= 401",
+      "oracle_equivalent": false,
+      "candidate_source": "def leapdays(y1: int, y2: int):\n    \"\"\"Return number of leap years in range [y1, y2).\n       Assume y1 <= y2.\"\"\"\n    y1 -= 1\n    y2 -= 1\n    return y2 // 4 - y1 // 4 - (y2 // 100 - y1 // 100) + (y2 // 400 - y1 // 401)",
+      "analysis": {
+        "status": "different",
+        "inputs": {
+          "y1": 401,
+          "y2": 1
+        },
+        "old": {
+          "kind": "return",
+          "value": -97,
+          "type": "int",
+          "line": 6
+        },
+        "new": {
+          "kind": "return",
+          "value": -96,
+          "type": "int",
+          "line": 6
+        },
+        "replay": {
+          "verified": true,
+          "old": {
+            "kind": "return",
+            "value": -97,
+            "type": "int",
+            "trace": [
+              4,
+              5,
+              6
+            ]
+          },
+          "new": {
+            "kind": "return",
+            "value": -96,
+            "type": "int",
+            "trace": [
+              4,
+              5,
+              6
+            ]
+          }
+        },
+        "scope": "completed paths",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 4,
+              "solver_checks": 4,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 4,
+              "solver_checks": 4,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.084819
+        }
+      }
+    },
+    {
+      "function": "leapdays",
+      "origin": "CPython v3.13.0",
+      "variant": "literal_4_plus_one",
+      "input_count": 160801,
+      "constraint": "1 <= y1 <= 401 and 1 <= y2 <= 401",
+      "oracle_equivalent": false,
+      "candidate_source": "def leapdays(y1: int, y2: int):\n    \"\"\"Return number of leap years in range [y1, y2).\n       Assume y1 <= y2.\"\"\"\n    y1 -= 1\n    y2 -= 1\n    return y2 // 5 - y1 // 4 - (y2 // 100 - y1 // 100) + (y2 // 400 - y1 // 400)",
+      "analysis": {
+        "status": "different",
+        "inputs": {
+          "y1": 1,
+          "y2": 5
+        },
+        "old": {
+          "kind": "return",
+          "value": 1,
+          "type": "int",
+          "line": 6
+        },
+        "new": {
+          "kind": "return",
+          "value": 0,
+          "type": "int",
+          "line": 6
+        },
+        "replay": {
+          "verified": true,
+          "old": {
+            "kind": "return",
+            "value": 1,
+            "type": "int",
+            "trace": [
+              4,
+              5,
+              6
+            ]
+          },
+          "new": {
+            "kind": "return",
+            "value": 0,
+            "type": "int",
+            "trace": [
+              4,
+              5,
+              6
+            ]
+          }
+        },
+        "scope": "completed paths",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 4,
+              "solver_checks": 4,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 4,
+              "solver_checks": 4,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.084658
+        }
+      }
+    },
+    {
+      "function": "_days_before_year",
+      "origin": "CPython v3.13.0",
+      "variant": "identity",
+      "input_count": 999,
+      "constraint": "1 <= year <= 999",
+      "oracle_equivalent": true,
+      "candidate_source": "def _days_before_year(year: int):\n    \"\"\"year -> number of days before January 1st of year.\"\"\"\n    y = year - 1\n    return y * 365 + y // 4 - y // 100 + y // 400\n",
+      "analysis": {
+        "status": "equivalent",
+        "scope": "all inputs satisfying the constraint",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 3,
+              "solver_checks": 3,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 3,
+              "solver_checks": 3,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.003809
+        }
+      }
+    },
+    {
+      "function": "_days_before_year",
+      "origin": "CPython v3.13.0",
+      "variant": "return_refactor",
+      "input_count": 999,
+      "constraint": "1 <= year <= 999",
+      "oracle_equivalent": true,
+      "candidate_source": "def _days_before_year(year: int):\n    \"\"\"year -> number of days before January 1st of year.\"\"\"\n    y = year - 1\n    return y * 365 + y // 4 - y // 100 + y // 400 if True else y * 365 + y // 4 - y // 100 + y // 400",
+      "analysis": {
+        "status": "equivalent",
+        "scope": "all inputs satisfying the constraint",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 3,
+              "solver_checks": 3,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 3,
+              "solver_checks": 3,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.00317
+        }
+      }
+    },
+    {
+      "function": "_days_before_year",
+      "origin": "CPython v3.13.0",
+      "variant": "literal_0_plus_one",
+      "input_count": 999,
+      "constraint": "1 <= year <= 999",
+      "oracle_equivalent": false,
+      "candidate_source": "def _days_before_year(year: int):\n    \"\"\"year -> number of days before January 1st of year.\"\"\"\n    y = year - 2\n    return y * 365 + y // 4 - y // 100 + y // 400",
+      "analysis": {
+        "status": "different",
+        "inputs": {
+          "year": 1
+        },
+        "old": {
+          "kind": "return",
+          "value": 0,
+          "type": "int",
+          "line": 4
+        },
+        "new": {
+          "kind": "return",
+          "value": -366,
+          "type": "int",
+          "line": 4
+        },
+        "replay": {
+          "verified": true,
+          "old": {
+            "kind": "return",
+            "value": 0,
+            "type": "int",
+            "trace": [
+              3,
+              4
+            ]
+          },
+          "new": {
+            "kind": "return",
+            "value": -366,
+            "type": "int",
+            "trace": [
+              3,
+              4
+            ]
+          }
+        },
+        "scope": "completed paths",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 3,
+              "solver_checks": 3,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 3,
+              "solver_checks": 3,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.083498
+        }
+      }
+    },
+    {
+      "function": "_days_before_year",
+      "origin": "CPython v3.13.0",
+      "variant": "literal_1_plus_one",
+      "input_count": 999,
+      "constraint": "1 <= year <= 999",
+      "oracle_equivalent": false,
+      "candidate_source": "def _days_before_year(year: int):\n    \"\"\"year -> number of days before January 1st of year.\"\"\"\n    y = year - 1\n    return y * 365 + y // 4 - y // 100 + y // 401",
+      "analysis": {
+        "status": "different",
+        "inputs": {
+          "year": 401
+        },
+        "old": {
+          "kind": "return",
+          "value": 146097,
+          "type": "int",
+          "line": 4
+        },
+        "new": {
+          "kind": "return",
+          "value": 146096,
+          "type": "int",
+          "line": 4
+        },
+        "replay": {
+          "verified": true,
+          "old": {
+            "kind": "return",
+            "value": 146097,
+            "type": "int",
+            "trace": [
+              3,
+              4
+            ]
+          },
+          "new": {
+            "kind": "return",
+            "value": 146096,
+            "type": "int",
+            "trace": [
+              3,
+              4
+            ]
+          }
+        },
+        "scope": "completed paths",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 3,
+              "solver_checks": 3,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 3,
+              "solver_checks": 3,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.083021
+        }
+      }
+    },
+    {
+      "function": "_days_before_year",
+      "origin": "CPython v3.13.0",
+      "variant": "literal_2_plus_one",
+      "input_count": 999,
+      "constraint": "1 <= year <= 999",
+      "oracle_equivalent": false,
+      "candidate_source": "def _days_before_year(year: int):\n    \"\"\"year -> number of days before January 1st of year.\"\"\"\n    y = year - 1\n    return y * 365 + y // 4 - y // 101 + y // 400",
+      "analysis": {
+        "status": "different",
+        "inputs": {
+          "year": 101
+        },
+        "old": {
+          "kind": "return",
+          "value": 36524,
+          "type": "int",
+          "line": 4
+        },
+        "new": {
+          "kind": "return",
+          "value": 36525,
+          "type": "int",
+          "line": 4
+        },
+        "replay": {
+          "verified": true,
+          "old": {
+            "kind": "return",
+            "value": 36524,
+            "type": "int",
+            "trace": [
+              3,
+              4
+            ]
+          },
+          "new": {
+            "kind": "return",
+            "value": 36525,
+            "type": "int",
+            "trace": [
+              3,
+              4
+            ]
+          }
+        },
+        "scope": "completed paths",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 3,
+              "solver_checks": 3,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 3,
+              "solver_checks": 3,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.084641
+        }
+      }
+    },
+    {
+      "function": "_days_before_year",
+      "origin": "CPython v3.13.0",
+      "variant": "literal_3_plus_one",
+      "input_count": 999,
+      "constraint": "1 <= year <= 999",
+      "oracle_equivalent": false,
+      "candidate_source": "def _days_before_year(year: int):\n    \"\"\"year -> number of days before January 1st of year.\"\"\"\n    y = year - 1\n    return y * 366 + y // 4 - y // 100 + y // 400",
+      "analysis": {
+        "status": "different",
+        "inputs": {
+          "year": 2
+        },
+        "old": {
+          "kind": "return",
+          "value": 365,
+          "type": "int",
+          "line": 4
+        },
+        "new": {
+          "kind": "return",
+          "value": 366,
+          "type": "int",
+          "line": 4
+        },
+        "replay": {
+          "verified": true,
+          "old": {
+            "kind": "return",
+            "value": 365,
+            "type": "int",
+            "trace": [
+              3,
+              4
+            ]
+          },
+          "new": {
+            "kind": "return",
+            "value": 366,
+            "type": "int",
+            "trace": [
+              3,
+              4
+            ]
+          }
+        },
+        "scope": "completed paths",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 3,
+              "solver_checks": 3,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 3,
+              "solver_checks": 3,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.082943
+        }
+      }
+    },
+    {
+      "function": "_days_before_year",
+      "origin": "CPython v3.13.0",
+      "variant": "literal_4_plus_one",
+      "input_count": 999,
+      "constraint": "1 <= year <= 999",
+      "oracle_equivalent": false,
+      "candidate_source": "def _days_before_year(year: int):\n    \"\"\"year -> number of days before January 1st of year.\"\"\"\n    y = year - 1\n    return y * 365 + y // 5 - y // 100 + y // 400",
+      "analysis": {
+        "status": "different",
+        "inputs": {
+          "year": 5
+        },
+        "old": {
+          "kind": "return",
+          "value": 1461,
+          "type": "int",
+          "line": 4
+        },
+        "new": {
+          "kind": "return",
+          "value": 1460,
+          "type": "int",
+          "line": 4
+        },
+        "replay": {
+          "verified": true,
+          "old": {
+            "kind": "return",
+            "value": 1461,
+            "type": "int",
+            "trace": [
+              3,
+              4
+            ]
+          },
+          "new": {
+            "kind": "return",
+            "value": 1460,
+            "type": "int",
+            "trace": [
+              3,
+              4
+            ]
+          }
+        },
+        "scope": "completed paths",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 3,
+              "solver_checks": 3,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 3,
+              "solver_checks": 3,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.084339
+        }
+      }
+    },
+    {
+      "function": "_cmp",
+      "origin": "CPython v3.13.0",
+      "variant": "identity",
+      "input_count": 1681,
+      "constraint": "-20 <= x <= 20 and -20 <= y <= 20",
+      "oracle_equivalent": true,
+      "candidate_source": "def _cmp(x: int, y: int):\n    return 0 if x == y else 1 if x > y else -1\n",
+      "analysis": {
+        "status": "equivalent",
+        "scope": "all inputs satisfying the constraint",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 1,
+              "solver_checks": 1,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 1,
+              "solver_checks": 1,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.002763
+        }
+      }
+    },
+    {
+      "function": "_cmp",
+      "origin": "CPython v3.13.0",
+      "variant": "return_refactor",
+      "input_count": 1681,
+      "constraint": "-20 <= x <= 20 and -20 <= y <= 20",
+      "oracle_equivalent": true,
+      "candidate_source": "def _cmp(x: int, y: int):\n    return (0 if x == y else 1 if x > y else -1) if True else 0 if x == y else 1 if x > y else -1",
+      "analysis": {
+        "status": "equivalent",
+        "scope": "all inputs satisfying the constraint",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 1,
+              "solver_checks": 1,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 1,
+              "solver_checks": 1,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.002382
+        }
+      }
+    },
+    {
+      "function": "_cmp",
+      "origin": "CPython v3.13.0",
+      "variant": "literal_0_plus_one",
+      "input_count": 1681,
+      "constraint": "-20 <= x <= 20 and -20 <= y <= 20",
+      "oracle_equivalent": false,
+      "candidate_source": "def _cmp(x: int, y: int):\n    return 1 if x == y else 1 if x > y else -1",
+      "analysis": {
+        "status": "different",
+        "inputs": {
+          "x": 0,
+          "y": 0
+        },
+        "old": {
+          "kind": "return",
+          "value": 0,
+          "type": "int",
+          "line": 2
+        },
+        "new": {
+          "kind": "return",
+          "value": 1,
+          "type": "int",
+          "line": 2
+        },
+        "replay": {
+          "verified": true,
+          "old": {
+            "kind": "return",
+            "value": 0,
+            "type": "int",
+            "trace": [
+              2
+            ]
+          },
+          "new": {
+            "kind": "return",
+            "value": 1,
+            "type": "int",
+            "trace": [
+              2
+            ]
+          }
+        },
+        "scope": "completed paths",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 1,
+              "solver_checks": 1,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 1,
+              "solver_checks": 1,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.083947
+        }
+      }
+    },
+    {
+      "function": "_cmp",
+      "origin": "CPython v3.13.0",
+      "variant": "literal_1_plus_one",
+      "input_count": 1681,
+      "constraint": "-20 <= x <= 20 and -20 <= y <= 20",
+      "oracle_equivalent": false,
+      "candidate_source": "def _cmp(x: int, y: int):\n    return 0 if x == y else 2 if x > y else -1",
+      "analysis": {
+        "status": "different",
+        "inputs": {
+          "x": 0,
+          "y": -1
+        },
+        "old": {
+          "kind": "return",
+          "value": 1,
+          "type": "int",
+          "line": 2
+        },
+        "new": {
+          "kind": "return",
+          "value": 2,
+          "type": "int",
+          "line": 2
+        },
+        "replay": {
+          "verified": true,
+          "old": {
+            "kind": "return",
+            "value": 1,
+            "type": "int",
+            "trace": [
+              2
+            ]
+          },
+          "new": {
+            "kind": "return",
+            "value": 2,
+            "type": "int",
+            "trace": [
+              2
+            ]
+          }
+        },
+        "scope": "completed paths",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 1,
+              "solver_checks": 1,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 1,
+              "solver_checks": 1,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.083811
+        }
+      }
+    },
+    {
+      "function": "_cmp",
+      "origin": "CPython v3.13.0",
+      "variant": "literal_2_plus_one",
+      "input_count": 1681,
+      "constraint": "-20 <= x <= 20 and -20 <= y <= 20",
+      "oracle_equivalent": false,
+      "candidate_source": "def _cmp(x: int, y: int):\n    return 0 if x == y else 1 if x > y else -2",
+      "analysis": {
+        "status": "different",
+        "inputs": {
+          "x": 0,
+          "y": 1
+        },
+        "old": {
+          "kind": "return",
+          "value": -1,
+          "type": "int",
+          "line": 2
+        },
+        "new": {
+          "kind": "return",
+          "value": -2,
+          "type": "int",
+          "line": 2
+        },
+        "replay": {
+          "verified": true,
+          "old": {
+            "kind": "return",
+            "value": -1,
+            "type": "int",
+            "trace": [
+              2
+            ]
+          },
+          "new": {
+            "kind": "return",
+            "value": -2,
+            "type": "int",
+            "trace": [
+              2
+            ]
+          }
+        },
+        "scope": "completed paths",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 1,
+              "solver_checks": 1,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 1,
+              "solver_checks": 1,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.084043
+        }
+      }
+    },
+    {
+      "function": "_cmp",
+      "origin": "CPython v3.13.0",
+      "variant": "comparison_0",
+      "input_count": 1681,
+      "constraint": "-20 <= x <= 20 and -20 <= y <= 20",
+      "oracle_equivalent": false,
+      "candidate_source": "def _cmp(x: int, y: int):\n    return 0 if x != y else 1 if x > y else -1",
+      "analysis": {
+        "status": "different",
+        "inputs": {
+          "x": 0,
+          "y": 0
+        },
+        "old": {
+          "kind": "return",
+          "value": 0,
+          "type": "int",
+          "line": 2
+        },
+        "new": {
+          "kind": "return",
+          "value": -1,
+          "type": "int",
+          "line": 2
+        },
+        "replay": {
+          "verified": true,
+          "old": {
+            "kind": "return",
+            "value": 0,
+            "type": "int",
+            "trace": [
+              2
+            ]
+          },
+          "new": {
+            "kind": "return",
+            "value": -1,
+            "type": "int",
+            "trace": [
+              2
+            ]
+          }
+        },
+        "scope": "completed paths",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 1,
+              "solver_checks": 1,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 1,
+              "solver_checks": 1,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.083157
+        }
+      }
+    },
+    {
+      "function": "_cmp",
+      "origin": "CPython v3.13.0",
+      "variant": "comparison_1",
+      "input_count": 1681,
+      "constraint": "-20 <= x <= 20 and -20 <= y <= 20",
+      "oracle_equivalent": true,
+      "candidate_source": "def _cmp(x: int, y: int):\n    return 0 if x == y else 1 if x >= y else -1",
+      "analysis": {
+        "status": "equivalent",
+        "scope": "all inputs satisfying the constraint",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 1,
+              "solver_checks": 1,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 1,
+              "solver_checks": 1,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.002931
+        }
+      }
+    },
+    {
+      "function": "sum_of_digits",
+      "origin": "TheAlgorithms/Python",
+      "variant": "identity",
+      "input_count": 1999,
+      "constraint": "-999 <= n <= 999",
+      "oracle_equivalent": true,
+      "candidate_source": "def sum_of_digits(n: int) -> int:\n    \"\"\"\n    Find the sum of digits of a number.\n    >>> sum_of_digits(12345)\n    15\n    >>> sum_of_digits(123)\n    6\n    >>> sum_of_digits(-123)\n    6\n    >>> sum_of_digits(0)\n    0\n    \"\"\"\n    n = abs(n)\n    res = 0\n    while n > 0:\n        res += n % 10\n        n //= 10\n    return res\n",
+      "analysis": {
+        "status": "equivalent",
+        "scope": "all inputs satisfying the constraint",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 13,
+              "solver_checks": 21,
+              "pruned": 1,
+              "merged": 3,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 13,
+              "solver_checks": 21,
+              "pruned": 1,
+              "merged": 3,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.008336
+        }
+      }
+    },
+    {
+      "function": "sum_of_digits",
+      "origin": "TheAlgorithms/Python",
+      "variant": "return_refactor",
+      "input_count": 1999,
+      "constraint": "-999 <= n <= 999",
+      "oracle_equivalent": true,
+      "candidate_source": "def sum_of_digits(n: int) -> int:\n    \"\"\"\n    Find the sum of digits of a number.\n    >>> sum_of_digits(12345)\n    15\n    >>> sum_of_digits(123)\n    6\n    >>> sum_of_digits(-123)\n    6\n    >>> sum_of_digits(0)\n    0\n    \"\"\"\n    n = abs(n)\n    res = 0\n    while n > 0:\n        res += n % 10\n        n //= 10\n    return res if True else res",
+      "analysis": {
+        "status": "equivalent",
+        "scope": "all inputs satisfying the constraint",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 13,
+              "solver_checks": 21,
+              "pruned": 1,
+              "merged": 3,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 13,
+              "solver_checks": 21,
+              "pruned": 1,
+              "merged": 3,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.007739
+        }
+      }
+    },
+    {
+      "function": "sum_of_digits",
+      "origin": "TheAlgorithms/Python",
+      "variant": "initial_offset",
+      "input_count": 1999,
+      "constraint": "-999 <= n <= 999",
+      "oracle_equivalent": false,
+      "candidate_source": "def sum_of_digits(n: int) -> int:\n    \"\"\"\n    Find the sum of digits of a number.\n    >>> sum_of_digits(12345)\n    15\n    >>> sum_of_digits(123)\n    6\n    >>> sum_of_digits(-123)\n    6\n    >>> sum_of_digits(0)\n    0\n    \"\"\"\n    n = abs(n)\n    res = 1\n    while n > 0:\n        res += n % 10\n        n //= 10\n    return res\n",
+      "analysis": {
+        "status": "different",
+        "inputs": {
+          "n": 100
+        },
+        "old": {
+          "kind": "return",
+          "value": 1,
+          "type": "int",
+          "line": 18
+        },
+        "new": {
+          "kind": "return",
+          "value": 2,
+          "type": "int",
+          "line": 18
+        },
+        "replay": {
+          "verified": true,
+          "old": {
+            "kind": "return",
+            "value": 1,
+            "type": "int",
+            "trace": [
+              13,
+              14,
+              15,
+              16,
+              17,
+              15,
+              16,
+              17,
+              15,
+              16,
+              17,
+              15,
+              18
+            ]
+          },
+          "new": {
+            "kind": "return",
+            "value": 2,
+            "type": "int",
+            "trace": [
+              13,
+              14,
+              15,
+              16,
+              17,
+              15,
+              16,
+              17,
+              15,
+              16,
+              17,
+              15,
+              18
+            ]
+          }
+        },
+        "scope": "completed paths",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 13,
+              "solver_checks": 21,
+              "pruned": 1,
+              "merged": 3,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 13,
+              "solver_checks": 21,
+              "pruned": 1,
+              "merged": 3,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.089173
+        }
+      }
+    },
+    {
+      "function": "sum_of_digits",
+      "origin": "TheAlgorithms/Python",
+      "variant": "wrong_digit_modulus",
+      "input_count": 1999,
+      "constraint": "-999 <= n <= 999",
+      "oracle_equivalent": false,
+      "candidate_source": "def sum_of_digits(n: int) -> int:\n    \"\"\"\n    Find the sum of digits of a number.\n    >>> sum_of_digits(12345)\n    15\n    >>> sum_of_digits(123)\n    6\n    >>> sum_of_digits(-123)\n    6\n    >>> sum_of_digits(0)\n    0\n    \"\"\"\n    n = abs(n)\n    res = 0\n    while n > 0:\n        res += n % 9\n        n //= 10\n    return res\n",
+      "analysis": {
+        "status": "different",
+        "inputs": {
+          "n": 910
+        },
+        "old": {
+          "kind": "return",
+          "value": 10,
+          "type": "int",
+          "line": 18
+        },
+        "new": {
+          "kind": "return",
+          "value": 2,
+          "type": "int",
+          "line": 18
+        },
+        "replay": {
+          "verified": true,
+          "old": {
+            "kind": "return",
+            "value": 10,
+            "type": "int",
+            "trace": [
+              13,
+              14,
+              15,
+              16,
+              17,
+              15,
+              16,
+              17,
+              15,
+              16,
+              17,
+              15,
+              18
+            ]
+          },
+          "new": {
+            "kind": "return",
+            "value": 2,
+            "type": "int",
+            "trace": [
+              13,
+              14,
+              15,
+              16,
+              17,
+              15,
+              16,
+              17,
+              15,
+              16,
+              17,
+              15,
+              18
+            ]
+          }
+        },
+        "scope": "completed paths",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 13,
+              "solver_checks": 21,
+              "pruned": 1,
+              "merged": 3,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 13,
+              "solver_checks": 21,
+              "pruned": 1,
+              "merged": 3,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.091599
+        }
+      }
+    },
+    {
+      "function": "sum_of_digits",
+      "origin": "TheAlgorithms/Python",
+      "variant": "wrong_digit_divisor",
+      "input_count": 1999,
+      "constraint": "-999 <= n <= 999",
+      "oracle_equivalent": false,
+      "candidate_source": "def sum_of_digits(n: int) -> int:\n    \"\"\"\n    Find the sum of digits of a number.\n    >>> sum_of_digits(12345)\n    15\n    >>> sum_of_digits(123)\n    6\n    >>> sum_of_digits(-123)\n    6\n    >>> sum_of_digits(0)\n    0\n    \"\"\"\n    n = abs(n)\n    res = 0\n    while n > 0:\n        res += n % 10\n        n //= 11\n    return res\n",
+      "analysis": {
+        "status": "different",
+        "inputs": {
+          "n": 100
+        },
+        "old": {
+          "kind": "return",
+          "value": 1,
+          "type": "int",
+          "line": 18
+        },
+        "new": {
+          "kind": "return",
+          "value": 9,
+          "type": "int",
+          "line": 18
+        },
+        "replay": {
+          "verified": true,
+          "old": {
+            "kind": "return",
+            "value": 1,
+            "type": "int",
+            "trace": [
+              13,
+              14,
+              15,
+              16,
+              17,
+              15,
+              16,
+              17,
+              15,
+              16,
+              17,
+              15,
+              18
+            ]
+          },
+          "new": {
+            "kind": "return",
+            "value": 9,
+            "type": "int",
+            "trace": [
+              13,
+              14,
+              15,
+              16,
+              17,
+              15,
+              16,
+              17,
+              15,
+              18
+            ]
+          }
+        },
+        "scope": "completed paths",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 13,
+              "solver_checks": 21,
+              "pruned": 1,
+              "merged": 3,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 13,
+              "solver_checks": 21,
+              "pruned": 1,
+              "merged": 3,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.09326
+        }
+      }
+    },
+    {
+      "function": "sum_of_digits",
+      "origin": "TheAlgorithms/Python",
+      "variant": "digit_offset",
+      "input_count": 1999,
+      "constraint": "-999 <= n <= 999",
+      "oracle_equivalent": false,
+      "candidate_source": "def sum_of_digits(n: int) -> int:\n    \"\"\"\n    Find the sum of digits of a number.\n    >>> sum_of_digits(12345)\n    15\n    >>> sum_of_digits(123)\n    6\n    >>> sum_of_digits(-123)\n    6\n    >>> sum_of_digits(0)\n    0\n    \"\"\"\n    n = abs(n)\n    res = 0\n    while n > 0:\n        res += n % 10 + 1\n        n //= 10\n    return res\n",
+      "analysis": {
+        "status": "different",
+        "inputs": {
+          "n": 100
+        },
+        "old": {
+          "kind": "return",
+          "value": 1,
+          "type": "int",
+          "line": 18
+        },
+        "new": {
+          "kind": "return",
+          "value": 4,
+          "type": "int",
+          "line": 18
+        },
+        "replay": {
+          "verified": true,
+          "old": {
+            "kind": "return",
+            "value": 1,
+            "type": "int",
+            "trace": [
+              13,
+              14,
+              15,
+              16,
+              17,
+              15,
+              16,
+              17,
+              15,
+              16,
+              17,
+              15,
+              18
+            ]
+          },
+          "new": {
+            "kind": "return",
+            "value": 4,
+            "type": "int",
+            "trace": [
+              13,
+              14,
+              15,
+              16,
+              17,
+              15,
+              16,
+              17,
+              15,
+              16,
+              17,
+              15,
+              18
+            ]
+          }
+        },
+        "scope": "completed paths",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 13,
+              "solver_checks": 21,
+              "pruned": 1,
+              "merged": 3,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 13,
+              "solver_checks": 21,
+              "pruned": 1,
+              "merged": 3,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.090946
+        }
+      }
+    }
+  ],
+  "historical_pairs": [
+    {
+      "function": "isleap",
+      "versions": [
+        "CPython v3.8.0",
+        "CPython v3.13.0"
+      ],
+      "analysis": {
+        "status": "equivalent",
+        "scope": "all inputs satisfying the constraint",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.002354
+        }
+      }
+    },
+    {
+      "function": "leapdays",
+      "versions": [
+        "CPython v3.8.0",
+        "CPython v3.13.0"
+      ],
+      "analysis": {
+        "status": "equivalent",
+        "scope": "all inputs satisfying the constraint",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 4,
+              "solver_checks": 4,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 4,
+              "solver_checks": 4,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.002323
+        }
+      }
+    },
+    {
+      "function": "_days_before_year",
+      "versions": [
+        "CPython v3.8.0",
+        "CPython v3.13.0"
+      ],
+      "analysis": {
+        "status": "equivalent",
+        "scope": "all inputs satisfying the constraint",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 3,
+              "solver_checks": 3,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 3,
+              "solver_checks": 3,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.001925
+        }
+      }
+    },
+    {
+      "function": "_cmp",
+      "versions": [
+        "CPython v3.8.0",
+        "CPython v3.13.0"
+      ],
+      "analysis": {
+        "status": "equivalent",
+        "scope": "all inputs satisfying the constraint",
+        "paths": [
+          1,
+          1
+        ],
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 1,
+              "solver_checks": 1,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            },
+            {
+              "states": 1,
+              "solver_checks": 1,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.001365
+        }
+      }
+    }
+  ],
+  "summary": {
+    "humaneval_tasks": 164,
+    "audit_statuses": {
+      "unsupported": 163,
+      "equivalent": 1
+    },
+    "official_passed": 164,
+    "official_candidate_calls": 1534,
+    "selected_real_functions": 7,
+    "comparison_pairs": 47,
+    "exhaustive_input_pairs": 1171681,
+    "historical_pairs": 4,
+    "independent_runtime_checks": 39999,
+    "different": 32,
+    "equivalent": 15
+  }
+}

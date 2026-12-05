@@ -63,6 +63,6 @@ test_refactoring (test_semdiff.ComparisonTests) ... ok
 test_rejections (test_semdiff.ComparisonTests) ... ok
 
 ----------------------------------------------------------------------
-Ran 63 tests in 16.583s
+Ran 63 tests in 15.655s
 
 OK

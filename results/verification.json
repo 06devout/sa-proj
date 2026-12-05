@@ -14,5 +14,21 @@
   "rechecked_loop_obligations": 60,
   "standalone_counterexample_test": "passed",
   "unbounded_loop_cli": "passed",
-  "elapsed_seconds": 20.801
+  "real_data": {
+    "humaneval_tasks": 164,
+    "audit_statuses": {
+      "unsupported": 163,
+      "equivalent": 1
+    },
+    "official_passed": 164,
+    "official_candidate_calls": 1534,
+    "selected_real_functions": 7,
+    "comparison_pairs": 47,
+    "exhaustive_input_pairs": 1171681,
+    "historical_pairs": 4,
+    "independent_runtime_checks": 39999,
+    "different": 32,
+    "equivalent": 15
+  },
+  "elapsed_seconds": 31.055
 }

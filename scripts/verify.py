@@ -13,6 +13,7 @@ ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 sys.path.insert(0, str(ROOT / 'scripts'))
 from run_benchmarks import run
+from validate_real_data import run as validate_real_data
 import z3
 
 
@@ -69,6 +70,7 @@ def main():
     assert loop_demo['inductive']['status'] == 'equivalent'
     assert loop_demo['bounded_only']['status'] == 'incomplete'
     (output / 'loop_demo.json').write_text(json.dumps(loop_demo, indent=2) + '\n')
+    real_data = validate_real_data(output)
     summary = {'passed': True, 'python': platform.python_version(), 'unit_tests': result.testsRun,
                'benchmark_cases': len(data['cases']), 'ablation_runs': len(data['ablations']),
                'exhaustive_generated_pairs': 80, 'exhaustive_inputs_per_generated_pair': 81,
@@ -77,6 +79,7 @@ def main():
                'progression_oracle_configurations': 8, 'progression_oracle_inputs_per_configuration': 11,
                'rechecked_loop_obligations': checked_obligations,
                'standalone_counterexample_test': 'passed', 'unbounded_loop_cli': 'passed',
+               'real_data': real_data['summary'],
                'elapsed_seconds': round(time.perf_counter() - started, 3)}
     (output / 'verification.json').write_text(json.dumps(summary, indent=2) + '\n')
     print(json.dumps(summary, indent=2))

@@ -90,7 +90,7 @@
           }
         ]
       ],
-      "elapsed_seconds": 0.013399
+      "elapsed_seconds": 0.012755
     }
   },
   "bounded_only": {
@@ -130,7 +130,7 @@
         [],
         []
       ],
-      "elapsed_seconds": 0.005345
+      "elapsed_seconds": 0.004967
     }
   }
 }
