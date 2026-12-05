@@ -1,0 +1,9 @@
+{
+  "commit": "1a76983fd4270ce28e8b9cd3fe9a199813c0bfb4",
+  "result_sha256": "91d976521d64f5f259793de5ffe3561e092fe56b415471464ced642f589d03d7",
+  "audit_statuses": {
+    "unsupported": 151,
+    "incomplete": 6,
+    "equivalent": 7
+  }
+}

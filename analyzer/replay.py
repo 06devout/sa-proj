@@ -8,7 +8,7 @@ WORKER = r'''
 import json, sys
 payload = json.load(sys.stdin)
 namespace = {'__builtins__': {'int': int, 'bool': bool, 'abs': abs, 'min': min, 'max': max,
-    'range': range, 'sum': sum, 'reversed': reversed, 'ZeroDivisionError': ZeroDivisionError, 'ValueError': ValueError, 'TypeError': TypeError,
+    'range': range, 'sum': sum, 'reversed': reversed, 'len': len, 'all': all, 'any': any, 'ord': ord, 'chr': chr, 'str': str, 'IndexError': IndexError, 'ZeroDivisionError': ZeroDivisionError, 'ValueError': ValueError, 'TypeError': TypeError,
     'RuntimeError': RuntimeError, 'AssertionError': AssertionError}}
 exec(compile(payload['source'], '<semdiff-replay>', 'exec'), namespace)
 trace = []
@@ -21,7 +21,7 @@ try:
     value = namespace[payload['function']](*payload['inputs'].values())
     outcome = {'kind': 'none' if value is None else 'return', 'value': value,
                'type': type(value).__name__}
-except (ValueError, TypeError, RuntimeError, AssertionError, ZeroDivisionError) as error:
+except (ValueError, TypeError, RuntimeError, AssertionError, ZeroDivisionError, IndexError) as error:
     outcome = {'kind': 'exception', 'value': type(error).__name__, 'type': 'exception'}
 sys.settrace(None)
 outcome['trace'] = trace
@@ -41,6 +41,7 @@ def replay_source(source, function, inputs, timeout=3):
 def export_test(path, sources, function, inputs, outcomes):
     """Write a standalone unittest that reproduces the observed behavior pair."""
     script = '''"""Generated SemDiff counterexample reproduction. Run with Python."""
+import json
 import unittest
 
 SOURCES = {sources!r}
@@ -53,8 +54,8 @@ def run_source(source):
     exec(compile(source, '<captured-function>', 'exec'), namespace)
     try:
         value = namespace[{function!r}](*INPUTS.values())
-        return ('none' if value is None else 'return', type(value).__name__, value)
-    except (ValueError, TypeError, RuntimeError, AssertionError, ZeroDivisionError) as error:
+        return ('none' if value is None else 'return', type(value).__name__, json.loads(json.dumps(value)))
+    except (ValueError, TypeError, RuntimeError, AssertionError, ZeroDivisionError, IndexError) as error:
         return ('exception', 'exception', type(error).__name__)
 
 

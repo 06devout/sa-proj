@@ -9,6 +9,7 @@
     "input_types": {
       "n": "int"
     },
+    "string_domain": null,
     "stats": {
       "pair_checks": 1,
       "pairs_considered": 2,
@@ -21,7 +22,9 @@
           "summary_builds": 0,
           "summary_hits": 0,
           "loop_summaries": 1,
-          "loop_proof_checks": 5
+          "loop_proof_checks": 5,
+          "call_cutoffs": 0,
+          "sequence_elements": 0
         },
         {
           "states": 7,
@@ -31,7 +34,9 @@
           "summary_builds": 0,
           "summary_hits": 0,
           "loop_summaries": 1,
-          "loop_proof_checks": 5
+          "loop_proof_checks": 5,
+          "call_cutoffs": 0,
+          "sequence_elements": 0
         }
       ],
       "loop_proofs": [
@@ -56,11 +61,11 @@
             },
             "ranking_function": "iterations - iteration",
             "smt2": {
-              "initialization": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and (<= 0 n)) (not or)))\n(assert\n true)\n(assert\n (let (($x50 (= 0 0)))\n(let (($x51 (and $x50 $x50)))\n(not $x51))))\n(check-sat)\n",
-              "preservation": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!4 () Int)\n(assert\n (and (and (<= 0 n)) (not or)))\n(assert\n true)\n(assert\n (let ((?x64 (div (* iteration!4 (+ 1 iteration!4)) 2)))\n(let ((?x59 (div (* iteration!4 (+ (- 1) iteration!4)) 2)))\n(let ((?x46 (+ ?x59 iteration!4)))\n(let (($x52 (and (= (+ iteration!4 1) (+ 1 iteration!4)) (= ?x46 ?x64))))\n(let (($x56 (>= iteration!4 0)))\n(let (($x54 (and $x56 (< iteration!4 (ite (<= n 0) 0 n)))))\n(let (($x55 (=> $x54 $x52)))\n(not $x55)))))))))\n(check-sat)\n",
-              "guard_before_exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!4 () Int)\n(assert\n (and (and (<= 0 n)) (not or)))\n(assert\n true)\n(assert\n (let (($x56 (>= iteration!4 0)))\n(let (($x54 (and $x56 (< iteration!4 (ite (<= n 0) 0 n)))))\n(let (($x65 (=> $x54 (and (< iteration!4 n)))))\n(not $x65)))))\n(check-sat)\n",
-              "exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and (<= 0 n)) (not or)))\n(assert\n true)\n(assert\n (let (($x77 (not (and (< (ite (<= n 0) 0 n) n)))))\n(not $x77)))\n(check-sat)\n",
-              "termination": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and (<= 0 n)) (not or)))\n(assert\n true)\n(assert\n (let (($x48 (<= n 0)))\n(let ((?x53 (ite $x48 0 n)))\n(let (($x78 (>= ?x53 0)))\n(not $x78)))))\n(check-sat)\n"
+              "initialization": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and (and (<= 0 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x54 (= 0 0)))\n(let (($x71 (and $x54 $x54)))\n(not $x71))))\n(check-sat)\n",
+              "preservation": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!4 () Int)\n(assert\n (and (and (and (<= 0 n)) (not or))))\n(assert\n true)\n(assert\n (let ((?x69 (div (* iteration!4 (+ 1 iteration!4)) 2)))\n(let ((?x64 (div (* iteration!4 (+ (- 1) iteration!4)) 2)))\n(let ((?x49 (+ ?x64 iteration!4)))\n(let (($x48 (and (= ?x49 ?x69) (= (+ iteration!4 1) (+ 1 iteration!4)))))\n(let (($x72 (>= iteration!4 0)))\n(let (($x70 (and $x72 (< iteration!4 (ite (<= n 0) 0 n)))))\n(let (($x73 (=> $x70 $x48)))\n(not $x73)))))))))\n(check-sat)\n",
+              "guard_before_exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!4 () Int)\n(assert\n (and (and (and (<= 0 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x72 (>= iteration!4 0)))\n(let (($x70 (and $x72 (< iteration!4 (ite (<= n 0) 0 n)))))\n(let (($x67 (=> $x70 (and (< iteration!4 n)))))\n(not $x67)))))\n(check-sat)\n",
+              "exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and (and (<= 0 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x82 (not (and (< (ite (<= n 0) 0 n) n)))))\n(not $x82)))\n(check-sat)\n",
+              "termination": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and (and (<= 0 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x53 (<= n 0)))\n(let ((?x58 (ite $x53 0 n)))\n(let (($x83 (>= ?x58 0)))\n(not $x83)))))\n(check-sat)\n"
             }
           }
         ],
@@ -84,29 +89,35 @@
             },
             "ranking_function": "iterations - iteration",
             "smt2": {
-              "initialization": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and (<= 0 n)) (not or)))\n(assert\n true)\n(assert\n (let (($x44 (and (= 0 0))))\n(not $x44)))\n(check-sat)\n",
-              "preservation": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!8 () Int)\n(assert\n (and (and (<= 0 n)) (not or)))\n(assert\n true)\n(assert\n (let ((?x61 (div (* iteration!8 (+ 1 iteration!8)) 2)))\n(let ((?x46 (+ 0 (* iteration!8 1))))\n(let ((?x67 (div (* iteration!8 (+ (- 1) iteration!8)) 2)))\n(let ((?x37 (+ ?x67 ?x46)))\n(let (($x64 (and (= ?x37 ?x61))))\n(let (($x52 (>= iteration!8 0)))\n(let (($x58 (and $x52 (< iteration!8 (ite (<= n 0) 0 n)))))\n(let (($x43 (=> $x58 $x64)))\n(not $x43))))))))))\n(check-sat)\n",
-              "guard_before_exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!8 () Int)\n(assert\n (and (and (<= 0 n)) (not or)))\n(assert\n true)\n(assert\n (let (($x52 (>= iteration!8 0)))\n(let (($x58 (and $x52 (< iteration!8 (ite (<= n 0) 0 n)))))\n(let (($x66 (=> $x58 (< (+ 0 (* iteration!8 1)) n))))\n(not $x66)))))\n(check-sat)\n",
-              "exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and (<= 0 n)) (not or)))\n(assert\n true)\n(assert\n (let (($x55 (not (< (+ 0 (* (ite (<= n 0) 0 n) 1)) n))))\n(not $x55)))\n(check-sat)\n",
-              "termination": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and (<= 0 n)) (not or)))\n(assert\n true)\n(assert\n (let (($x48 (<= n 0)))\n(let ((?x53 (ite $x48 0 n)))\n(let (($x50 (>= ?x53 0)))\n(not $x50)))))\n(check-sat)\n"
+              "initialization": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and (and (<= 0 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x51 (and (= 0 0))))\n(not $x51)))\n(check-sat)\n",
+              "preservation": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!8 () Int)\n(assert\n (and (and (and (<= 0 n)) (not or))))\n(assert\n true)\n(assert\n (let ((?x60 (div (* iteration!8 (+ 1 iteration!8)) 2)))\n(let ((?x49 (+ 0 (* iteration!8 1))))\n(let ((?x74 (div (* iteration!8 (+ (- 1) iteration!8)) 2)))\n(let ((?x42 (+ ?x74 ?x49)))\n(let (($x69 (and (= ?x42 ?x60))))\n(let (($x48 (>= iteration!8 0)))\n(let (($x63 (and $x48 (< iteration!8 (ite (<= n 0) 0 n)))))\n(let (($x50 (=> $x63 $x69)))\n(not $x50))))))))))\n(check-sat)\n",
+              "guard_before_exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!8 () Int)\n(assert\n (and (and (and (<= 0 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x48 (>= iteration!8 0)))\n(let (($x63 (and $x48 (< iteration!8 (ite (<= n 0) 0 n)))))\n(let (($x59 (=> $x63 (< (+ 0 (* iteration!8 1)) n))))\n(not $x59)))))\n(check-sat)\n",
+              "exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and (and (<= 0 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x73 (not (< (+ 0 (* (ite (<= n 0) 0 n) 1)) n))))\n(not $x73)))\n(check-sat)\n",
+              "termination": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and (and (<= 0 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x53 (<= n 0)))\n(let ((?x58 (ite $x53 0 n)))\n(let (($x54 (>= ?x58 0)))\n(not $x54)))))\n(check-sat)\n"
             }
           }
         ]
       ],
-      "elapsed_seconds": 0.012679
+      "elapsed_seconds": 0.011404
     }
   },
   "bounded_only": {
     "status": "incomplete",
-    "reason": "Loop bound reached or helper coverage unresolved",
+    "reason": "Execution coverage remains incomplete under the configured bounds",
     "loop_bound": 0,
+    "call_bound": 8,
+    "sequence_bound": 16,
     "paths": [
       1,
       1
     ],
+    "uncovered_inputs": {
+      "n": 1
+    },
     "input_types": {
       "n": "int"
     },
+    "string_domain": null,
     "stats": {
       "pair_checks": 0,
       "pairs_considered": 1,
@@ -119,7 +130,9 @@
           "summary_builds": 0,
           "summary_hits": 0,
           "loop_summaries": 0,
-          "loop_proof_checks": 0
+          "loop_proof_checks": 0,
+          "call_cutoffs": 0,
+          "sequence_elements": 0
         },
         {
           "states": 3,
@@ -129,14 +142,16 @@
           "summary_builds": 0,
           "summary_hits": 0,
           "loop_summaries": 0,
-          "loop_proof_checks": 0
+          "loop_proof_checks": 0,
+          "call_cutoffs": 0,
+          "sequence_elements": 0
         }
       ],
       "loop_proofs": [
         [],
         []
       ],
-      "elapsed_seconds": 0.005024
+      "elapsed_seconds": 0.00378
     }
   }
 }

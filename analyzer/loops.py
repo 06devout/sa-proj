@@ -64,7 +64,7 @@ def summarize(executor, node, initial):
     allowed_missing = {node.target.id} if isinstance(node, ast.For) and isinstance(node.target, ast.Name) else set()
     if not (changed - allowed_missing).issubset(initial.env):
         return None
-    probe = {name: z3.FreshInt(name) if z3.is_int(value) else z3.FreshBool(name)
+    probe = {name: z3.FreshConst(value.sort(), prefix=name)
              for name, value in initial.env.items()}
     entry_symbols = dict(probe)
     range_target = None

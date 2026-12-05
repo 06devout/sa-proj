@@ -223,6 +223,7 @@ def run(output):
             'official_reference_tests': official, 'comparisons': comparisons, 'historical_pairs': history,
             'summary': {'humaneval_tasks': len(tasks), 'audit_statuses': dict(collections.Counter(x['result']['status'] for x in audit)),
                         'coverage_baseline': json.loads((DATA / 'coverage_baseline.json').read_text())['summary']['audit_statuses'],
+                        'previous_extension': json.loads((DATA / 'domain_extension_baseline.json').read_text())['audit_statuses'],
                         'official_passed': sum(x['passed'] for x in official),
                         'official_candidate_calls': sum(x['candidate_calls'] for x in official),
                         'selected_real_functions': len(selected), 'comparison_pairs': len(comparisons),
@@ -233,7 +234,7 @@ def run(output):
     (output / 'real_data.json').write_text(json.dumps(data, indent=2) + '\n')
     summary = data['summary']
     lines = ['# 外部真实数据核查', '', '## 数据与适配', '',
-        'HumanEval 原样审计全部 164 题，并执行每题官方参考解及官方测试。审计原样源码的自比较用于测量支持范围。',
+        'HumanEval 原样审计全部 164 题，并执行每题官方参考解及官方测试。审计原样源码的自比较用于测量支持范围，输入约束为 True，未自动提取题目文字中的正数或长度前提。',
         f'选取 {len(selected)} 个整数函数做完整有限域穷举与差分分析；缺少注解时添加 int 参数注解，函数体 AST 经核对保持一致。TheAlgorithms 的函数保持原样。',
         '变体包含人工重构和人工变异，标签来自 CPython 在完整指定有限域中的执行结果。另比较四个 CPython 函数的真实历史版本。', '',
         '## 实测摘要', '', '```json', json.dumps(summary, indent=2), '```', '',
@@ -247,7 +248,8 @@ def run(output):
         '', '## 结论的适用范围', '',
         '本次未发现符号结论与指定有限域穷举结果不一致。所有 different 均额外验证了具体输入。此结果覆盖实际检查过的代码与输入域。',
         'HumanEval 官方测试通过验证的是原始参考解，原样自比较的 equivalent 也只用于支持范围统计。正确性证据来自变体与独立穷举的交叉核对。',
-        '原样 HumanEval 的源码保持不变，推断输入域保存在 input_types 中。equivalent 表示在该整数或布尔域内证明自等价，incomplete 表示语法已接受但覆盖尚未完成。详细拒绝原因保存在 real_data.json。',
+        '原样 HumanEval 的源码保持不变，推断输入域保存在 input_types 中，字符串域限定 ASCII。equivalent 表示在所报告的输入域内证明自等价，incomplete 表示语法已接受但覆盖尚未完成。详细拒绝原因保存在 real_data.json。',
+        '列表、字符串和递归还在 DOMAINS.md 中以明确有限域与完整真值表独立核查。',
         '本次人工变异用于核查分析器，没有把它们当作真实历史缺陷。四组历史版本比较均为等价，尚未覆盖真实缺陷修复提交。']
     (output / 'REAL_DATA.md').write_text('\n'.join(lines) + '\n')
     print(json.dumps(summary, indent=2))

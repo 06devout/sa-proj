@@ -36,7 +36,7 @@ class ExtensionTests(unittest.TestCase):
         source = 'def f(x):\n return x'
         self.assertEqual(self.pair(source)['status'], 'unsupported')
         self.assertEqual(self.pair(source, parameter_types={'x': 'bool'})['status'], 'equivalent')
-        for types in ({'y': 'int'}, {'x': 'str'}):
+        for types in ({'y': 'int'}, {'x': 'float'}):
             self.assertEqual(self.pair(source, parameter_types=types)['status'], 'unsupported')
         self.assertEqual(self.pair('def f(x: int):\n return x', parameter_types={'x': 'bool'})['status'], 'unsupported')
 

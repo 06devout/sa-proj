@@ -6,8 +6,10 @@ from typing import Any, Dict, List
 
 import z3
 
-from .inference import infer_parameters
+from .inference import infer_parameters, annotation_kind
 from .numeric import floor_divide, range_length
+from .strings import string_value, subscript, method, literal
+from . import sequences
 
 
 class Unsupported(ValueError):
@@ -28,9 +30,11 @@ class Options:
     merge: bool = True
     summaries: bool = True
     accelerate: bool = True
+    call_bound: int = 8
+    sequence_bound: int = 16
 
     def validate(self):
-        if self.timeout <= 0 or self.loop_bound < 0 or self.max_states <= 0 or self.max_pairs <= 0:
+        if self.timeout <= 0 or self.loop_bound < 0 or self.max_states <= 0 or self.max_pairs <= 0 or self.call_bound < 1 or self.sequence_bound < 1:
             raise ValueError('Timeout and resource limits must be positive; loop bound must be nonnegative')
 
 
@@ -69,14 +73,15 @@ def signature(fn, overrides=None, functions=None):
     declared = {}
     for arg in args.args:
         if arg.annotation is not None:
-            if not isinstance(arg.annotation, ast.Name) or arg.annotation.id not in ('int', 'bool'):
-                fail(arg, 'only int and bool parameter types are supported')
-            declared[arg.arg] = arg.annotation.id
+            kind = annotation_kind(arg.annotation)
+            if kind is None:
+                fail(arg, 'supported parameter types are int, bool, str and list[int]')
+            declared[arg.arg] = kind
         else:
             declared[arg.arg] = None
         if arg.arg in overrides:
-            if overrides[arg.arg] not in ('int', 'bool'):
-                fail(arg, 'type overrides must be int or bool')
+            if overrides[arg.arg] not in ('int', 'bool', 'str', 'list[int]'):
+                fail(arg, 'type overrides must be int, bool or str')
             if declared[arg.arg] and declared[arg.arg] != overrides[arg.arg]:
                 fail(arg, 'type override conflicts with an annotation')
             declared[arg.arg] = overrides[arg.arg]
@@ -93,12 +98,12 @@ ALLOWED_NODES = (
     ast.FunctionDef, ast.arguments, ast.arg, ast.Load, ast.Store, ast.Name, ast.Constant,
     ast.Assign, ast.AnnAssign, ast.AugAssign, ast.If, ast.While, ast.For, ast.Return,
     ast.Pass, ast.Break, ast.Continue, ast.Assert, ast.Raise, ast.Expr,
-    ast.BinOp, ast.UnaryOp, ast.BoolOp, ast.Compare, ast.IfExp, ast.Call, ast.Tuple,
+    ast.BinOp, ast.UnaryOp, ast.BoolOp, ast.Compare, ast.IfExp, ast.Call, ast.Tuple, ast.Subscript, ast.Slice, ast.Attribute, ast.List, ast.ListComp, ast.GeneratorExp, ast.comprehension,
     ast.Add, ast.Sub, ast.Mult, ast.Pow, ast.FloorDiv, ast.Mod, ast.USub, ast.UAdd, ast.Not,
-    ast.And, ast.Or, ast.Eq, ast.NotEq, ast.Lt, ast.LtE, ast.Gt, ast.GtE,
+    ast.And, ast.Or, ast.Eq, ast.NotEq, ast.Lt, ast.LtE, ast.Gt, ast.GtE, ast.In, ast.NotIn,
 )
-EXCEPTIONS = {'ValueError', 'TypeError', 'RuntimeError', 'AssertionError', 'ZeroDivisionError'}
-BUILTINS = {'abs', 'min', 'max', 'range', 'sum', 'reversed'}
+EXCEPTIONS = {'ValueError', 'TypeError', 'RuntimeError', 'AssertionError', 'ZeroDivisionError', 'IndexError'}
+BUILTINS = {'abs', 'min', 'max', 'range', 'sum', 'reversed', 'len', 'all', 'any', 'ord', 'chr', 'str', 'int'}
 
 
 class Program:
@@ -124,7 +129,7 @@ class Program:
 
     def validate(self, name, stack=()):
         if name in stack:
-            raise Unsupported('Recursive calls are unsupported')
+            return
         if name in self.validated:
             return
         if name not in self.functions:
@@ -148,8 +153,14 @@ class Program:
                 if not isinstance(node.msg, ast.Constant) or not isinstance(node.msg.value, str):
                     fail(node, 'assert messages must be literal strings')
             if isinstance(node, ast.Call):
-                if not isinstance(node.func, ast.Name) or node.keywords:
-                    fail(node, 'only direct positional calls are supported')
+                if node.keywords:
+                    fail(node, 'keyword calls are unsupported')
+                if isinstance(node.func, ast.Attribute):
+                    if node.func.attr not in ('startswith', 'endswith', 'find', 'replace', 'count', 'lower', 'upper', 'swapcase', 'strip', 'lstrip', 'rstrip', 'join', 'isdigit', 'isalpha', 'isalnum', 'isspace'):
+                        fail(node, 'unsupported string method')
+                    continue
+                if not isinstance(node.func, ast.Name):
+                    fail(node, 'only named calls and modeled string methods are supported')
                 target = node.func.id
                 if target in self.functions:
                     self.validate(target, stack + (name,))
@@ -179,8 +190,9 @@ class Executor:
         self.solver.add(domain)
         self.stats = {'states': 0, 'solver_checks': 0, 'pruned': 0, 'merged': 0,
                       'summary_builds': 0, 'summary_hits': 0,
-                      'loop_summaries': 0, 'loop_proof_checks': 0}
+                      'loop_summaries': 0, 'loop_proof_checks': 0, 'call_cutoffs': 0, 'sequence_elements': 0}
         self.cache = {}
+        self.call_stack = []
         self.loop_proofs = []
         self.truncated = []
         self.pending_truncations = []
@@ -206,6 +218,13 @@ class Executor:
             return False
         return True  # Unknown cannot justify pruning.
 
+    reject = staticmethod(fail)
+
+    def sequence_element(self):
+        self.stats['sequence_elements'] += 1
+        if self.stats['sequence_elements'] > self.options.max_states:
+            raise LimitReached('Sequence expansion budget exceeded')
+
     def integer(self, value, node):
         if not z3.is_int(value):
             fail(node, 'an integer operand is required')
@@ -217,6 +236,8 @@ class Executor:
         return value
 
     def truthy(self, value, node):
+        if isinstance(value, z3.SeqRef):
+            return z3.Length(value) != 0
         if z3.is_int(value):
             return value != 0
         return self.boolean(value, node)
@@ -243,6 +264,10 @@ class Executor:
                 return z3.BoolVal(node.value)
             if type(node.value) is int:
                 return z3.IntVal(node.value)
+            if type(node.value) is str:
+                if not node.value.isascii():
+                    fail(node, 'string expressions currently require ASCII literals')
+                return literal(node.value)
         if isinstance(node, ast.Name) and node.id in env:
             return env[node.id]
         if isinstance(node, ast.UnaryOp):
@@ -253,6 +278,12 @@ class Executor:
                 return z3.Not(self.truthy(value, node))
             self.integer(value, node)
             return -value if isinstance(node.op, ast.USub) else value
+        if isinstance(node, ast.List):
+            return sequences.literal(self, node.elts, env, path)
+        if isinstance(node, ast.ListComp):
+            return sequences.comprehension(self, node, env, path)
+        if isinstance(node, ast.Subscript):
+            return subscript(self, node, env, path)
         if isinstance(node, ast.Tuple):
             return tuple(self.expression(element, env, path) for element in node.elts)
         if isinstance(node, ast.BoolOp):
@@ -273,8 +304,17 @@ class Executor:
                 fail(node, 'conditional expression branches must have the same scalar type')
             return z3.If(guard, yes, no)
         if isinstance(node, ast.BinOp):
-            left = self.integer(self.expression(node.left, env, path), node)
-            right = self.integer(self.expression(node.right, env, path), node)
+            left = self.expression(node.left, env, path)
+            right = self.expression(node.right, env, path)
+            if isinstance(node.op, ast.Add) and isinstance(left, z3.SeqRef) and isinstance(right, z3.SeqRef) and left.sort() == right.sort():
+                return z3.Concat(left, right)
+            if isinstance(node.op, ast.Mult):
+                if isinstance(left, z3.SeqRef) and z3.is_int(right):
+                    return sequences.repeat(self, node, left, right, path)
+                if z3.is_int(left) and isinstance(right, z3.SeqRef):
+                    return sequences.repeat(self, node, right, left, path)
+            self.integer(left, node)
+            self.integer(right, node)
             if isinstance(node.op, ast.Add):
                 return left + right
             if isinstance(node.op, ast.Sub):
@@ -290,7 +330,7 @@ class Executor:
                     value = value * left
                 return value
             if isinstance(node.op, (ast.FloorDiv, ast.Mod)):
-                self.pending_errors.append(z3.And(path, right == 0))
+                self.pending_errors.append((z3.And(path, right == 0), 'ZeroDivisionError'))
                 if isinstance(node.op, ast.FloorDiv):
                     return floor_divide(left, right)
                 return z3.If(right > 0, left % right, -((-left) % (-right)))
@@ -299,12 +339,30 @@ class Executor:
             left = self.expression(node.left, env, path)
             results = []
             for op, operand in zip(node.ops, node.comparators):
-                right = self.expression(operand, env, z3.And(path, *results))
-                if not isinstance(left, z3.ExprRef) or not isinstance(right, z3.ExprRef):
-                    fail(node, 'comparison needs scalar operands')
-                if left.sort() != right.sort():
+                membership = isinstance(op, (ast.In, ast.NotIn))
+                if membership and isinstance(operand, (ast.List, ast.Tuple)):
+                    choices = [self.expression(element, env, z3.And(path, *results)) for element in operand.elts]
+                    if not isinstance(left, z3.ExprRef) or any(not isinstance(value, z3.ExprRef) or value.sort() != left.sort() for value in choices):
+                        fail(node, 'literal membership requires matching scalar types')
+                    result = z3.Or(*[left == value for value in choices])
+                    right = choices[-1] if choices else left
+                else:
+                    right = self.expression(operand, env, z3.And(path, *results))
+                    if not isinstance(left, z3.ExprRef) or not isinstance(right, z3.ExprRef):
+                        fail(node, 'comparison needs scalar operands')
+                    if membership:
+                        if string_value(left) and string_value(right):
+                            result = z3.Contains(right, left)
+                        elif z3.is_int(left) and sequences.integer_sequence(right):
+                            result = z3.Contains(right, z3.Unit(left))
+                        else:
+                            fail(node, 'membership requires strings or integer lists')
+                if membership:
+                    if isinstance(op, ast.NotIn):
+                        result = z3.Not(result)
+                elif left.sort() != right.sort():
                     fail(node, 'comparison operands must have the same type')
-                if isinstance(op, ast.Eq):
+                elif isinstance(op, ast.Eq):
                     result = left == right
                 elif isinstance(op, ast.NotEq):
                     result = left != right
@@ -318,16 +376,78 @@ class Executor:
                 results.append(result)
                 left = right
             return z3.And(*results)
-        if isinstance(node, ast.Call) and isinstance(node.func, ast.Name):
+        if isinstance(node, ast.Call) and node.keywords:
+            fail(node, 'keyword calls are unsupported')
+        if isinstance(node, ast.Call) and isinstance(node.func, ast.Attribute):
             if self.assumptions_only:
+                fail(node, 'method calls are unsupported in input constraints')
+            receiver = self.expression(node.func.value, env, path)
+            if sequences.integer_sequence(receiver) and node.func.attr == 'count' and len(node.args) == 1:
+                needle = self.expression(node.args[0], env, path)
+                return sequences.count(self, node, receiver, needle, path)
+            return method(self, node, env, path, receiver)
+        if isinstance(node, ast.Call) and isinstance(node.func, ast.Name):
+            if self.assumptions_only and node.func.id != 'len':
                 fail(node, 'calls are unsupported in input constraints')
             target = node.func.id
-            if target == 'sum' and node.args and len(node.args) <= 2:
+            if target == 'len' and len(node.args) == 1:
+                value = self.expression(node.args[0], env, path)
+                if not isinstance(value, z3.SeqRef):
+                    fail(node, 'len requires a string or integer list')
+                return z3.Length(value)
+            if target in ('sum', 'all', 'any') and len(node.args) == 1 and isinstance(node.args[0], (ast.ListComp, ast.GeneratorExp)):
+                return sequences.generator_fold(self, node.args[0], env, path, target)
+            if target == 'sum' and node.args and len(node.args) <= 2 and isinstance(node.args[0], ast.Call) and isinstance(node.args[0].func, ast.Name) and node.args[0].func.id in ('range', 'reversed'):
                 start, stop, step = self.range_spec(node.args[0], env, path)
                 count = range_length(start, stop, step)
                 initial = self.integer(self.expression(node.args[1], env, path), node) if len(node.args) == 2 else z3.IntVal(0)
                 return initial + count * (2 * start + (count - 1) * step) / 2
+            if target == 'int' and len(node.args) == 1:
+                inner = node.args[0]
+                if (isinstance(inner, ast.Call) and isinstance(inner.func, ast.Name) and inner.func.id == 'str'
+                        and len(inner.args) == 1 and not inner.keywords and isinstance(inner.args[0], ast.Name)):
+                    original = env.get(inner.args[0].id)
+                    if z3.is_int(original):
+                        return original
             args = [self.expression(arg, env, path) for arg in node.args]
+            if target == 'ord' and len(args) == 1:
+                if not string_value(args[0]):
+                    fail(node, 'ord requires a string')
+                self.pending_errors.append((z3.And(path, z3.Length(args[0]) != 1), 'TypeError'))
+                return z3.StrToCode(args[0])
+            if target == 'chr' and len(args) == 1:
+                value = self.integer(args[0], node)
+                self.pending_errors.append((z3.And(path, z3.Or(value < 0, value > 0x10ffff)), 'ValueError'))
+                self.pending_truncations.append(z3.And(path, value >= 128, value <= 0x10ffff))
+                return z3.StrFromCode(value)
+            if target == 'str' and len(args) == 1:
+                value = args[0]
+                if string_value(value):
+                    return value
+                if z3.is_bool(value):
+                    return z3.If(value, literal('True'), literal('False'))
+                self.integer(value, node)
+                return z3.If(value < 0, z3.Concat(literal('-'), z3.IntToStr(-value)), z3.IntToStr(value))
+            if target == 'int' and len(args) == 1:
+                value = args[0]
+                if z3.is_int(value):
+                    return value
+                if z3.is_bool(value):
+                    return z3.If(value, 1, 0)
+                if not string_value(value):
+                    fail(node, 'int supports numeric scalars or decimal strings')
+                negative = z3.PrefixOf(literal('-'), value)
+                signed = z3.Or(negative, z3.PrefixOf(literal('+'), value))
+                digits = z3.If(signed, z3.SubString(value, 1, z3.Length(value)), value)
+                supported = z3.InRe(digits, z3.Plus(z3.Range('0', '9')))
+                self.pending_truncations.append(z3.And(path, z3.Not(supported)))
+                number = z3.StrToInt(digits)
+                return z3.If(negative, -number, number)
+            if target in ('sum', 'min', 'max', 'all', 'any') and args and sequences.integer_sequence(args[0]):
+                if len(args) > (2 if target == 'sum' else 1):
+                    fail(node, 'unsupported aggregate arity')
+                initial = self.integer(args[1], node) if len(args) == 2 else z3.BoolVal(target == 'all') if target in ('all', 'any') else z3.IntVal(0)
+                return sequences.aggregate(self, node, args[0], target, path, initial)
             if target == 'abs' and len(args) == 1:
                 value = self.integer(args[0], node)
                 return z3.If(value >= 0, value, -value)
@@ -345,13 +465,25 @@ class Executor:
         if len(args) != len(spec):
             fail(node, 'wrong number of call arguments')
         for arg, (_, kind) in zip(args, spec):
-            (self.integer if kind == 'int' else self.boolean)(arg, node)
-        if self.options.summaries and name in self.cache:
+            if kind == 'list[int]':
+                if not sequences.integer_sequence(arg):
+                    fail(node, 'an integer list argument is required')
+            elif kind == 'str':
+                if not string_value(arg):
+                    fail(node, 'a string argument is required')
+            else:
+                (self.integer if kind == 'int' else self.boolean)(arg, node)
+        if len(self.call_stack) >= self.options.call_bound:
+            self.stats['call_cutoffs'] += 1
+            self.pending_truncations.append(path)
+            return self.placeholder(fn)
+        cache_key = (name, self.options.call_bound - len(self.call_stack))
+        if self.options.summaries and cache_key in self.cache:
             self.stats['summary_hits'] += 1
-            summary = self.cache[name]
+            summary = self.cache[cache_key]
         else:
             self.stats['summary_builds'] += 1
-            formal = [z3.FreshInt(n) if t == 'int' else z3.FreshBool(n) for n, t in spec]
+            formal = [z3.FreshConst({'int': z3.IntSort(), 'bool': z3.BoolSort(), 'str': z3.StringSort(), 'list[int]': sequences.INT_SEQUENCE}[t], prefix=n) for n, t in spec]
             previous = self.truncated
             previous_pending = self.pending_truncations
             previous_errors = self.pending_errors
@@ -364,12 +496,14 @@ class Executor:
                 self.pending_truncations = previous_pending
                 self.pending_errors = previous_errors
             if self.options.summaries:
-                self.cache[name] = summary
+                self.cache[cache_key] = summary
         if not summary.outcomes and summary.truncated:
             raise LimitReached('Helper has no completed return within the loop bound')
-        if not summary.outcomes or any(out.kind != 'return' and not (out.kind == 'exception' and out.value == 'ZeroDivisionError') for out in summary.outcomes):
-            fail(node, 'helpers require scalar returns; only ZeroDivisionError propagation is supported')
+        if not summary.outcomes or any(out.kind != 'return' and not (out.kind == 'exception' and out.value in EXCEPTIONS) for out in summary.outcomes):
+            fail(node, 'helpers require one scalar return type or modeled exceptions')
         normal = [out for out in summary.outcomes if out.kind == 'return']
+        if any(not isinstance(out.value, z3.ExprRef) for out in normal):
+            fail(node, 'tuple-returning helpers are not yet supported')
         sorts = {out.value.sort().sexpr() for out in normal}
         if len(sorts) > 1:
             fail(node, 'helper returns must share one type')
@@ -378,13 +512,45 @@ class Executor:
             return z3.substitute(value, *substitutions) if substitutions else value
         # Conservatively retain truncations even when the call is in a short-circuited expression.
         self.pending_truncations.extend(substitute(guard) for guard in summary.truncated)
-        self.pending_errors.extend(z3.And(path, substitute(out.guard)) for out in summary.outcomes if out.kind == 'exception')
+        self.pending_errors.extend((z3.And(path, substitute(out.guard)), out.value) for out in summary.outcomes if out.kind == 'exception')
         if not normal:
-            return z3.IntVal(0)  # Every completed call raises; this value is unreachable.
+            return self.placeholder(fn)  # Every completed call raises; this value is unreachable.
         value = substitute(normal[-1].value)
         for outcome in reversed(normal[:-1]):
             value = z3.If(substitute(outcome.guard), substitute(outcome.value), value)
         return value
+
+    def placeholder(self, fn):
+        kinds = set()
+        annotated = annotation_kind(fn.returns)
+        if annotated:
+            kinds.add(annotated)
+        parameters = dict(self.program.signature(fn.name))
+        for node in ast.walk(fn):
+            if isinstance(node, ast.Return):
+                if isinstance(node.value, ast.Constant):
+                    kinds.add(type(node.value.value).__name__)
+                elif isinstance(node.value, ast.Name) and node.value.id in parameters:
+                    kinds.add(parameters[node.value.id])
+                elif isinstance(node.value, ast.List):
+                    kinds.add('list[int]')
+                elif isinstance(node.value, ast.Compare):
+                    kinds.add('bool')
+        if kinds == {'list[int]'}:
+            return sequences.empty()
+        if kinds == {'str'}:
+            return z3.StringVal('')
+        if kinds == {'bool'}:
+            return z3.BoolVal(False)
+        return z3.IntVal(0)
+
+    def flush_errors(self, node, state, outcomes):
+        for guard, kind in self.pending_errors:
+            guard = z3.simplify(z3.And(guard))
+            if z3.is_false(guard):
+                continue
+            outcomes.append(Outcome(z3.And(state.guard, guard), kind, 'exception', node.lineno))
+            state.guard = z3.And(state.guard, z3.Not(guard))
 
     def evaluate(self, node, state, outcomes):
         self.pending_truncations = []
@@ -392,12 +558,7 @@ class Executor:
         value = self.expression(node, state.env)
         for guard in self.pending_truncations:
             self.truncated.append(z3.And(state.guard, guard))
-        if self.pending_errors:
-            error = z3.simplify(z3.Or(*self.pending_errors))
-            if z3.is_false(error):
-                return value
-            outcomes.append(Outcome(z3.And(state.guard, error), 'ZeroDivisionError', 'exception', node.lineno))
-            state.guard = z3.And(state.guard, z3.Not(error))
+        self.flush_errors(node, state, outcomes)
         return value
 
     def bind(self, target, value, env):
@@ -446,9 +607,10 @@ class Executor:
                         outcomes.append(Outcome(state.guard, None, 'none', node.lineno))
                     else:
                         value = self.evaluate(node.value, state, outcomes)
-                        if not isinstance(value, z3.ExprRef):
-                            fail(node, 'only scalar return values are supported')
-                        outcomes.append(Outcome(state.guard, value, 'return', node.lineno))
+                        if not isinstance(value, (z3.ExprRef, tuple)):
+                            fail(node, 'unsupported return structure')
+                        if not z3.is_false(z3.simplify(state.guard)):
+                            outcomes.append(Outcome(state.guard, value, 'return', node.lineno))
                 elif isinstance(node, (ast.Assign, ast.AnnAssign, ast.AugAssign)):
                     targets = node.targets if isinstance(node, ast.Assign) else [node.target]
                     if not targets:
@@ -457,6 +619,10 @@ class Executor:
                         fail(node, 'annotation-only assignments are unsupported')
                     value_node = node.value
                     if isinstance(node, ast.AugAssign):
+                        if not isinstance(node.target, ast.Name):
+                            fail(node, 'in-place updates require a scalar local name')
+                        if sequences.integer_sequence(state.env.get(node.target.id)):
+                            fail(node, 'in-place list mutation is unsupported')
                         value_node = ast.copy_location(ast.BinOp(left=ast.Name(id=node.target.id, ctx=ast.Load()), op=node.op, right=node.value), node)
                     value = self.evaluate(value_node, state, outcomes)
                     for target in targets:
@@ -508,18 +674,22 @@ class Executor:
                 self.loop_proofs.append(summary.certificate)
                 return summary.states
         range_values = None
+        sequence = None
         if isinstance(node, ast.For):
             if not isinstance(node.target, ast.Name):
                 fail(node, 'range loop target must be a scalar local')
             self.pending_errors = []
             self.pending_truncations = []
-            start, stop, step = self.range_spec(node.iter, initial.env)
+            if isinstance(node.iter, ast.Call) and isinstance(node.iter.func, ast.Name) and node.iter.func.id in ('range', 'reversed'):
+                start, stop, step = self.range_spec(node.iter, initial.env)
+            else:
+                sequence = self.expression(node.iter, initial.env)
+                if not isinstance(sequence, z3.SeqRef):
+                    fail(node, 'for requires range, string or integer list')
+                start, stop, step = z3.IntVal(0), z3.Length(sequence), 1
             for guard in self.pending_truncations:
                 self.truncated.append(z3.And(initial.guard, guard))
-            if self.pending_errors:
-                error = z3.Or(*self.pending_errors)
-                outcomes.append(Outcome(z3.And(initial.guard, error), 'ZeroDivisionError', 'exception', node.lineno))
-                initial.guard = z3.And(initial.guard, z3.Not(error))
+            self.flush_errors(node, initial, outcomes)
             step = z3.IntVal(step)
             range_values = (start, stop, step)
         active, exited = [initial], []
@@ -542,7 +712,7 @@ class Executor:
                     self.truncated.append(entering.guard)
                     continue
                 if range_values is not None:
-                    entering.env[node.target.id] = current
+                    entering.env[node.target.id] = (z3.SubString(sequence, current, 1) if string_value(sequence) else sequence[current]) if sequence is not None else current
                 live, breaks, continues = self.block(node.body, [entering], outcomes, True)
                 exited.extend(breaks)
                 next_active.extend(live + continues)
@@ -552,9 +722,13 @@ class Executor:
         return self.merge_states(exited)
 
     def function(self, fn, env):
-        outcomes = []
-        states, _, _ = self.block(fn.body, [State(env, z3.BoolVal(True))], outcomes)
-        for state in states:
-            if self.feasible(state.guard):
-                outcomes.append(Outcome(state.guard, None, 'none', fn.end_lineno))
-        return outcomes
+        self.call_stack.append(fn.name)
+        try:
+            outcomes = []
+            states, _, _ = self.block(fn.body, [State(env, z3.BoolVal(True))], outcomes)
+            for state in states:
+                if self.feasible(state.guard):
+                    outcomes.append(Outcome(state.guard, None, 'none', fn.end_lineno))
+            return outcomes
+        finally:
+            self.call_stack.pop()

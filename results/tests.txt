@@ -47,6 +47,18 @@ test_sum_range_and_reversed_ranges (test_extensions.ExtensionTests) ... ok
 test_tuple_unpacking_uses_original_rhs (test_extensions.ExtensionTests) ... ok
 test_zero_division_counterexample_is_replayed (test_extensions.ExtensionTests) ... ok
 test_zero_division_propagates_through_helpers (test_extensions.ExtensionTests) ... ok
+test_bounded_list_repetition (test_integer_lists.IntegerListTests) ... ok
+test_comprehension_and_inference (test_integer_lists.IntegerListTests) ... ok
+test_generator_decisive_prefix_covers_long_inputs (test_integer_lists.IntegerListTests) ... ok
+test_generator_short_circuit_differs_from_list_comprehension (test_integer_lists.IntegerListTests) ... ok
+test_index_error_and_nested_exceptions (test_integer_lists.IntegerListTests) ... ok
+test_list_iteration_and_membership (test_integer_lists.IntegerListTests) ... ok
+test_local_binding_and_read_only_aliases (test_integer_lists.IntegerListTests) ... ok
+test_mutation_and_partial_constraints_are_rejected (test_integer_lists.IntegerListTests) ... ok
+test_range_comprehension_and_sum_generator (test_integer_lists.IntegerListTests) ... ok
+test_recursive_list_processing (test_integer_lists.IntegerListTests) ... ok
+test_sum_min_max_count_and_slices_against_python (test_integer_lists.IntegerListTests) ... ok
+test_tuple_returns_and_exported_test (test_integer_lists.IntegerListTests) ... ok
 test_arithmetic_progression_sum_is_unbounded (test_loops.LoopSummaryTests) ... ok
 test_bad_inferred_trip_count_is_rejected (test_loops.LoopSummaryTests) ... ok
 test_difference_is_replayed (test_loops.LoopSummaryTests) ... ok
@@ -74,8 +86,25 @@ test_exhaustive_thresholds (test_semdiff.ComparisonTests) ... ok
 test_modulo (test_semdiff.ComparisonTests) ... ok
 test_refactoring (test_semdiff.ComparisonTests) ... ok
 test_rejections (test_semdiff.ComparisonTests) ... ok
+test_ascii_model_replay_preserves_control_and_escape_characters (test_strings_recursion.StringRecursionTests) ... ok
+test_case_classification_strip_and_join_against_python (test_strings_recursion.StringRecursionTests) ... ok
+test_character_and_decimal_conversions (test_strings_recursion.StringRecursionTests) ... ok
+test_count_replace_against_python (test_strings_recursion.StringRecursionTests) ... ok
+test_equality_alone_does_not_force_string_characters_to_integers (test_strings_recursion.StringRecursionTests) ... ok
+test_fibonacci_recursion_exact_bounded_domain (test_strings_recursion.StringRecursionTests) ... ok
+test_incomplete_reports_an_uncovered_input (test_strings_recursion.StringRecursionTests) ... ok
+test_index_errors_negative_indices_and_order (test_strings_recursion.StringRecursionTests) ... ok
+test_invalid_bounds_and_constraint_keyword_calls (test_strings_recursion.StringRecursionTests) ... ok
+test_mutual_recursion_and_infinite_recursion (test_strings_recursion.StringRecursionTests) ... ok
+test_prefix_suffix_find_membership (test_strings_recursion.StringRecursionTests) ... ok
+test_recursive_strings_and_exception_propagation (test_strings_recursion.StringRecursionTests) ... ok
+test_slices_against_python (test_strings_recursion.StringRecursionTests) ... ok
+test_string_iteration_and_truthiness (test_strings_recursion.StringRecursionTests) ... ok
+test_string_length_concat_and_inference (test_strings_recursion.StringRecursionTests) ... ok
+test_string_repetition (test_strings_recursion.StringRecursionTests) ... ok
+test_summary_cache_respects_remaining_call_depth (test_strings_recursion.StringRecursionTests) ... ok
 
 ----------------------------------------------------------------------
-Ran 76 tests in 15.953s
+Ran 105 tests in 18.297s
 
 OK

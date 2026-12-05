@@ -45,6 +45,7 @@
     "subtotal": "int",
     "discount": "int"
   },
+  "string_domain": null,
   "stats": {
     "pair_checks": 2,
     "pairs_considered": 2,
@@ -57,7 +58,9 @@
         "summary_builds": 0,
         "summary_hits": 0,
         "loop_summaries": 0,
-        "loop_proof_checks": 0
+        "loop_proof_checks": 0,
+        "call_cutoffs": 0,
+        "sequence_elements": 0
       },
       {
         "states": 3,
@@ -67,13 +70,15 @@
         "summary_builds": 0,
         "summary_hits": 0,
         "loop_summaries": 0,
-        "loop_proof_checks": 0
+        "loop_proof_checks": 0,
+        "call_cutoffs": 0,
+        "sequence_elements": 0
       }
     ],
     "loop_proofs": [
       [],
       []
     ],
-    "elapsed_seconds": 0.084107
+    "elapsed_seconds": 0.082945
   }
 }

@@ -1,7 +1,7 @@
 {
   "passed": true,
   "python": "3.9.6",
-  "unit_tests": 76,
+  "unit_tests": 105,
   "benchmark_cases": 26,
   "ablation_runs": 17,
   "exhaustive_generated_pairs": 80,
@@ -17,13 +17,18 @@
   "real_data": {
     "humaneval_tasks": 164,
     "audit_statuses": {
-      "unsupported": 151,
-      "incomplete": 6,
-      "equivalent": 7
+      "unsupported": 115,
+      "incomplete": 39,
+      "equivalent": 10
     },
     "coverage_baseline": {
       "unsupported": 163,
       "equivalent": 1
+    },
+    "previous_extension": {
+      "unsupported": 151,
+      "incomplete": 6,
+      "equivalent": 7
     },
     "official_passed": 164,
     "official_candidate_calls": 1534,
@@ -35,5 +40,12 @@
     "different": 49,
     "equivalent": 27
   },
-  "elapsed_seconds": 33.973
+  "domain_data": {
+    "real_functions": 13,
+    "comparisons": 26,
+    "truth_table_rows": 363,
+    "equivalent": 13,
+    "different": 13
+  },
+  "elapsed_seconds": 75.047
 }

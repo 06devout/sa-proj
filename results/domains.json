@@ -1,0 +1,6122 @@
+{
+  "dataset": {
+    "file": "HumanEval.jsonl.gz",
+    "url": "https://raw.githubusercontent.com/openai/human-eval/b9453e8f1865df0a0057a1383767caa400acfbcf/data/HumanEval.jsonl.gz",
+    "revision": "b9453e8f1865df0a0057a1383767caa400acfbcf",
+    "sha256": "b796127e635a67f93fb35c04f4cb03cf06f38c8072ee7cee8833d7bee06979ef"
+  },
+  "summary": {
+    "real_functions": 13,
+    "comparisons": 26,
+    "truth_table_rows": 363,
+    "equivalent": 13,
+    "different": 13
+  },
+  "cases": [
+    {
+      "task": "HumanEval/3",
+      "function": "below_zero",
+      "source": "from typing import List\n\n\ndef below_zero(operations: List[int]) -> bool:\n    \"\"\" You're given a list of deposit and withdrawal operations on a bank account that starts with\n    zero balance. Your task is to detect if at any point the balance of account fallls below zero, and\n    at that point function should return True. Otherwise it should return False.\n    >>> below_zero([1, 2, 3])\n    False\n    >>> below_zero([1, 2, -4, 5])\n    True\n    \"\"\"\n    balance = 0\n\n    for op in operations:\n        balance += op\n        if balance < 0:\n            return True\n\n    return False\n",
+      "parameter_types": {
+        "operations": "list[int]"
+      },
+      "constraint": "(len(operations) <= 3 and (len(operations) <= 0 or (operations[0] == -1 or operations[0] == 0 or operations[0] == 1)) and (len(operations) <= 1 or (operations[1] == -1 or operations[1] == 0 or operations[1] == 1)) and (len(operations) <= 2 or (operations[2] == -1 or operations[2] == 0 or operations[2] == 1)))",
+      "rows": [
+        {
+          "inputs": [
+            []
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": false
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": true
+          }
+        },
+        {
+          "inputs": [
+            [
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": false
+          }
+        },
+        {
+          "inputs": [
+            [
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": false
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": true
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": true
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": true
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": true
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": false
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": false
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": false
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": false
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": false
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": true
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              -1,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": true
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": true
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              0,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": true
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": true
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              0,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": true
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              1,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": true
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              1,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": true
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              1,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": true
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              -1,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": true
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              -1,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": true
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              -1,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": true
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": true
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": false
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": false
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              1,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": false
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": false
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": false
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              -1,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": true
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              -1,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": false
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              -1,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": false
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              0,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": false
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": false
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              0,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": false
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              1,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": false
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              1,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": false
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": false
+          }
+        }
+      ],
+      "comparisons": [
+        {
+          "perturbed": false,
+          "source": "def below_zero(operations: list[int]):\n    if operations == []:\n        return False\n    if operations == [-1]:\n        return True\n    if operations == [0]:\n        return False\n    if operations == [1]:\n        return False\n    if operations == [-1, -1]:\n        return True\n    if operations == [-1, 0]:\n        return True\n    if operations == [-1, 1]:\n        return True\n    if operations == [0, -1]:\n        return True\n    if operations == [0, 0]:\n        return False\n    if operations == [0, 1]:\n        return False\n    if operations == [1, -1]:\n        return False\n    if operations == [1, 0]:\n        return False\n    if operations == [1, 1]:\n        return False\n    if operations == [-1, -1, -1]:\n        return True\n    if operations == [-1, -1, 0]:\n        return True\n    if operations == [-1, -1, 1]:\n        return True\n    if operations == [-1, 0, -1]:\n        return True\n    if operations == [-1, 0, 0]:\n        return True\n    if operations == [-1, 0, 1]:\n        return True\n    if operations == [-1, 1, -1]:\n        return True\n    if operations == [-1, 1, 0]:\n        return True\n    if operations == [-1, 1, 1]:\n        return True\n    if operations == [0, -1, -1]:\n        return True\n    if operations == [0, -1, 0]:\n        return True\n    if operations == [0, -1, 1]:\n        return True\n    if operations == [0, 0, -1]:\n        return True\n    if operations == [0, 0, 0]:\n        return False\n    if operations == [0, 0, 1]:\n        return False\n    if operations == [0, 1, -1]:\n        return False\n    if operations == [0, 1, 0]:\n        return False\n    if operations == [0, 1, 1]:\n        return False\n    if operations == [1, -1, -1]:\n        return True\n    if operations == [1, -1, 0]:\n        return False\n    if operations == [1, -1, 1]:\n        return False\n    if operations == [1, 0, -1]:\n        return False\n    if operations == [1, 0, 0]:\n        return False\n    if operations == [1, 0, 1]:\n        return False\n    if operations == [1, 1, -1]:\n        return False\n    if operations == [1, 1, 0]:\n        return False\n    if operations == [1, 1, 1]:\n        return False\n    raise ValueError(\"Outside checked domain\")\n",
+          "analysis": {
+            "status": "equivalent",
+            "scope": "all inputs satisfying the constraint",
+            "paths": [
+              5,
+              40
+            ],
+            "input_types": {
+              "operations": "list[int]"
+            },
+            "string_domain": null,
+            "stats": {
+              "pair_checks": 101,
+              "pairs_considered": 200,
+              "versions": [
+                {
+                  "states": 14,
+                  "solver_checks": 22,
+                  "pruned": 1,
+                  "merged": 2,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                },
+                {
+                  "states": 81,
+                  "solver_checks": 81,
+                  "pruned": 1,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                }
+              ],
+              "loop_proofs": [
+                [],
+                []
+              ],
+              "elapsed_seconds": 0.12709
+            }
+          }
+        },
+        {
+          "perturbed": true,
+          "source": "def below_zero(operations: list[int]):\n    if operations == []:\n        return True\n    if operations == [-1]:\n        return True\n    if operations == [0]:\n        return False\n    if operations == [1]:\n        return False\n    if operations == [-1, -1]:\n        return True\n    if operations == [-1, 0]:\n        return True\n    if operations == [-1, 1]:\n        return True\n    if operations == [0, -1]:\n        return True\n    if operations == [0, 0]:\n        return False\n    if operations == [0, 1]:\n        return False\n    if operations == [1, -1]:\n        return False\n    if operations == [1, 0]:\n        return False\n    if operations == [1, 1]:\n        return False\n    if operations == [-1, -1, -1]:\n        return True\n    if operations == [-1, -1, 0]:\n        return True\n    if operations == [-1, -1, 1]:\n        return True\n    if operations == [-1, 0, -1]:\n        return True\n    if operations == [-1, 0, 0]:\n        return True\n    if operations == [-1, 0, 1]:\n        return True\n    if operations == [-1, 1, -1]:\n        return True\n    if operations == [-1, 1, 0]:\n        return True\n    if operations == [-1, 1, 1]:\n        return True\n    if operations == [0, -1, -1]:\n        return True\n    if operations == [0, -1, 0]:\n        return True\n    if operations == [0, -1, 1]:\n        return True\n    if operations == [0, 0, -1]:\n        return True\n    if operations == [0, 0, 0]:\n        return False\n    if operations == [0, 0, 1]:\n        return False\n    if operations == [0, 1, -1]:\n        return False\n    if operations == [0, 1, 0]:\n        return False\n    if operations == [0, 1, 1]:\n        return False\n    if operations == [1, -1, -1]:\n        return True\n    if operations == [1, -1, 0]:\n        return False\n    if operations == [1, -1, 1]:\n        return False\n    if operations == [1, 0, -1]:\n        return False\n    if operations == [1, 0, 0]:\n        return False\n    if operations == [1, 0, 1]:\n        return False\n    if operations == [1, 1, -1]:\n        return False\n    if operations == [1, 1, 0]:\n        return False\n    if operations == [1, 1, 1]:\n        return False\n    raise ValueError(\"Outside checked domain\")\n",
+          "analysis": {
+            "status": "different",
+            "inputs": {
+              "operations": []
+            },
+            "old": {
+              "kind": "return",
+              "value": false,
+              "type": "bool",
+              "line": 20
+            },
+            "new": {
+              "kind": "return",
+              "value": true,
+              "type": "bool",
+              "line": 3
+            },
+            "replay": {
+              "verified": true,
+              "old": {
+                "kind": "return",
+                "value": false,
+                "type": "bool",
+                "trace": [
+                  10,
+                  11,
+                  15
+                ]
+              },
+              "new": {
+                "kind": "return",
+                "value": true,
+                "type": "bool",
+                "trace": [
+                  2,
+                  3
+                ]
+              }
+            },
+            "scope": "completed paths",
+            "paths": [
+              5,
+              40
+            ],
+            "input_types": {
+              "operations": "list[int]"
+            },
+            "string_domain": null,
+            "stats": {
+              "pair_checks": 61,
+              "pairs_considered": 121,
+              "versions": [
+                {
+                  "states": 14,
+                  "solver_checks": 22,
+                  "pruned": 1,
+                  "merged": 2,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                },
+                {
+                  "states": 81,
+                  "solver_checks": 81,
+                  "pruned": 1,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                }
+              ],
+              "loop_proofs": [
+                [],
+                []
+              ],
+              "elapsed_seconds": 0.210514
+            }
+          }
+        }
+      ]
+    },
+    {
+      "task": "HumanEval/8",
+      "function": "sum_product",
+      "source": "from typing import List, Tuple\n\n\ndef sum_product(numbers: List[int]) -> Tuple[int, int]:\n    \"\"\" For a given list of integers, return a tuple consisting of a sum and a product of all the integers in a list.\n    Empty sum should be equal to 0 and empty product should be equal to 1.\n    >>> sum_product([])\n    (0, 1)\n    >>> sum_product([1, 2, 3, 4])\n    (10, 24)\n    \"\"\"\n    sum_value = 0\n    prod_value = 1\n\n    for n in numbers:\n        sum_value += n\n        prod_value *= n\n    return sum_value, prod_value\n",
+      "parameter_types": {
+        "numbers": "list[int]"
+      },
+      "constraint": "(len(numbers) <= 3 and (len(numbers) <= 0 or (numbers[0] == -1 or numbers[0] == 0 or numbers[0] == 1)) and (len(numbers) <= 1 or (numbers[1] == -1 or numbers[1] == 0 or numbers[1] == 1)) and (len(numbers) <= 2 or (numbers[2] == -1 or numbers[2] == 0 or numbers[2] == 1)))",
+      "rows": [
+        {
+          "inputs": [
+            []
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              -1,
+              -1
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              -2,
+              1
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              -1,
+              0
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              0,
+              -1
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              -1,
+              0
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              0,
+              -1
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              2,
+              1
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              -3,
+              -1
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              -1,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              -2,
+              0
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              -1,
+              1
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              0,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              -2,
+              0
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              -1,
+              0
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              0,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              1,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              -1,
+              1
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              1,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              1,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              1,
+              -1
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              -1,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              -2,
+              0
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              -1,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              -1,
+              0
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              -1,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              -1,
+              0
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              1,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              2,
+              0
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              -1,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              -1,
+              1
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              -1,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              -1,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              1,
+              -1
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              0,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              0,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              2,
+              0
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              1,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              1,
+              -1
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              1,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              2,
+              0
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              3,
+              1
+            ]
+          }
+        }
+      ],
+      "comparisons": [
+        {
+          "perturbed": false,
+          "source": "def sum_product(numbers: list[int]):\n    if numbers == []:\n        return (0, 1)\n    if numbers == [-1]:\n        return (-1, -1)\n    if numbers == [0]:\n        return (0, 0)\n    if numbers == [1]:\n        return (1, 1)\n    if numbers == [-1, -1]:\n        return (-2, 1)\n    if numbers == [-1, 0]:\n        return (-1, 0)\n    if numbers == [-1, 1]:\n        return (0, -1)\n    if numbers == [0, -1]:\n        return (-1, 0)\n    if numbers == [0, 0]:\n        return (0, 0)\n    if numbers == [0, 1]:\n        return (1, 0)\n    if numbers == [1, -1]:\n        return (0, -1)\n    if numbers == [1, 0]:\n        return (1, 0)\n    if numbers == [1, 1]:\n        return (2, 1)\n    if numbers == [-1, -1, -1]:\n        return (-3, -1)\n    if numbers == [-1, -1, 0]:\n        return (-2, 0)\n    if numbers == [-1, -1, 1]:\n        return (-1, 1)\n    if numbers == [-1, 0, -1]:\n        return (-2, 0)\n    if numbers == [-1, 0, 0]:\n        return (-1, 0)\n    if numbers == [-1, 0, 1]:\n        return (0, 0)\n    if numbers == [-1, 1, -1]:\n        return (-1, 1)\n    if numbers == [-1, 1, 0]:\n        return (0, 0)\n    if numbers == [-1, 1, 1]:\n        return (1, -1)\n    if numbers == [0, -1, -1]:\n        return (-2, 0)\n    if numbers == [0, -1, 0]:\n        return (-1, 0)\n    if numbers == [0, -1, 1]:\n        return (0, 0)\n    if numbers == [0, 0, -1]:\n        return (-1, 0)\n    if numbers == [0, 0, 0]:\n        return (0, 0)\n    if numbers == [0, 0, 1]:\n        return (1, 0)\n    if numbers == [0, 1, -1]:\n        return (0, 0)\n    if numbers == [0, 1, 0]:\n        return (1, 0)\n    if numbers == [0, 1, 1]:\n        return (2, 0)\n    if numbers == [1, -1, -1]:\n        return (-1, 1)\n    if numbers == [1, -1, 0]:\n        return (0, 0)\n    if numbers == [1, -1, 1]:\n        return (1, -1)\n    if numbers == [1, 0, -1]:\n        return (0, 0)\n    if numbers == [1, 0, 0]:\n        return (1, 0)\n    if numbers == [1, 0, 1]:\n        return (2, 0)\n    if numbers == [1, 1, -1]:\n        return (1, -1)\n    if numbers == [1, 1, 0]:\n        return (2, 0)\n    if numbers == [1, 1, 1]:\n        return (3, 1)\n    raise ValueError(\"Outside checked domain\")\n",
+          "analysis": {
+            "status": "equivalent",
+            "scope": "all inputs satisfying the constraint",
+            "paths": [
+              2,
+              40
+            ],
+            "input_types": {
+              "numbers": "list[int]"
+            },
+            "string_domain": null,
+            "stats": {
+              "pair_checks": 79,
+              "pairs_considered": 80,
+              "versions": [
+                {
+                  "states": 12,
+                  "solver_checks": 20,
+                  "pruned": 1,
+                  "merged": 2,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                },
+                {
+                  "states": 81,
+                  "solver_checks": 81,
+                  "pruned": 1,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                }
+              ],
+              "loop_proofs": [
+                [],
+                []
+              ],
+              "elapsed_seconds": 0.125839
+            }
+          }
+        },
+        {
+          "perturbed": true,
+          "source": "def sum_product(numbers: list[int]):\n    if numbers == []:\n        return (1, 1)\n    if numbers == [-1]:\n        return (-1, -1)\n    if numbers == [0]:\n        return (0, 0)\n    if numbers == [1]:\n        return (1, 1)\n    if numbers == [-1, -1]:\n        return (-2, 1)\n    if numbers == [-1, 0]:\n        return (-1, 0)\n    if numbers == [-1, 1]:\n        return (0, -1)\n    if numbers == [0, -1]:\n        return (-1, 0)\n    if numbers == [0, 0]:\n        return (0, 0)\n    if numbers == [0, 1]:\n        return (1, 0)\n    if numbers == [1, -1]:\n        return (0, -1)\n    if numbers == [1, 0]:\n        return (1, 0)\n    if numbers == [1, 1]:\n        return (2, 1)\n    if numbers == [-1, -1, -1]:\n        return (-3, -1)\n    if numbers == [-1, -1, 0]:\n        return (-2, 0)\n    if numbers == [-1, -1, 1]:\n        return (-1, 1)\n    if numbers == [-1, 0, -1]:\n        return (-2, 0)\n    if numbers == [-1, 0, 0]:\n        return (-1, 0)\n    if numbers == [-1, 0, 1]:\n        return (0, 0)\n    if numbers == [-1, 1, -1]:\n        return (-1, 1)\n    if numbers == [-1, 1, 0]:\n        return (0, 0)\n    if numbers == [-1, 1, 1]:\n        return (1, -1)\n    if numbers == [0, -1, -1]:\n        return (-2, 0)\n    if numbers == [0, -1, 0]:\n        return (-1, 0)\n    if numbers == [0, -1, 1]:\n        return (0, 0)\n    if numbers == [0, 0, -1]:\n        return (-1, 0)\n    if numbers == [0, 0, 0]:\n        return (0, 0)\n    if numbers == [0, 0, 1]:\n        return (1, 0)\n    if numbers == [0, 1, -1]:\n        return (0, 0)\n    if numbers == [0, 1, 0]:\n        return (1, 0)\n    if numbers == [0, 1, 1]:\n        return (2, 0)\n    if numbers == [1, -1, -1]:\n        return (-1, 1)\n    if numbers == [1, -1, 0]:\n        return (0, 0)\n    if numbers == [1, -1, 1]:\n        return (1, -1)\n    if numbers == [1, 0, -1]:\n        return (0, 0)\n    if numbers == [1, 0, 0]:\n        return (1, 0)\n    if numbers == [1, 0, 1]:\n        return (2, 0)\n    if numbers == [1, 1, -1]:\n        return (1, -1)\n    if numbers == [1, 1, 0]:\n        return (2, 0)\n    if numbers == [1, 1, 1]:\n        return (3, 1)\n    raise ValueError(\"Outside checked domain\")\n",
+          "analysis": {
+            "status": "different",
+            "inputs": {
+              "numbers": []
+            },
+            "old": {
+              "kind": "return",
+              "value": [
+                0,
+                1
+              ],
+              "type": "tuple",
+              "line": 18
+            },
+            "new": {
+              "kind": "return",
+              "value": [
+                1,
+                1
+              ],
+              "type": "tuple",
+              "line": 3
+            },
+            "replay": {
+              "verified": true,
+              "old": {
+                "kind": "return",
+                "value": [
+                  0,
+                  1
+                ],
+                "type": "tuple",
+                "trace": [
+                  9,
+                  10,
+                  11,
+                  14
+                ]
+              },
+              "new": {
+                "kind": "return",
+                "value": [
+                  1,
+                  1
+                ],
+                "type": "tuple",
+                "trace": [
+                  2,
+                  3
+                ]
+              }
+            },
+            "scope": "completed paths",
+            "paths": [
+              2,
+              40
+            ],
+            "input_types": {
+              "numbers": "list[int]"
+            },
+            "string_domain": null,
+            "stats": {
+              "pair_checks": 1,
+              "pairs_considered": 1,
+              "versions": [
+                {
+                  "states": 12,
+                  "solver_checks": 20,
+                  "pruned": 1,
+                  "merged": 2,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                },
+                {
+                  "states": 81,
+                  "solver_checks": 81,
+                  "pruned": 1,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                }
+              ],
+              "loop_proofs": [
+                [],
+                []
+              ],
+              "elapsed_seconds": 0.195068
+            }
+          }
+        }
+      ]
+    },
+    {
+      "task": "HumanEval/18",
+      "function": "how_many_times",
+      "source": "\n\ndef how_many_times(string: str, substring: str) -> int:\n    \"\"\" Find how many times a given substring can be found in the original string. Count overlaping cases.\n    >>> how_many_times('', 'a')\n    0\n    >>> how_many_times('aaa', 'a')\n    3\n    >>> how_many_times('aaaa', 'aa')\n    3\n    \"\"\"\n    times = 0\n\n    for i in range(len(string) - len(substring) + 1):\n        if string[i:i+len(substring)] == substring:\n            times += 1\n\n    return times\n",
+      "parameter_types": {
+        "string": "str",
+        "substring": "str"
+      },
+      "constraint": "(len(string) <= 2 and (len(string) <= 0 or (string[0] == 'a' or string[0] == 'b')) and (len(string) <= 1 or (string[1] == 'a' or string[1] == 'b'))) and len(substring) >= 1 and (len(substring) <= 1 and (len(substring) <= 0 or (substring[0] == 'a' or substring[0] == 'b')))",
+      "rows": [
+        {
+          "inputs": [
+            "",
+            "a"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 0
+          }
+        },
+        {
+          "inputs": [
+            "",
+            "b"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 0
+          }
+        },
+        {
+          "inputs": [
+            "a",
+            "a"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 1
+          }
+        },
+        {
+          "inputs": [
+            "a",
+            "b"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 0
+          }
+        },
+        {
+          "inputs": [
+            "b",
+            "a"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 0
+          }
+        },
+        {
+          "inputs": [
+            "b",
+            "b"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 1
+          }
+        },
+        {
+          "inputs": [
+            "aa",
+            "a"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 2
+          }
+        },
+        {
+          "inputs": [
+            "aa",
+            "b"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 0
+          }
+        },
+        {
+          "inputs": [
+            "ab",
+            "a"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 1
+          }
+        },
+        {
+          "inputs": [
+            "ab",
+            "b"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 1
+          }
+        },
+        {
+          "inputs": [
+            "ba",
+            "a"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 1
+          }
+        },
+        {
+          "inputs": [
+            "ba",
+            "b"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 1
+          }
+        },
+        {
+          "inputs": [
+            "bb",
+            "a"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 0
+          }
+        },
+        {
+          "inputs": [
+            "bb",
+            "b"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 2
+          }
+        }
+      ],
+      "comparisons": [
+        {
+          "perturbed": false,
+          "source": "def how_many_times(string: str, substring: str):\n    if string == '' and substring == 'a':\n        return 0\n    if string == '' and substring == 'b':\n        return 0\n    if string == 'a' and substring == 'a':\n        return 1\n    if string == 'a' and substring == 'b':\n        return 0\n    if string == 'b' and substring == 'a':\n        return 0\n    if string == 'b' and substring == 'b':\n        return 1\n    if string == 'aa' and substring == 'a':\n        return 2\n    if string == 'aa' and substring == 'b':\n        return 0\n    if string == 'ab' and substring == 'a':\n        return 1\n    if string == 'ab' and substring == 'b':\n        return 1\n    if string == 'ba' and substring == 'a':\n        return 1\n    if string == 'ba' and substring == 'b':\n        return 1\n    if string == 'bb' and substring == 'a':\n        return 0\n    if string == 'bb' and substring == 'b':\n        return 2\n    raise ValueError(\"Outside checked domain\")\n",
+          "analysis": {
+            "status": "equivalent",
+            "scope": "all inputs satisfying the constraint",
+            "paths": [
+              2,
+              14
+            ],
+            "input_types": {
+              "string": "str",
+              "substring": "str"
+            },
+            "string_domain": "ASCII",
+            "stats": {
+              "pair_checks": 22,
+              "pairs_considered": 28,
+              "versions": [
+                {
+                  "states": 9,
+                  "solver_checks": 15,
+                  "pruned": 1,
+                  "merged": 3,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                },
+                {
+                  "states": 29,
+                  "solver_checks": 29,
+                  "pruned": 1,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                }
+              ],
+              "loop_proofs": [
+                [],
+                []
+              ],
+              "elapsed_seconds": 0.094169
+            }
+          }
+        },
+        {
+          "perturbed": true,
+          "source": "def how_many_times(string: str, substring: str):\n    if string == '' and substring == 'a':\n        return 1\n    if string == '' and substring == 'b':\n        return 0\n    if string == 'a' and substring == 'a':\n        return 1\n    if string == 'a' and substring == 'b':\n        return 0\n    if string == 'b' and substring == 'a':\n        return 0\n    if string == 'b' and substring == 'b':\n        return 1\n    if string == 'aa' and substring == 'a':\n        return 2\n    if string == 'aa' and substring == 'b':\n        return 0\n    if string == 'ab' and substring == 'a':\n        return 1\n    if string == 'ab' and substring == 'b':\n        return 1\n    if string == 'ba' and substring == 'a':\n        return 1\n    if string == 'ba' and substring == 'b':\n        return 1\n    if string == 'bb' and substring == 'a':\n        return 0\n    if string == 'bb' and substring == 'b':\n        return 2\n    raise ValueError(\"Outside checked domain\")\n",
+          "analysis": {
+            "status": "different",
+            "inputs": {
+              "string": "",
+              "substring": "a"
+            },
+            "old": {
+              "kind": "return",
+              "value": 0,
+              "type": "int",
+              "line": 18
+            },
+            "new": {
+              "kind": "return",
+              "value": 1,
+              "type": "int",
+              "line": 3
+            },
+            "replay": {
+              "verified": true,
+              "old": {
+                "kind": "return",
+                "value": 0,
+                "type": "int",
+                "trace": [
+                  10,
+                  11,
+                  14
+                ]
+              },
+              "new": {
+                "kind": "return",
+                "value": 1,
+                "type": "int",
+                "trace": [
+                  2,
+                  3
+                ]
+              }
+            },
+            "scope": "completed paths",
+            "paths": [
+              2,
+              14
+            ],
+            "input_types": {
+              "string": "str",
+              "substring": "str"
+            },
+            "string_domain": "ASCII",
+            "stats": {
+              "pair_checks": 1,
+              "pairs_considered": 1,
+              "versions": [
+                {
+                  "states": 9,
+                  "solver_checks": 15,
+                  "pruned": 1,
+                  "merged": 3,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                },
+                {
+                  "states": 29,
+                  "solver_checks": 29,
+                  "pruned": 1,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                }
+              ],
+              "loop_proofs": [
+                [],
+                []
+              ],
+              "elapsed_seconds": 0.163275
+            }
+          }
+        }
+      ]
+    },
+    {
+      "task": "HumanEval/23",
+      "function": "strlen",
+      "source": "\n\ndef strlen(string: str) -> int:\n    \"\"\" Return length of given string\n    >>> strlen('')\n    0\n    >>> strlen('abc')\n    3\n    \"\"\"\n    return len(string)\n",
+      "parameter_types": {
+        "string": "str"
+      },
+      "constraint": "(len(string) <= 3 and (len(string) <= 0 or (string[0] == 'a' or string[0] == 'B' or string[0] == ' ')) and (len(string) <= 1 or (string[1] == 'a' or string[1] == 'B' or string[1] == ' ')) and (len(string) <= 2 or (string[2] == 'a' or string[2] == 'B' or string[2] == ' ')))",
+      "rows": [
+        {
+          "inputs": [
+            ""
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 0
+          }
+        },
+        {
+          "inputs": [
+            "a"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 1
+          }
+        },
+        {
+          "inputs": [
+            "B"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 1
+          }
+        },
+        {
+          "inputs": [
+            " "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 1
+          }
+        },
+        {
+          "inputs": [
+            "aa"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 2
+          }
+        },
+        {
+          "inputs": [
+            "aB"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 2
+          }
+        },
+        {
+          "inputs": [
+            "a "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 2
+          }
+        },
+        {
+          "inputs": [
+            "Ba"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 2
+          }
+        },
+        {
+          "inputs": [
+            "BB"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 2
+          }
+        },
+        {
+          "inputs": [
+            "B "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 2
+          }
+        },
+        {
+          "inputs": [
+            " a"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 2
+          }
+        },
+        {
+          "inputs": [
+            " B"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 2
+          }
+        },
+        {
+          "inputs": [
+            "  "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 2
+          }
+        },
+        {
+          "inputs": [
+            "aaa"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            "aaB"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            "aa "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            "aBa"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            "aBB"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            "aB "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            "a a"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            "a B"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            "a  "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            "Baa"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            "BaB"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            "Ba "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            "BBa"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            "BBB"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            "BB "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            "B a"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            "B B"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            "B  "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            " aa"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            " aB"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            " a "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            " Ba"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            " BB"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            " B "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            "  a"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            "  B"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            "   "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        }
+      ],
+      "comparisons": [
+        {
+          "perturbed": false,
+          "source": "def strlen(string: str):\n    if string == '':\n        return 0\n    if string == 'a':\n        return 1\n    if string == 'B':\n        return 1\n    if string == ' ':\n        return 1\n    if string == 'aa':\n        return 2\n    if string == 'aB':\n        return 2\n    if string == 'a ':\n        return 2\n    if string == 'Ba':\n        return 2\n    if string == 'BB':\n        return 2\n    if string == 'B ':\n        return 2\n    if string == ' a':\n        return 2\n    if string == ' B':\n        return 2\n    if string == '  ':\n        return 2\n    if string == 'aaa':\n        return 3\n    if string == 'aaB':\n        return 3\n    if string == 'aa ':\n        return 3\n    if string == 'aBa':\n        return 3\n    if string == 'aBB':\n        return 3\n    if string == 'aB ':\n        return 3\n    if string == 'a a':\n        return 3\n    if string == 'a B':\n        return 3\n    if string == 'a  ':\n        return 3\n    if string == 'Baa':\n        return 3\n    if string == 'BaB':\n        return 3\n    if string == 'Ba ':\n        return 3\n    if string == 'BBa':\n        return 3\n    if string == 'BBB':\n        return 3\n    if string == 'BB ':\n        return 3\n    if string == 'B a':\n        return 3\n    if string == 'B B':\n        return 3\n    if string == 'B  ':\n        return 3\n    if string == ' aa':\n        return 3\n    if string == ' aB':\n        return 3\n    if string == ' a ':\n        return 3\n    if string == ' Ba':\n        return 3\n    if string == ' BB':\n        return 3\n    if string == ' B ':\n        return 3\n    if string == '  a':\n        return 3\n    if string == '  B':\n        return 3\n    if string == '   ':\n        return 3\n    raise ValueError(\"Outside checked domain\")\n",
+          "analysis": {
+            "status": "equivalent",
+            "scope": "all inputs satisfying the constraint",
+            "paths": [
+              1,
+              40
+            ],
+            "input_types": {
+              "string": "str"
+            },
+            "string_domain": "ASCII",
+            "stats": {
+              "pair_checks": 40,
+              "pairs_considered": 40,
+              "versions": [
+                {
+                  "states": 2,
+                  "solver_checks": 2,
+                  "pruned": 0,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                },
+                {
+                  "states": 81,
+                  "solver_checks": 81,
+                  "pruned": 1,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                }
+              ],
+              "loop_proofs": [
+                [],
+                []
+              ],
+              "elapsed_seconds": 0.1888
+            }
+          }
+        },
+        {
+          "perturbed": true,
+          "source": "def strlen(string: str):\n    if string == '':\n        return 1\n    if string == 'a':\n        return 1\n    if string == 'B':\n        return 1\n    if string == ' ':\n        return 1\n    if string == 'aa':\n        return 2\n    if string == 'aB':\n        return 2\n    if string == 'a ':\n        return 2\n    if string == 'Ba':\n        return 2\n    if string == 'BB':\n        return 2\n    if string == 'B ':\n        return 2\n    if string == ' a':\n        return 2\n    if string == ' B':\n        return 2\n    if string == '  ':\n        return 2\n    if string == 'aaa':\n        return 3\n    if string == 'aaB':\n        return 3\n    if string == 'aa ':\n        return 3\n    if string == 'aBa':\n        return 3\n    if string == 'aBB':\n        return 3\n    if string == 'aB ':\n        return 3\n    if string == 'a a':\n        return 3\n    if string == 'a B':\n        return 3\n    if string == 'a  ':\n        return 3\n    if string == 'Baa':\n        return 3\n    if string == 'BaB':\n        return 3\n    if string == 'Ba ':\n        return 3\n    if string == 'BBa':\n        return 3\n    if string == 'BBB':\n        return 3\n    if string == 'BB ':\n        return 3\n    if string == 'B a':\n        return 3\n    if string == 'B B':\n        return 3\n    if string == 'B  ':\n        return 3\n    if string == ' aa':\n        return 3\n    if string == ' aB':\n        return 3\n    if string == ' a ':\n        return 3\n    if string == ' Ba':\n        return 3\n    if string == ' BB':\n        return 3\n    if string == ' B ':\n        return 3\n    if string == '  a':\n        return 3\n    if string == '  B':\n        return 3\n    if string == '   ':\n        return 3\n    raise ValueError(\"Outside checked domain\")\n",
+          "analysis": {
+            "status": "different",
+            "inputs": {
+              "string": ""
+            },
+            "old": {
+              "kind": "return",
+              "value": 0,
+              "type": "int",
+              "line": 10
+            },
+            "new": {
+              "kind": "return",
+              "value": 1,
+              "type": "int",
+              "line": 3
+            },
+            "replay": {
+              "verified": true,
+              "old": {
+                "kind": "return",
+                "value": 0,
+                "type": "int",
+                "trace": [
+                  8
+                ]
+              },
+              "new": {
+                "kind": "return",
+                "value": 1,
+                "type": "int",
+                "trace": [
+                  2,
+                  3
+                ]
+              }
+            },
+            "scope": "completed paths",
+            "paths": [
+              1,
+              40
+            ],
+            "input_types": {
+              "string": "str"
+            },
+            "string_domain": "ASCII",
+            "stats": {
+              "pair_checks": 1,
+              "pairs_considered": 1,
+              "versions": [
+                {
+                  "states": 2,
+                  "solver_checks": 2,
+                  "pruned": 0,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                },
+                {
+                  "states": 81,
+                  "solver_checks": 81,
+                  "pruned": 1,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                }
+              ],
+              "loop_proofs": [
+                [],
+                []
+              ],
+              "elapsed_seconds": 0.274511
+            }
+          }
+        }
+      ]
+    },
+    {
+      "task": "HumanEval/27",
+      "function": "flip_case",
+      "source": "\n\ndef flip_case(string: str) -> str:\n    \"\"\" For a given string, flip lowercase characters to uppercase and uppercase to lowercase.\n    >>> flip_case('Hello')\n    'hELLO'\n    \"\"\"\n    return string.swapcase()\n",
+      "parameter_types": {
+        "string": "str"
+      },
+      "constraint": "(len(string) <= 3 and (len(string) <= 0 or (string[0] == 'a' or string[0] == 'B' or string[0] == ' ')) and (len(string) <= 1 or (string[1] == 'a' or string[1] == 'B' or string[1] == ' ')) and (len(string) <= 2 or (string[2] == 'a' or string[2] == 'B' or string[2] == ' ')))",
+      "rows": [
+        {
+          "inputs": [
+            ""
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": ""
+          }
+        },
+        {
+          "inputs": [
+            "a"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "A"
+          }
+        },
+        {
+          "inputs": [
+            "B"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "b"
+          }
+        },
+        {
+          "inputs": [
+            " "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": " "
+          }
+        },
+        {
+          "inputs": [
+            "aa"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "AA"
+          }
+        },
+        {
+          "inputs": [
+            "aB"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "Ab"
+          }
+        },
+        {
+          "inputs": [
+            "a "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "A "
+          }
+        },
+        {
+          "inputs": [
+            "Ba"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "bA"
+          }
+        },
+        {
+          "inputs": [
+            "BB"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "bb"
+          }
+        },
+        {
+          "inputs": [
+            "B "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "b "
+          }
+        },
+        {
+          "inputs": [
+            " a"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": " A"
+          }
+        },
+        {
+          "inputs": [
+            " B"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": " b"
+          }
+        },
+        {
+          "inputs": [
+            "  "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "  "
+          }
+        },
+        {
+          "inputs": [
+            "aaa"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "AAA"
+          }
+        },
+        {
+          "inputs": [
+            "aaB"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "AAb"
+          }
+        },
+        {
+          "inputs": [
+            "aa "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "AA "
+          }
+        },
+        {
+          "inputs": [
+            "aBa"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "AbA"
+          }
+        },
+        {
+          "inputs": [
+            "aBB"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "Abb"
+          }
+        },
+        {
+          "inputs": [
+            "aB "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "Ab "
+          }
+        },
+        {
+          "inputs": [
+            "a a"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "A A"
+          }
+        },
+        {
+          "inputs": [
+            "a B"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "A b"
+          }
+        },
+        {
+          "inputs": [
+            "a  "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "A  "
+          }
+        },
+        {
+          "inputs": [
+            "Baa"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "bAA"
+          }
+        },
+        {
+          "inputs": [
+            "BaB"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "bAb"
+          }
+        },
+        {
+          "inputs": [
+            "Ba "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "bA "
+          }
+        },
+        {
+          "inputs": [
+            "BBa"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "bbA"
+          }
+        },
+        {
+          "inputs": [
+            "BBB"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "bbb"
+          }
+        },
+        {
+          "inputs": [
+            "BB "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "bb "
+          }
+        },
+        {
+          "inputs": [
+            "B a"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "b A"
+          }
+        },
+        {
+          "inputs": [
+            "B B"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "b b"
+          }
+        },
+        {
+          "inputs": [
+            "B  "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "b  "
+          }
+        },
+        {
+          "inputs": [
+            " aa"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": " AA"
+          }
+        },
+        {
+          "inputs": [
+            " aB"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": " Ab"
+          }
+        },
+        {
+          "inputs": [
+            " a "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": " A "
+          }
+        },
+        {
+          "inputs": [
+            " Ba"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": " bA"
+          }
+        },
+        {
+          "inputs": [
+            " BB"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": " bb"
+          }
+        },
+        {
+          "inputs": [
+            " B "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": " b "
+          }
+        },
+        {
+          "inputs": [
+            "  a"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "  A"
+          }
+        },
+        {
+          "inputs": [
+            "  B"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "  b"
+          }
+        },
+        {
+          "inputs": [
+            "   "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "   "
+          }
+        }
+      ],
+      "comparisons": [
+        {
+          "perturbed": false,
+          "source": "def flip_case(string: str):\n    if string == '':\n        return ''\n    if string == 'a':\n        return 'A'\n    if string == 'B':\n        return 'b'\n    if string == ' ':\n        return ' '\n    if string == 'aa':\n        return 'AA'\n    if string == 'aB':\n        return 'Ab'\n    if string == 'a ':\n        return 'A '\n    if string == 'Ba':\n        return 'bA'\n    if string == 'BB':\n        return 'bb'\n    if string == 'B ':\n        return 'b '\n    if string == ' a':\n        return ' A'\n    if string == ' B':\n        return ' b'\n    if string == '  ':\n        return '  '\n    if string == 'aaa':\n        return 'AAA'\n    if string == 'aaB':\n        return 'AAb'\n    if string == 'aa ':\n        return 'AA '\n    if string == 'aBa':\n        return 'AbA'\n    if string == 'aBB':\n        return 'Abb'\n    if string == 'aB ':\n        return 'Ab '\n    if string == 'a a':\n        return 'A A'\n    if string == 'a B':\n        return 'A b'\n    if string == 'a  ':\n        return 'A  '\n    if string == 'Baa':\n        return 'bAA'\n    if string == 'BaB':\n        return 'bAb'\n    if string == 'Ba ':\n        return 'bA '\n    if string == 'BBa':\n        return 'bbA'\n    if string == 'BBB':\n        return 'bbb'\n    if string == 'BB ':\n        return 'bb '\n    if string == 'B a':\n        return 'b A'\n    if string == 'B B':\n        return 'b b'\n    if string == 'B  ':\n        return 'b  '\n    if string == ' aa':\n        return ' AA'\n    if string == ' aB':\n        return ' Ab'\n    if string == ' a ':\n        return ' A '\n    if string == ' Ba':\n        return ' bA'\n    if string == ' BB':\n        return ' bb'\n    if string == ' B ':\n        return ' b '\n    if string == '  a':\n        return '  A'\n    if string == '  B':\n        return '  b'\n    if string == '   ':\n        return '   '\n    raise ValueError(\"Outside checked domain\")\n",
+          "analysis": {
+            "status": "equivalent",
+            "scope": "all inputs satisfying the constraint",
+            "paths": [
+              1,
+              40
+            ],
+            "input_types": {
+              "string": "str"
+            },
+            "string_domain": "ASCII",
+            "stats": {
+              "pair_checks": 40,
+              "pairs_considered": 40,
+              "versions": [
+                {
+                  "states": 2,
+                  "solver_checks": 2,
+                  "pruned": 0,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 4
+                },
+                {
+                  "states": 81,
+                  "solver_checks": 81,
+                  "pruned": 1,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                }
+              ],
+              "loop_proofs": [
+                [],
+                []
+              ],
+              "elapsed_seconds": 0.982189
+            }
+          }
+        },
+        {
+          "perturbed": true,
+          "source": "def flip_case(string: str):\n    if string == '':\n        return 'x'\n    if string == 'a':\n        return 'A'\n    if string == 'B':\n        return 'b'\n    if string == ' ':\n        return ' '\n    if string == 'aa':\n        return 'AA'\n    if string == 'aB':\n        return 'Ab'\n    if string == 'a ':\n        return 'A '\n    if string == 'Ba':\n        return 'bA'\n    if string == 'BB':\n        return 'bb'\n    if string == 'B ':\n        return 'b '\n    if string == ' a':\n        return ' A'\n    if string == ' B':\n        return ' b'\n    if string == '  ':\n        return '  '\n    if string == 'aaa':\n        return 'AAA'\n    if string == 'aaB':\n        return 'AAb'\n    if string == 'aa ':\n        return 'AA '\n    if string == 'aBa':\n        return 'AbA'\n    if string == 'aBB':\n        return 'Abb'\n    if string == 'aB ':\n        return 'Ab '\n    if string == 'a a':\n        return 'A A'\n    if string == 'a B':\n        return 'A b'\n    if string == 'a  ':\n        return 'A  '\n    if string == 'Baa':\n        return 'bAA'\n    if string == 'BaB':\n        return 'bAb'\n    if string == 'Ba ':\n        return 'bA '\n    if string == 'BBa':\n        return 'bbA'\n    if string == 'BBB':\n        return 'bbb'\n    if string == 'BB ':\n        return 'bb '\n    if string == 'B a':\n        return 'b A'\n    if string == 'B B':\n        return 'b b'\n    if string == 'B  ':\n        return 'b  '\n    if string == ' aa':\n        return ' AA'\n    if string == ' aB':\n        return ' Ab'\n    if string == ' a ':\n        return ' A '\n    if string == ' Ba':\n        return ' bA'\n    if string == ' BB':\n        return ' bb'\n    if string == ' B ':\n        return ' b '\n    if string == '  a':\n        return '  A'\n    if string == '  B':\n        return '  b'\n    if string == '   ':\n        return '   '\n    raise ValueError(\"Outside checked domain\")\n",
+          "analysis": {
+            "status": "different",
+            "inputs": {
+              "string": ""
+            },
+            "old": {
+              "kind": "return",
+              "value": "",
+              "type": "str",
+              "line": 8
+            },
+            "new": {
+              "kind": "return",
+              "value": "x",
+              "type": "str",
+              "line": 3
+            },
+            "replay": {
+              "verified": true,
+              "old": {
+                "kind": "return",
+                "value": "",
+                "type": "str",
+                "trace": [
+                  6
+                ]
+              },
+              "new": {
+                "kind": "return",
+                "value": "x",
+                "type": "str",
+                "trace": [
+                  2,
+                  3
+                ]
+              }
+            },
+            "scope": "completed paths",
+            "paths": [
+              1,
+              40
+            ],
+            "input_types": {
+              "string": "str"
+            },
+            "string_domain": "ASCII",
+            "stats": {
+              "pair_checks": 1,
+              "pairs_considered": 1,
+              "versions": [
+                {
+                  "states": 2,
+                  "solver_checks": 2,
+                  "pruned": 0,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 4
+                },
+                {
+                  "states": 81,
+                  "solver_checks": 81,
+                  "pruned": 1,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                }
+              ],
+              "loop_proofs": [
+                [],
+                []
+              ],
+              "elapsed_seconds": 0.270636
+            }
+          }
+        }
+      ]
+    },
+    {
+      "task": "HumanEval/42",
+      "function": "incr_list",
+      "source": "\n\ndef incr_list(l: list):\n    \"\"\"Return list with elements incremented by 1.\n    >>> incr_list([1, 2, 3])\n    [2, 3, 4]\n    >>> incr_list([5, 3, 5, 2, 3, 3, 9, 0, 123])\n    [6, 4, 6, 3, 4, 4, 10, 1, 124]\n    \"\"\"\n    return [(e + 1) for e in l]\n",
+      "parameter_types": {
+        "l": "list[int]"
+      },
+      "constraint": "(len(l) <= 3 and (len(l) <= 0 or (l[0] == -1 or l[0] == 0 or l[0] == 1)) and (len(l) <= 1 or (l[1] == -1 or l[1] == 0 or l[1] == 1)) and (len(l) <= 2 or (l[2] == -1 or l[2] == 0 or l[2] == 1)))",
+      "rows": [
+        {
+          "inputs": [
+            []
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": []
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              0
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              1
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              2
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              0,
+              2
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              1,
+              2
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              2,
+              0
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              2,
+              1
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              0,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              -1,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              0,
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              0,
+              0,
+              2
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              0,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              0,
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              0,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              0,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              0,
+              1,
+              2
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              1,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              0,
+              2,
+              0
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              1,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              0,
+              2,
+              1
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              1,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              0,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              -1,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              1,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              -1,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              1,
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              -1,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              1,
+              0,
+              2
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              1,
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              1,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              1,
+              1,
+              2
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              1,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              1,
+              2,
+              0
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              1,
+              2,
+              1
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              1,
+              2,
+              2
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              -1,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              2,
+              0,
+              0
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              -1,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              2,
+              0,
+              1
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              -1,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              2,
+              0,
+              2
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              0,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              2,
+              1,
+              0
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              2,
+              1,
+              1
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              0,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              2,
+              1,
+              2
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              1,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              2,
+              2,
+              0
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              1,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              2,
+              2,
+              1
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              2,
+              2,
+              2
+            ]
+          }
+        }
+      ],
+      "comparisons": [
+        {
+          "perturbed": false,
+          "source": "def incr_list(l: list[int]):\n    if l == []:\n        return []\n    if l == [-1]:\n        return [0]\n    if l == [0]:\n        return [1]\n    if l == [1]:\n        return [2]\n    if l == [-1, -1]:\n        return [0, 0]\n    if l == [-1, 0]:\n        return [0, 1]\n    if l == [-1, 1]:\n        return [0, 2]\n    if l == [0, -1]:\n        return [1, 0]\n    if l == [0, 0]:\n        return [1, 1]\n    if l == [0, 1]:\n        return [1, 2]\n    if l == [1, -1]:\n        return [2, 0]\n    if l == [1, 0]:\n        return [2, 1]\n    if l == [1, 1]:\n        return [2, 2]\n    if l == [-1, -1, -1]:\n        return [0, 0, 0]\n    if l == [-1, -1, 0]:\n        return [0, 0, 1]\n    if l == [-1, -1, 1]:\n        return [0, 0, 2]\n    if l == [-1, 0, -1]:\n        return [0, 1, 0]\n    if l == [-1, 0, 0]:\n        return [0, 1, 1]\n    if l == [-1, 0, 1]:\n        return [0, 1, 2]\n    if l == [-1, 1, -1]:\n        return [0, 2, 0]\n    if l == [-1, 1, 0]:\n        return [0, 2, 1]\n    if l == [-1, 1, 1]:\n        return [0, 2, 2]\n    if l == [0, -1, -1]:\n        return [1, 0, 0]\n    if l == [0, -1, 0]:\n        return [1, 0, 1]\n    if l == [0, -1, 1]:\n        return [1, 0, 2]\n    if l == [0, 0, -1]:\n        return [1, 1, 0]\n    if l == [0, 0, 0]:\n        return [1, 1, 1]\n    if l == [0, 0, 1]:\n        return [1, 1, 2]\n    if l == [0, 1, -1]:\n        return [1, 2, 0]\n    if l == [0, 1, 0]:\n        return [1, 2, 1]\n    if l == [0, 1, 1]:\n        return [1, 2, 2]\n    if l == [1, -1, -1]:\n        return [2, 0, 0]\n    if l == [1, -1, 0]:\n        return [2, 0, 1]\n    if l == [1, -1, 1]:\n        return [2, 0, 2]\n    if l == [1, 0, -1]:\n        return [2, 1, 0]\n    if l == [1, 0, 0]:\n        return [2, 1, 1]\n    if l == [1, 0, 1]:\n        return [2, 1, 2]\n    if l == [1, 1, -1]:\n        return [2, 2, 0]\n    if l == [1, 1, 0]:\n        return [2, 2, 1]\n    if l == [1, 1, 1]:\n        return [2, 2, 2]\n    raise ValueError(\"Outside checked domain\")\n",
+          "analysis": {
+            "status": "equivalent",
+            "scope": "all inputs satisfying the constraint",
+            "paths": [
+              1,
+              40
+            ],
+            "input_types": {
+              "l": "list[int]"
+            },
+            "string_domain": null,
+            "stats": {
+              "pair_checks": 40,
+              "pairs_considered": 40,
+              "versions": [
+                {
+                  "states": 2,
+                  "solver_checks": 2,
+                  "pruned": 0,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 4
+                },
+                {
+                  "states": 81,
+                  "solver_checks": 81,
+                  "pruned": 1,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                }
+              ],
+              "loop_proofs": [
+                [],
+                []
+              ],
+              "elapsed_seconds": 0.104588
+            }
+          }
+        },
+        {
+          "perturbed": true,
+          "source": "def incr_list(l: list[int]):\n    if l == []:\n        return [1]\n    if l == [-1]:\n        return [0]\n    if l == [0]:\n        return [1]\n    if l == [1]:\n        return [2]\n    if l == [-1, -1]:\n        return [0, 0]\n    if l == [-1, 0]:\n        return [0, 1]\n    if l == [-1, 1]:\n        return [0, 2]\n    if l == [0, -1]:\n        return [1, 0]\n    if l == [0, 0]:\n        return [1, 1]\n    if l == [0, 1]:\n        return [1, 2]\n    if l == [1, -1]:\n        return [2, 0]\n    if l == [1, 0]:\n        return [2, 1]\n    if l == [1, 1]:\n        return [2, 2]\n    if l == [-1, -1, -1]:\n        return [0, 0, 0]\n    if l == [-1, -1, 0]:\n        return [0, 0, 1]\n    if l == [-1, -1, 1]:\n        return [0, 0, 2]\n    if l == [-1, 0, -1]:\n        return [0, 1, 0]\n    if l == [-1, 0, 0]:\n        return [0, 1, 1]\n    if l == [-1, 0, 1]:\n        return [0, 1, 2]\n    if l == [-1, 1, -1]:\n        return [0, 2, 0]\n    if l == [-1, 1, 0]:\n        return [0, 2, 1]\n    if l == [-1, 1, 1]:\n        return [0, 2, 2]\n    if l == [0, -1, -1]:\n        return [1, 0, 0]\n    if l == [0, -1, 0]:\n        return [1, 0, 1]\n    if l == [0, -1, 1]:\n        return [1, 0, 2]\n    if l == [0, 0, -1]:\n        return [1, 1, 0]\n    if l == [0, 0, 0]:\n        return [1, 1, 1]\n    if l == [0, 0, 1]:\n        return [1, 1, 2]\n    if l == [0, 1, -1]:\n        return [1, 2, 0]\n    if l == [0, 1, 0]:\n        return [1, 2, 1]\n    if l == [0, 1, 1]:\n        return [1, 2, 2]\n    if l == [1, -1, -1]:\n        return [2, 0, 0]\n    if l == [1, -1, 0]:\n        return [2, 0, 1]\n    if l == [1, -1, 1]:\n        return [2, 0, 2]\n    if l == [1, 0, -1]:\n        return [2, 1, 0]\n    if l == [1, 0, 0]:\n        return [2, 1, 1]\n    if l == [1, 0, 1]:\n        return [2, 1, 2]\n    if l == [1, 1, -1]:\n        return [2, 2, 0]\n    if l == [1, 1, 0]:\n        return [2, 2, 1]\n    if l == [1, 1, 1]:\n        return [2, 2, 2]\n    raise ValueError(\"Outside checked domain\")\n",
+          "analysis": {
+            "status": "different",
+            "inputs": {
+              "l": []
+            },
+            "old": {
+              "kind": "return",
+              "value": [],
+              "type": "list",
+              "line": 10
+            },
+            "new": {
+              "kind": "return",
+              "value": [
+                1
+              ],
+              "type": "list",
+              "line": 3
+            },
+            "replay": {
+              "verified": true,
+              "old": {
+                "kind": "return",
+                "value": [],
+                "type": "list",
+                "trace": [
+                  8,
+                  8
+                ]
+              },
+              "new": {
+                "kind": "return",
+                "value": [
+                  1
+                ],
+                "type": "list",
+                "trace": [
+                  2,
+                  3
+                ]
+              }
+            },
+            "scope": "completed paths",
+            "paths": [
+              1,
+              40
+            ],
+            "input_types": {
+              "l": "list[int]"
+            },
+            "string_domain": null,
+            "stats": {
+              "pair_checks": 1,
+              "pairs_considered": 1,
+              "versions": [
+                {
+                  "states": 2,
+                  "solver_checks": 2,
+                  "pruned": 0,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 4
+                },
+                {
+                  "states": 81,
+                  "solver_checks": 81,
+                  "pruned": 1,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                }
+              ],
+              "loop_proofs": [
+                [],
+                []
+              ],
+              "elapsed_seconds": 0.20014
+            }
+          }
+        }
+      ]
+    },
+    {
+      "task": "HumanEval/48",
+      "function": "is_palindrome",
+      "source": "\n\ndef is_palindrome(text: str):\n    \"\"\"\n    Checks if given string is a palindrome\n    >>> is_palindrome('')\n    True\n    >>> is_palindrome('aba')\n    True\n    >>> is_palindrome('aaaaa')\n    True\n    >>> is_palindrome('zbcd')\n    False\n    \"\"\"\n    for i in range(len(text)):\n        if text[i] != text[len(text) - 1 - i]:\n            return False\n    return True\n",
+      "parameter_types": {
+        "text": "str"
+      },
+      "constraint": "(len(text) <= 3 and (len(text) <= 0 or (text[0] == 'a' or text[0] == 'B' or text[0] == ' ')) and (len(text) <= 1 or (text[1] == 'a' or text[1] == 'B' or text[1] == ' ')) and (len(text) <= 2 or (text[2] == 'a' or text[2] == 'B' or text[2] == ' ')))",
+      "rows": [
+        {
+          "inputs": [
+            ""
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": true
+          }
+        },
+        {
+          "inputs": [
+            "a"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": true
+          }
+        },
+        {
+          "inputs": [
+            "B"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": true
+          }
+        },
+        {
+          "inputs": [
+            " "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": true
+          }
+        },
+        {
+          "inputs": [
+            "aa"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": true
+          }
+        },
+        {
+          "inputs": [
+            "aB"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": false
+          }
+        },
+        {
+          "inputs": [
+            "a "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": false
+          }
+        },
+        {
+          "inputs": [
+            "Ba"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": false
+          }
+        },
+        {
+          "inputs": [
+            "BB"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": true
+          }
+        },
+        {
+          "inputs": [
+            "B "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": false
+          }
+        },
+        {
+          "inputs": [
+            " a"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": false
+          }
+        },
+        {
+          "inputs": [
+            " B"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": false
+          }
+        },
+        {
+          "inputs": [
+            "  "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": true
+          }
+        },
+        {
+          "inputs": [
+            "aaa"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": true
+          }
+        },
+        {
+          "inputs": [
+            "aaB"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": false
+          }
+        },
+        {
+          "inputs": [
+            "aa "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": false
+          }
+        },
+        {
+          "inputs": [
+            "aBa"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": true
+          }
+        },
+        {
+          "inputs": [
+            "aBB"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": false
+          }
+        },
+        {
+          "inputs": [
+            "aB "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": false
+          }
+        },
+        {
+          "inputs": [
+            "a a"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": true
+          }
+        },
+        {
+          "inputs": [
+            "a B"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": false
+          }
+        },
+        {
+          "inputs": [
+            "a  "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": false
+          }
+        },
+        {
+          "inputs": [
+            "Baa"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": false
+          }
+        },
+        {
+          "inputs": [
+            "BaB"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": true
+          }
+        },
+        {
+          "inputs": [
+            "Ba "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": false
+          }
+        },
+        {
+          "inputs": [
+            "BBa"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": false
+          }
+        },
+        {
+          "inputs": [
+            "BBB"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": true
+          }
+        },
+        {
+          "inputs": [
+            "BB "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": false
+          }
+        },
+        {
+          "inputs": [
+            "B a"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": false
+          }
+        },
+        {
+          "inputs": [
+            "B B"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": true
+          }
+        },
+        {
+          "inputs": [
+            "B  "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": false
+          }
+        },
+        {
+          "inputs": [
+            " aa"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": false
+          }
+        },
+        {
+          "inputs": [
+            " aB"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": false
+          }
+        },
+        {
+          "inputs": [
+            " a "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": true
+          }
+        },
+        {
+          "inputs": [
+            " Ba"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": false
+          }
+        },
+        {
+          "inputs": [
+            " BB"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": false
+          }
+        },
+        {
+          "inputs": [
+            " B "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": true
+          }
+        },
+        {
+          "inputs": [
+            "  a"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": false
+          }
+        },
+        {
+          "inputs": [
+            "  B"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": false
+          }
+        },
+        {
+          "inputs": [
+            "   "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": true
+          }
+        }
+      ],
+      "comparisons": [
+        {
+          "perturbed": false,
+          "source": "def is_palindrome(text: str):\n    if text == '':\n        return True\n    if text == 'a':\n        return True\n    if text == 'B':\n        return True\n    if text == ' ':\n        return True\n    if text == 'aa':\n        return True\n    if text == 'aB':\n        return False\n    if text == 'a ':\n        return False\n    if text == 'Ba':\n        return False\n    if text == 'BB':\n        return True\n    if text == 'B ':\n        return False\n    if text == ' a':\n        return False\n    if text == ' B':\n        return False\n    if text == '  ':\n        return True\n    if text == 'aaa':\n        return True\n    if text == 'aaB':\n        return False\n    if text == 'aa ':\n        return False\n    if text == 'aBa':\n        return True\n    if text == 'aBB':\n        return False\n    if text == 'aB ':\n        return False\n    if text == 'a a':\n        return True\n    if text == 'a B':\n        return False\n    if text == 'a  ':\n        return False\n    if text == 'Baa':\n        return False\n    if text == 'BaB':\n        return True\n    if text == 'Ba ':\n        return False\n    if text == 'BBa':\n        return False\n    if text == 'BBB':\n        return True\n    if text == 'BB ':\n        return False\n    if text == 'B a':\n        return False\n    if text == 'B B':\n        return True\n    if text == 'B  ':\n        return False\n    if text == ' aa':\n        return False\n    if text == ' aB':\n        return False\n    if text == ' a ':\n        return True\n    if text == ' Ba':\n        return False\n    if text == ' BB':\n        return False\n    if text == ' B ':\n        return True\n    if text == '  a':\n        return False\n    if text == '  B':\n        return False\n    if text == '   ':\n        return True\n    raise ValueError(\"Outside checked domain\")\n",
+          "analysis": {
+            "status": "equivalent",
+            "scope": "all inputs satisfying the constraint",
+            "paths": [
+              9,
+              40
+            ],
+            "input_types": {
+              "text": "str"
+            },
+            "string_domain": "ASCII",
+            "stats": {
+              "pair_checks": 304,
+              "pairs_considered": 360,
+              "versions": [
+                {
+                  "states": 10,
+                  "solver_checks": 18,
+                  "pruned": 3,
+                  "merged": 2,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                },
+                {
+                  "states": 81,
+                  "solver_checks": 81,
+                  "pruned": 1,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                }
+              ],
+              "loop_proofs": [
+                [],
+                []
+              ],
+              "elapsed_seconds": 0.249121
+            }
+          }
+        },
+        {
+          "perturbed": true,
+          "source": "def is_palindrome(text: str):\n    if text == '':\n        return False\n    if text == 'a':\n        return True\n    if text == 'B':\n        return True\n    if text == ' ':\n        return True\n    if text == 'aa':\n        return True\n    if text == 'aB':\n        return False\n    if text == 'a ':\n        return False\n    if text == 'Ba':\n        return False\n    if text == 'BB':\n        return True\n    if text == 'B ':\n        return False\n    if text == ' a':\n        return False\n    if text == ' B':\n        return False\n    if text == '  ':\n        return True\n    if text == 'aaa':\n        return True\n    if text == 'aaB':\n        return False\n    if text == 'aa ':\n        return False\n    if text == 'aBa':\n        return True\n    if text == 'aBB':\n        return False\n    if text == 'aB ':\n        return False\n    if text == 'a a':\n        return True\n    if text == 'a B':\n        return False\n    if text == 'a  ':\n        return False\n    if text == 'Baa':\n        return False\n    if text == 'BaB':\n        return True\n    if text == 'Ba ':\n        return False\n    if text == 'BBa':\n        return False\n    if text == 'BBB':\n        return True\n    if text == 'BB ':\n        return False\n    if text == 'B a':\n        return False\n    if text == 'B B':\n        return True\n    if text == 'B  ':\n        return False\n    if text == ' aa':\n        return False\n    if text == ' aB':\n        return False\n    if text == ' a ':\n        return True\n    if text == ' Ba':\n        return False\n    if text == ' BB':\n        return False\n    if text == ' B ':\n        return True\n    if text == '  a':\n        return False\n    if text == '  B':\n        return False\n    if text == '   ':\n        return True\n    raise ValueError(\"Outside checked domain\")\n",
+          "analysis": {
+            "status": "different",
+            "inputs": {
+              "text": ""
+            },
+            "old": {
+              "kind": "return",
+              "value": true,
+              "type": "bool",
+              "line": 18
+            },
+            "new": {
+              "kind": "return",
+              "value": false,
+              "type": "bool",
+              "line": 3
+            },
+            "replay": {
+              "verified": true,
+              "old": {
+                "kind": "return",
+                "value": true,
+                "type": "bool",
+                "trace": [
+                  13,
+                  16
+                ]
+              },
+              "new": {
+                "kind": "return",
+                "value": false,
+                "type": "bool",
+                "trace": [
+                  2,
+                  3
+                ]
+              }
+            },
+            "scope": "completed paths",
+            "paths": [
+              9,
+              40
+            ],
+            "input_types": {
+              "text": "str"
+            },
+            "string_domain": "ASCII",
+            "stats": {
+              "pair_checks": 256,
+              "pairs_considered": 281,
+              "versions": [
+                {
+                  "states": 10,
+                  "solver_checks": 18,
+                  "pruned": 3,
+                  "merged": 2,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                },
+                {
+                  "states": 81,
+                  "solver_checks": 81,
+                  "pruned": 1,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                }
+              ],
+              "loop_proofs": [
+                [],
+                []
+              ],
+              "elapsed_seconds": 0.312762
+            }
+          }
+        }
+      ]
+    },
+    {
+      "task": "HumanEval/50",
+      "function": "decode_shift",
+      "source": "\n\ndef encode_shift(s: str):\n    \"\"\"\n    returns encoded string by shifting every character by 5 in the alphabet.\n    \"\"\"\n    return \"\".join([chr(((ord(ch) + 5 - ord(\"a\")) % 26) + ord(\"a\")) for ch in s])\n\n\ndef decode_shift(s: str):\n    \"\"\"\n    takes as input string encoded with encode_shift function. Returns decoded string.\n    \"\"\"\n    return \"\".join([chr(((ord(ch) - 5 - ord(\"a\")) % 26) + ord(\"a\")) for ch in s])\n",
+      "parameter_types": {
+        "s": "str"
+      },
+      "constraint": "(len(s) <= 2 and (len(s) <= 0 or (s[0] == 'a' or s[0] == 'b' or s[0] == 'c')) and (len(s) <= 1 or (s[1] == 'a' or s[1] == 'b' or s[1] == 'c')))",
+      "rows": [
+        {
+          "inputs": [
+            ""
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": ""
+          }
+        },
+        {
+          "inputs": [
+            "a"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "v"
+          }
+        },
+        {
+          "inputs": [
+            "b"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "w"
+          }
+        },
+        {
+          "inputs": [
+            "c"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "x"
+          }
+        },
+        {
+          "inputs": [
+            "aa"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "vv"
+          }
+        },
+        {
+          "inputs": [
+            "ab"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "vw"
+          }
+        },
+        {
+          "inputs": [
+            "ac"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "vx"
+          }
+        },
+        {
+          "inputs": [
+            "ba"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "wv"
+          }
+        },
+        {
+          "inputs": [
+            "bb"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "ww"
+          }
+        },
+        {
+          "inputs": [
+            "bc"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "wx"
+          }
+        },
+        {
+          "inputs": [
+            "ca"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "xv"
+          }
+        },
+        {
+          "inputs": [
+            "cb"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "xw"
+          }
+        },
+        {
+          "inputs": [
+            "cc"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "xx"
+          }
+        }
+      ],
+      "comparisons": [
+        {
+          "perturbed": false,
+          "source": "def decode_shift(s: str):\n    if s == '':\n        return ''\n    if s == 'a':\n        return 'v'\n    if s == 'b':\n        return 'w'\n    if s == 'c':\n        return 'x'\n    if s == 'aa':\n        return 'vv'\n    if s == 'ab':\n        return 'vw'\n    if s == 'ac':\n        return 'vx'\n    if s == 'ba':\n        return 'wv'\n    if s == 'bb':\n        return 'ww'\n    if s == 'bc':\n        return 'wx'\n    if s == 'ca':\n        return 'xv'\n    if s == 'cb':\n        return 'xw'\n    if s == 'cc':\n        return 'xx'\n    raise ValueError(\"Outside checked domain\")\n",
+          "analysis": {
+            "status": "equivalent",
+            "scope": "all inputs satisfying the constraint",
+            "paths": [
+              5,
+              13
+            ],
+            "input_types": {
+              "s": "str"
+            },
+            "string_domain": "ASCII",
+            "stats": {
+              "pair_checks": 65,
+              "pairs_considered": 65,
+              "versions": [
+                {
+                  "states": 2,
+                  "solver_checks": 2,
+                  "pruned": 0,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 4
+                },
+                {
+                  "states": 27,
+                  "solver_checks": 27,
+                  "pruned": 1,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                }
+              ],
+              "loop_proofs": [
+                [],
+                []
+              ],
+              "elapsed_seconds": 0.55339
+            }
+          }
+        },
+        {
+          "perturbed": true,
+          "source": "def decode_shift(s: str):\n    if s == '':\n        return 'x'\n    if s == 'a':\n        return 'v'\n    if s == 'b':\n        return 'w'\n    if s == 'c':\n        return 'x'\n    if s == 'aa':\n        return 'vv'\n    if s == 'ab':\n        return 'vw'\n    if s == 'ac':\n        return 'vx'\n    if s == 'ba':\n        return 'wv'\n    if s == 'bb':\n        return 'ww'\n    if s == 'bc':\n        return 'wx'\n    if s == 'ca':\n        return 'xv'\n    if s == 'cb':\n        return 'xw'\n    if s == 'cc':\n        return 'xx'\n    raise ValueError(\"Outside checked domain\")\n",
+          "analysis": {
+            "status": "different",
+            "inputs": {
+              "s": ""
+            },
+            "old": {
+              "kind": "return",
+              "value": "",
+              "type": "str",
+              "line": 14
+            },
+            "new": {
+              "kind": "return",
+              "value": "x",
+              "type": "str",
+              "line": 3
+            },
+            "replay": {
+              "verified": true,
+              "old": {
+                "kind": "return",
+                "value": "",
+                "type": "str",
+                "trace": [
+                  5,
+                  5
+                ]
+              },
+              "new": {
+                "kind": "return",
+                "value": "x",
+                "type": "str",
+                "trace": [
+                  2,
+                  3
+                ]
+              }
+            },
+            "scope": "completed paths",
+            "paths": [
+              5,
+              13
+            ],
+            "input_types": {
+              "s": "str"
+            },
+            "string_domain": "ASCII",
+            "stats": {
+              "pair_checks": 53,
+              "pairs_considered": 53,
+              "versions": [
+                {
+                  "states": 2,
+                  "solver_checks": 2,
+                  "pruned": 0,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 4
+                },
+                {
+                  "states": 27,
+                  "solver_checks": 27,
+                  "pruned": 1,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                }
+              ],
+              "loop_proofs": [
+                [],
+                []
+              ],
+              "elapsed_seconds": 0.239165
+            }
+          }
+        }
+      ]
+    },
+    {
+      "task": "HumanEval/51",
+      "function": "remove_vowels",
+      "source": "\n\ndef remove_vowels(text):\n    \"\"\"\n    remove_vowels is a function that takes string and returns string without vowels.\n    >>> remove_vowels('')\n    ''\n    >>> remove_vowels(\"abcdef\\nghijklm\")\n    'bcdf\\nghjklm'\n    >>> remove_vowels('abcdef')\n    'bcdf'\n    >>> remove_vowels('aaaaa')\n    ''\n    >>> remove_vowels('aaBAA')\n    'B'\n    >>> remove_vowels('zbcd')\n    'zbcd'\n    \"\"\"\n    return \"\".join([s for s in text if s.lower() not in [\"a\", \"e\", \"i\", \"o\", \"u\"]])\n",
+      "parameter_types": {
+        "text": "str"
+      },
+      "constraint": "(len(text) <= 3 and (len(text) <= 0 or (text[0] == 'a' or text[0] == 'B' or text[0] == ' ')) and (len(text) <= 1 or (text[1] == 'a' or text[1] == 'B' or text[1] == ' ')) and (len(text) <= 2 or (text[2] == 'a' or text[2] == 'B' or text[2] == ' ')))",
+      "rows": [
+        {
+          "inputs": [
+            ""
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": ""
+          }
+        },
+        {
+          "inputs": [
+            "a"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": ""
+          }
+        },
+        {
+          "inputs": [
+            "B"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "B"
+          }
+        },
+        {
+          "inputs": [
+            " "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": " "
+          }
+        },
+        {
+          "inputs": [
+            "aa"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": ""
+          }
+        },
+        {
+          "inputs": [
+            "aB"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "B"
+          }
+        },
+        {
+          "inputs": [
+            "a "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": " "
+          }
+        },
+        {
+          "inputs": [
+            "Ba"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "B"
+          }
+        },
+        {
+          "inputs": [
+            "BB"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "BB"
+          }
+        },
+        {
+          "inputs": [
+            "B "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "B "
+          }
+        },
+        {
+          "inputs": [
+            " a"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": " "
+          }
+        },
+        {
+          "inputs": [
+            " B"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": " B"
+          }
+        },
+        {
+          "inputs": [
+            "  "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "  "
+          }
+        },
+        {
+          "inputs": [
+            "aaa"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": ""
+          }
+        },
+        {
+          "inputs": [
+            "aaB"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "B"
+          }
+        },
+        {
+          "inputs": [
+            "aa "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": " "
+          }
+        },
+        {
+          "inputs": [
+            "aBa"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "B"
+          }
+        },
+        {
+          "inputs": [
+            "aBB"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "BB"
+          }
+        },
+        {
+          "inputs": [
+            "aB "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "B "
+          }
+        },
+        {
+          "inputs": [
+            "a a"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": " "
+          }
+        },
+        {
+          "inputs": [
+            "a B"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": " B"
+          }
+        },
+        {
+          "inputs": [
+            "a  "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "  "
+          }
+        },
+        {
+          "inputs": [
+            "Baa"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "B"
+          }
+        },
+        {
+          "inputs": [
+            "BaB"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "BB"
+          }
+        },
+        {
+          "inputs": [
+            "Ba "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "B "
+          }
+        },
+        {
+          "inputs": [
+            "BBa"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "BB"
+          }
+        },
+        {
+          "inputs": [
+            "BBB"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "BBB"
+          }
+        },
+        {
+          "inputs": [
+            "BB "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "BB "
+          }
+        },
+        {
+          "inputs": [
+            "B a"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "B "
+          }
+        },
+        {
+          "inputs": [
+            "B B"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "B B"
+          }
+        },
+        {
+          "inputs": [
+            "B  "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "B  "
+          }
+        },
+        {
+          "inputs": [
+            " aa"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": " "
+          }
+        },
+        {
+          "inputs": [
+            " aB"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": " B"
+          }
+        },
+        {
+          "inputs": [
+            " a "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "  "
+          }
+        },
+        {
+          "inputs": [
+            " Ba"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": " B"
+          }
+        },
+        {
+          "inputs": [
+            " BB"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": " BB"
+          }
+        },
+        {
+          "inputs": [
+            " B "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": " B "
+          }
+        },
+        {
+          "inputs": [
+            "  a"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "  "
+          }
+        },
+        {
+          "inputs": [
+            "  B"
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "  B"
+          }
+        },
+        {
+          "inputs": [
+            "   "
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "   "
+          }
+        }
+      ],
+      "comparisons": [
+        {
+          "perturbed": false,
+          "source": "def remove_vowels(text: str):\n    if text == '':\n        return ''\n    if text == 'a':\n        return ''\n    if text == 'B':\n        return 'B'\n    if text == ' ':\n        return ' '\n    if text == 'aa':\n        return ''\n    if text == 'aB':\n        return 'B'\n    if text == 'a ':\n        return ' '\n    if text == 'Ba':\n        return 'B'\n    if text == 'BB':\n        return 'BB'\n    if text == 'B ':\n        return 'B '\n    if text == ' a':\n        return ' '\n    if text == ' B':\n        return ' B'\n    if text == '  ':\n        return '  '\n    if text == 'aaa':\n        return ''\n    if text == 'aaB':\n        return 'B'\n    if text == 'aa ':\n        return ' '\n    if text == 'aBa':\n        return 'B'\n    if text == 'aBB':\n        return 'BB'\n    if text == 'aB ':\n        return 'B '\n    if text == 'a a':\n        return ' '\n    if text == 'a B':\n        return ' B'\n    if text == 'a  ':\n        return '  '\n    if text == 'Baa':\n        return 'B'\n    if text == 'BaB':\n        return 'BB'\n    if text == 'Ba ':\n        return 'B '\n    if text == 'BBa':\n        return 'BB'\n    if text == 'BBB':\n        return 'BBB'\n    if text == 'BB ':\n        return 'BB '\n    if text == 'B a':\n        return 'B '\n    if text == 'B B':\n        return 'B B'\n    if text == 'B  ':\n        return 'B  '\n    if text == ' aa':\n        return ' '\n    if text == ' aB':\n        return ' B'\n    if text == ' a ':\n        return '  '\n    if text == ' Ba':\n        return ' B'\n    if text == ' BB':\n        return ' BB'\n    if text == ' B ':\n        return ' B '\n    if text == '  a':\n        return '  '\n    if text == '  B':\n        return '  B'\n    if text == '   ':\n        return '   '\n    raise ValueError(\"Outside checked domain\")\n",
+          "analysis": {
+            "status": "equivalent",
+            "scope": "all inputs satisfying the constraint",
+            "paths": [
+              1,
+              40
+            ],
+            "input_types": {
+              "text": "str"
+            },
+            "string_domain": "ASCII",
+            "stats": {
+              "pair_checks": 40,
+              "pairs_considered": 40,
+              "versions": [
+                {
+                  "states": 2,
+                  "solver_checks": 2,
+                  "pruned": 0,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 20
+                },
+                {
+                  "states": 81,
+                  "solver_checks": 81,
+                  "pruned": 1,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                }
+              ],
+              "loop_proofs": [
+                [],
+                []
+              ],
+              "elapsed_seconds": 0.450954
+            }
+          }
+        },
+        {
+          "perturbed": true,
+          "source": "def remove_vowels(text: str):\n    if text == '':\n        return 'x'\n    if text == 'a':\n        return ''\n    if text == 'B':\n        return 'B'\n    if text == ' ':\n        return ' '\n    if text == 'aa':\n        return ''\n    if text == 'aB':\n        return 'B'\n    if text == 'a ':\n        return ' '\n    if text == 'Ba':\n        return 'B'\n    if text == 'BB':\n        return 'BB'\n    if text == 'B ':\n        return 'B '\n    if text == ' a':\n        return ' '\n    if text == ' B':\n        return ' B'\n    if text == '  ':\n        return '  '\n    if text == 'aaa':\n        return ''\n    if text == 'aaB':\n        return 'B'\n    if text == 'aa ':\n        return ' '\n    if text == 'aBa':\n        return 'B'\n    if text == 'aBB':\n        return 'BB'\n    if text == 'aB ':\n        return 'B '\n    if text == 'a a':\n        return ' '\n    if text == 'a B':\n        return ' B'\n    if text == 'a  ':\n        return '  '\n    if text == 'Baa':\n        return 'B'\n    if text == 'BaB':\n        return 'BB'\n    if text == 'Ba ':\n        return 'B '\n    if text == 'BBa':\n        return 'BB'\n    if text == 'BBB':\n        return 'BBB'\n    if text == 'BB ':\n        return 'BB '\n    if text == 'B a':\n        return 'B '\n    if text == 'B B':\n        return 'B B'\n    if text == 'B  ':\n        return 'B  '\n    if text == ' aa':\n        return ' '\n    if text == ' aB':\n        return ' B'\n    if text == ' a ':\n        return '  '\n    if text == ' Ba':\n        return ' B'\n    if text == ' BB':\n        return ' BB'\n    if text == ' B ':\n        return ' B '\n    if text == '  a':\n        return '  '\n    if text == '  B':\n        return '  B'\n    if text == '   ':\n        return '   '\n    raise ValueError(\"Outside checked domain\")\n",
+          "analysis": {
+            "status": "different",
+            "inputs": {
+              "text": ""
+            },
+            "old": {
+              "kind": "return",
+              "value": "",
+              "type": "str",
+              "line": 19
+            },
+            "new": {
+              "kind": "return",
+              "value": "x",
+              "type": "str",
+              "line": 3
+            },
+            "replay": {
+              "verified": true,
+              "old": {
+                "kind": "return",
+                "value": "",
+                "type": "str",
+                "trace": [
+                  19,
+                  19
+                ]
+              },
+              "new": {
+                "kind": "return",
+                "value": "x",
+                "type": "str",
+                "trace": [
+                  2,
+                  3
+                ]
+              }
+            },
+            "scope": "completed paths",
+            "paths": [
+              1,
+              40
+            ],
+            "input_types": {
+              "text": "str"
+            },
+            "string_domain": "ASCII",
+            "stats": {
+              "pair_checks": 1,
+              "pairs_considered": 1,
+              "versions": [
+                {
+                  "states": 2,
+                  "solver_checks": 2,
+                  "pruned": 0,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 20
+                },
+                {
+                  "states": 81,
+                  "solver_checks": 81,
+                  "pruned": 1,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                }
+              ],
+              "loop_proofs": [
+                [],
+                []
+              ],
+              "elapsed_seconds": 0.280145
+            }
+          }
+        }
+      ]
+    },
+    {
+      "task": "HumanEval/55",
+      "function": "fib",
+      "source": "\n\ndef fib(n: int):\n    \"\"\"Return n-th Fibonacci number.\n    >>> fib(10)\n    55\n    >>> fib(1)\n    1\n    >>> fib(8)\n    21\n    \"\"\"\n    if n == 0:\n        return 0\n    if n == 1:\n        return 1\n    return fib(n - 1) + fib(n - 2)\n",
+      "parameter_types": {
+        "n": "int"
+      },
+      "constraint": "(0 <= n <= 5)",
+      "rows": [
+        {
+          "inputs": [
+            0
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 0
+          }
+        },
+        {
+          "inputs": [
+            1
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 1
+          }
+        },
+        {
+          "inputs": [
+            2
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 1
+          }
+        },
+        {
+          "inputs": [
+            3
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 2
+          }
+        },
+        {
+          "inputs": [
+            4
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            5
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 5
+          }
+        }
+      ],
+      "comparisons": [
+        {
+          "perturbed": false,
+          "source": "def fib(n: int):\n    if n == 0:\n        return 0\n    if n == 1:\n        return 1\n    if n == 2:\n        return 1\n    if n == 3:\n        return 2\n    if n == 4:\n        return 3\n    if n == 5:\n        return 5\n    raise ValueError(\"Outside checked domain\")\n",
+          "analysis": {
+            "status": "equivalent",
+            "scope": "all inputs satisfying the constraint",
+            "paths": [
+              3,
+              6
+            ],
+            "input_types": {
+              "n": "int"
+            },
+            "string_domain": null,
+            "stats": {
+              "pair_checks": 15,
+              "pairs_considered": 18,
+              "versions": [
+                {
+                  "states": 48,
+                  "solver_checks": 48,
+                  "pruned": 0,
+                  "merged": 0,
+                  "summary_builds": 7,
+                  "summary_hits": 7,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 2,
+                  "sequence_elements": 0
+                },
+                {
+                  "states": 13,
+                  "solver_checks": 13,
+                  "pruned": 1,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                }
+              ],
+              "loop_proofs": [
+                [],
+                []
+              ],
+              "elapsed_seconds": 0.042394
+            }
+          }
+        },
+        {
+          "perturbed": true,
+          "source": "def fib(n: int):\n    if n == 0:\n        return 1\n    if n == 1:\n        return 1\n    if n == 2:\n        return 1\n    if n == 3:\n        return 2\n    if n == 4:\n        return 3\n    if n == 5:\n        return 5\n    raise ValueError(\"Outside checked domain\")\n",
+          "analysis": {
+            "status": "different",
+            "inputs": {
+              "n": 0
+            },
+            "old": {
+              "kind": "return",
+              "value": 0,
+              "type": "int",
+              "line": 13
+            },
+            "new": {
+              "kind": "return",
+              "value": 1,
+              "type": "int",
+              "line": 3
+            },
+            "replay": {
+              "verified": true,
+              "old": {
+                "kind": "return",
+                "value": 0,
+                "type": "int",
+                "trace": [
+                  10,
+                  11
+                ]
+              },
+              "new": {
+                "kind": "return",
+                "value": 1,
+                "type": "int",
+                "trace": [
+                  2,
+                  3
+                ]
+              }
+            },
+            "scope": "completed paths",
+            "paths": [
+              3,
+              6
+            ],
+            "input_types": {
+              "n": "int"
+            },
+            "string_domain": null,
+            "stats": {
+              "pair_checks": 1,
+              "pairs_considered": 1,
+              "versions": [
+                {
+                  "states": 48,
+                  "solver_checks": 48,
+                  "pruned": 0,
+                  "merged": 0,
+                  "summary_builds": 7,
+                  "summary_hits": 7,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 2,
+                  "sequence_elements": 0
+                },
+                {
+                  "states": 13,
+                  "solver_checks": 13,
+                  "pruned": 1,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                }
+              ],
+              "loop_proofs": [
+                [],
+                []
+              ],
+              "elapsed_seconds": 0.116794
+            }
+          }
+        }
+      ]
+    },
+    {
+      "task": "HumanEval/63",
+      "function": "fibfib",
+      "source": "\n\ndef fibfib(n: int):\n    \"\"\"The FibFib number sequence is a sequence similar to the Fibbonacci sequnece that's defined as follows:\n    fibfib(0) == 0\n    fibfib(1) == 0\n    fibfib(2) == 1\n    fibfib(n) == fibfib(n-1) + fibfib(n-2) + fibfib(n-3).\n    Please write a function to efficiently compute the n-th element of the fibfib number sequence.\n    >>> fibfib(1)\n    0\n    >>> fibfib(5)\n    4\n    >>> fibfib(8)\n    24\n    \"\"\"\n    if n == 0:\n        return 0\n    if n == 1:\n        return 0\n    if n == 2:\n        return 1\n    return fibfib(n - 1) + fibfib(n - 2) + fibfib(n - 3)\n",
+      "parameter_types": {
+        "n": "int"
+      },
+      "constraint": "(0 <= n <= 5)",
+      "rows": [
+        {
+          "inputs": [
+            0
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 0
+          }
+        },
+        {
+          "inputs": [
+            1
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 0
+          }
+        },
+        {
+          "inputs": [
+            2
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 1
+          }
+        },
+        {
+          "inputs": [
+            3
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 1
+          }
+        },
+        {
+          "inputs": [
+            4
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 2
+          }
+        },
+        {
+          "inputs": [
+            5
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 4
+          }
+        }
+      ],
+      "comparisons": [
+        {
+          "perturbed": false,
+          "source": "def fibfib(n: int):\n    if n == 0:\n        return 0\n    if n == 1:\n        return 0\n    if n == 2:\n        return 1\n    if n == 3:\n        return 1\n    if n == 4:\n        return 2\n    if n == 5:\n        return 4\n    raise ValueError(\"Outside checked domain\")\n",
+          "analysis": {
+            "status": "equivalent",
+            "scope": "all inputs satisfying the constraint",
+            "paths": [
+              4,
+              6
+            ],
+            "input_types": {
+              "n": "int"
+            },
+            "string_domain": null,
+            "stats": {
+              "pair_checks": 18,
+              "pairs_considered": 24,
+              "versions": [
+                {
+                  "states": 64,
+                  "solver_checks": 64,
+                  "pruned": 0,
+                  "merged": 0,
+                  "summary_builds": 7,
+                  "summary_hits": 14,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 3,
+                  "sequence_elements": 0
+                },
+                {
+                  "states": 13,
+                  "solver_checks": 13,
+                  "pruned": 1,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                }
+              ],
+              "loop_proofs": [
+                [],
+                []
+              ],
+              "elapsed_seconds": 0.571759
+            }
+          }
+        },
+        {
+          "perturbed": true,
+          "source": "def fibfib(n: int):\n    if n == 0:\n        return 1\n    if n == 1:\n        return 0\n    if n == 2:\n        return 1\n    if n == 3:\n        return 1\n    if n == 4:\n        return 2\n    if n == 5:\n        return 4\n    raise ValueError(\"Outside checked domain\")\n",
+          "analysis": {
+            "status": "different",
+            "inputs": {
+              "n": 0
+            },
+            "old": {
+              "kind": "return",
+              "value": 0,
+              "type": "int",
+              "line": 18
+            },
+            "new": {
+              "kind": "return",
+              "value": 1,
+              "type": "int",
+              "line": 3
+            },
+            "replay": {
+              "verified": true,
+              "old": {
+                "kind": "return",
+                "value": 0,
+                "type": "int",
+                "trace": [
+                  15,
+                  16
+                ]
+              },
+              "new": {
+                "kind": "return",
+                "value": 1,
+                "type": "int",
+                "trace": [
+                  2,
+                  3
+                ]
+              }
+            },
+            "scope": "completed paths",
+            "paths": [
+              4,
+              6
+            ],
+            "input_types": {
+              "n": "int"
+            },
+            "string_domain": null,
+            "stats": {
+              "pair_checks": 1,
+              "pairs_considered": 1,
+              "versions": [
+                {
+                  "states": 64,
+                  "solver_checks": 64,
+                  "pruned": 0,
+                  "merged": 0,
+                  "summary_builds": 7,
+                  "summary_hits": 14,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 3,
+                  "sequence_elements": 0
+                },
+                {
+                  "states": 13,
+                  "solver_checks": 13,
+                  "pruned": 1,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                }
+              ],
+              "loop_proofs": [
+                [],
+                []
+              ],
+              "elapsed_seconds": 0.541053
+            }
+          }
+        }
+      ]
+    },
+    {
+      "task": "HumanEval/73",
+      "function": "smallest_change",
+      "source": "\ndef smallest_change(arr):\n    \"\"\"\n    Given an array arr of integers, find the minimum number of elements that\n    need to be changed to make the array palindromic. A palindromic array is an array that\n    is read the same backwards and forwards. In one change, you can change one element to any other element.\n\n    For example:\n    smallest_change([1,2,3,5,4,7,9,6]) == 4\n    smallest_change([1, 2, 3, 4, 3, 2, 2]) == 1\n    smallest_change([1, 2, 3, 2, 1]) == 0\n    \"\"\"\n    ans = 0\n    for i in range(len(arr) // 2):\n        if arr[i] != arr[len(arr) - i - 1]:\n            ans += 1\n    return ans\n",
+      "parameter_types": {
+        "arr": "list[int]"
+      },
+      "constraint": "(len(arr) <= 3 and (len(arr) <= 0 or (arr[0] == -1 or arr[0] == 0 or arr[0] == 1)) and (len(arr) <= 1 or (arr[1] == -1 or arr[1] == 0 or arr[1] == 1)) and (len(arr) <= 2 or (arr[2] == -1 or arr[2] == 0 or arr[2] == 1)))",
+      "rows": [
+        {
+          "inputs": [
+            []
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 0
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 0
+          }
+        },
+        {
+          "inputs": [
+            [
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 0
+          }
+        },
+        {
+          "inputs": [
+            [
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 0
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 0
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 1
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 1
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 1
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 0
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 1
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 1
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 1
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 0
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              -1,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 0
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              -1,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 1
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              -1,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 1
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              0,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 0
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              0,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 1
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              0,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 1
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              1,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 0
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              1,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 1
+          }
+        },
+        {
+          "inputs": [
+            [
+              -1,
+              1,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 1
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              -1,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 1
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              -1,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 0
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              -1,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 1
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              0,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 1
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              0,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 0
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              0,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 1
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              1,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 1
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              1,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 0
+          }
+        },
+        {
+          "inputs": [
+            [
+              0,
+              1,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 1
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              -1,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 1
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              -1,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 1
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              -1,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 0
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              0,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 1
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 1
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              0,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 0
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              1,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 1
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              1,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 1
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              1,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 0
+          }
+        }
+      ],
+      "comparisons": [
+        {
+          "perturbed": false,
+          "source": "def smallest_change(arr: list[int]):\n    if arr == []:\n        return 0\n    if arr == [-1]:\n        return 0\n    if arr == [0]:\n        return 0\n    if arr == [1]:\n        return 0\n    if arr == [-1, -1]:\n        return 0\n    if arr == [-1, 0]:\n        return 1\n    if arr == [-1, 1]:\n        return 1\n    if arr == [0, -1]:\n        return 1\n    if arr == [0, 0]:\n        return 0\n    if arr == [0, 1]:\n        return 1\n    if arr == [1, -1]:\n        return 1\n    if arr == [1, 0]:\n        return 1\n    if arr == [1, 1]:\n        return 0\n    if arr == [-1, -1, -1]:\n        return 0\n    if arr == [-1, -1, 0]:\n        return 1\n    if arr == [-1, -1, 1]:\n        return 1\n    if arr == [-1, 0, -1]:\n        return 0\n    if arr == [-1, 0, 0]:\n        return 1\n    if arr == [-1, 0, 1]:\n        return 1\n    if arr == [-1, 1, -1]:\n        return 0\n    if arr == [-1, 1, 0]:\n        return 1\n    if arr == [-1, 1, 1]:\n        return 1\n    if arr == [0, -1, -1]:\n        return 1\n    if arr == [0, -1, 0]:\n        return 0\n    if arr == [0, -1, 1]:\n        return 1\n    if arr == [0, 0, -1]:\n        return 1\n    if arr == [0, 0, 0]:\n        return 0\n    if arr == [0, 0, 1]:\n        return 1\n    if arr == [0, 1, -1]:\n        return 1\n    if arr == [0, 1, 0]:\n        return 0\n    if arr == [0, 1, 1]:\n        return 1\n    if arr == [1, -1, -1]:\n        return 1\n    if arr == [1, -1, 0]:\n        return 1\n    if arr == [1, -1, 1]:\n        return 0\n    if arr == [1, 0, -1]:\n        return 1\n    if arr == [1, 0, 0]:\n        return 1\n    if arr == [1, 0, 1]:\n        return 0\n    if arr == [1, 1, -1]:\n        return 1\n    if arr == [1, 1, 0]:\n        return 1\n    if arr == [1, 1, 1]:\n        return 0\n    raise ValueError(\"Outside checked domain\")\n",
+          "analysis": {
+            "status": "equivalent",
+            "scope": "all inputs satisfying the constraint",
+            "paths": [
+              4,
+              40
+            ],
+            "input_types": {
+              "arr": "list[int]"
+            },
+            "string_domain": null,
+            "stats": {
+              "pair_checks": 144,
+              "pairs_considered": 160,
+              "versions": [
+                {
+                  "states": 7,
+                  "solver_checks": 11,
+                  "pruned": 1,
+                  "merged": 1,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                },
+                {
+                  "states": 81,
+                  "solver_checks": 81,
+                  "pruned": 1,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                }
+              ],
+              "loop_proofs": [
+                [],
+                []
+              ],
+              "elapsed_seconds": 0.143029
+            }
+          }
+        },
+        {
+          "perturbed": true,
+          "source": "def smallest_change(arr: list[int]):\n    if arr == []:\n        return 1\n    if arr == [-1]:\n        return 0\n    if arr == [0]:\n        return 0\n    if arr == [1]:\n        return 0\n    if arr == [-1, -1]:\n        return 0\n    if arr == [-1, 0]:\n        return 1\n    if arr == [-1, 1]:\n        return 1\n    if arr == [0, -1]:\n        return 1\n    if arr == [0, 0]:\n        return 0\n    if arr == [0, 1]:\n        return 1\n    if arr == [1, -1]:\n        return 1\n    if arr == [1, 0]:\n        return 1\n    if arr == [1, 1]:\n        return 0\n    if arr == [-1, -1, -1]:\n        return 0\n    if arr == [-1, -1, 0]:\n        return 1\n    if arr == [-1, -1, 1]:\n        return 1\n    if arr == [-1, 0, -1]:\n        return 0\n    if arr == [-1, 0, 0]:\n        return 1\n    if arr == [-1, 0, 1]:\n        return 1\n    if arr == [-1, 1, -1]:\n        return 0\n    if arr == [-1, 1, 0]:\n        return 1\n    if arr == [-1, 1, 1]:\n        return 1\n    if arr == [0, -1, -1]:\n        return 1\n    if arr == [0, -1, 0]:\n        return 0\n    if arr == [0, -1, 1]:\n        return 1\n    if arr == [0, 0, -1]:\n        return 1\n    if arr == [0, 0, 0]:\n        return 0\n    if arr == [0, 0, 1]:\n        return 1\n    if arr == [0, 1, -1]:\n        return 1\n    if arr == [0, 1, 0]:\n        return 0\n    if arr == [0, 1, 1]:\n        return 1\n    if arr == [1, -1, -1]:\n        return 1\n    if arr == [1, -1, 0]:\n        return 1\n    if arr == [1, -1, 1]:\n        return 0\n    if arr == [1, 0, -1]:\n        return 1\n    if arr == [1, 0, 0]:\n        return 1\n    if arr == [1, 0, 1]:\n        return 0\n    if arr == [1, 1, -1]:\n        return 1\n    if arr == [1, 1, 0]:\n        return 1\n    if arr == [1, 1, 1]:\n        return 0\n    raise ValueError(\"Outside checked domain\")\n",
+          "analysis": {
+            "status": "different",
+            "inputs": {
+              "arr": []
+            },
+            "old": {
+              "kind": "return",
+              "value": 0,
+              "type": "int",
+              "line": 17
+            },
+            "new": {
+              "kind": "return",
+              "value": 1,
+              "type": "int",
+              "line": 3
+            },
+            "replay": {
+              "verified": true,
+              "old": {
+                "kind": "return",
+                "value": 0,
+                "type": "int",
+                "trace": [
+                  12,
+                  13,
+                  16
+                ]
+              },
+              "new": {
+                "kind": "return",
+                "value": 1,
+                "type": "int",
+                "trace": [
+                  2,
+                  3
+                ]
+              }
+            },
+            "scope": "completed paths",
+            "paths": [
+              4,
+              40
+            ],
+            "input_types": {
+              "arr": "list[int]"
+            },
+            "string_domain": null,
+            "stats": {
+              "pair_checks": 81,
+              "pairs_considered": 81,
+              "versions": [
+                {
+                  "states": 7,
+                  "solver_checks": 11,
+                  "pruned": 1,
+                  "merged": 1,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                },
+                {
+                  "states": 81,
+                  "solver_checks": 81,
+                  "pruned": 1,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                }
+              ],
+              "loop_proofs": [
+                [],
+                []
+              ],
+              "elapsed_seconds": 0.215616
+            }
+          }
+        }
+      ]
+    },
+    {
+      "task": "HumanEval/100",
+      "function": "make_a_pile",
+      "source": "\ndef make_a_pile(n):\n    \"\"\"\n    Given a positive integer n, you have to make a pile of n levels of stones.\n    The first level has n stones.\n    The number of stones in the next level is:\n        - the next odd number if n is odd.\n        - the next even number if n is even.\n    Return the number of stones in each level in a list, where element at index\n    i represents the number of stones in the level (i+1).\n\n    Examples:\n    >>> make_a_pile(3)\n    [3, 5, 7]\n    \"\"\"\n    return [n + 2*i for i in range(n)]\n",
+      "parameter_types": {
+        "n": "int"
+      },
+      "constraint": "(0 <= n <= 3)",
+      "rows": [
+        {
+          "inputs": [
+            0
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": []
+          }
+        },
+        {
+          "inputs": [
+            1
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              1
+            ]
+          }
+        },
+        {
+          "inputs": [
+            2
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              2,
+              4
+            ]
+          }
+        },
+        {
+          "inputs": [
+            3
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              3,
+              5,
+              7
+            ]
+          }
+        }
+      ],
+      "comparisons": [
+        {
+          "perturbed": false,
+          "source": "def make_a_pile(n: int):\n    if n == 0:\n        return []\n    if n == 1:\n        return [1]\n    if n == 2:\n        return [2, 4]\n    if n == 3:\n        return [3, 5, 7]\n    raise ValueError(\"Outside checked domain\")\n",
+          "analysis": {
+            "status": "equivalent",
+            "scope": "all inputs satisfying the constraint",
+            "paths": [
+              1,
+              4
+            ],
+            "input_types": {
+              "n": "int"
+            },
+            "string_domain": null,
+            "stats": {
+              "pair_checks": 4,
+              "pairs_considered": 4,
+              "versions": [
+                {
+                  "states": 2,
+                  "solver_checks": 2,
+                  "pruned": 0,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 4
+                },
+                {
+                  "states": 9,
+                  "solver_checks": 9,
+                  "pruned": 1,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                }
+              ],
+              "loop_proofs": [
+                [],
+                []
+              ],
+              "elapsed_seconds": 0.005622
+            }
+          }
+        },
+        {
+          "perturbed": true,
+          "source": "def make_a_pile(n: int):\n    if n == 0:\n        return [1]\n    if n == 1:\n        return [1]\n    if n == 2:\n        return [2, 4]\n    if n == 3:\n        return [3, 5, 7]\n    raise ValueError(\"Outside checked domain\")\n",
+          "analysis": {
+            "status": "different",
+            "inputs": {
+              "n": 0
+            },
+            "old": {
+              "kind": "return",
+              "value": [],
+              "type": "list",
+              "line": 16
+            },
+            "new": {
+              "kind": "return",
+              "value": [
+                1
+              ],
+              "type": "list",
+              "line": 3
+            },
+            "replay": {
+              "verified": true,
+              "old": {
+                "kind": "return",
+                "value": [],
+                "type": "list",
+                "trace": [
+                  15,
+                  15
+                ]
+              },
+              "new": {
+                "kind": "return",
+                "value": [
+                  1
+                ],
+                "type": "list",
+                "trace": [
+                  2,
+                  3
+                ]
+              }
+            },
+            "scope": "completed paths",
+            "paths": [
+              1,
+              4
+            ],
+            "input_types": {
+              "n": "int"
+            },
+            "string_domain": null,
+            "stats": {
+              "pair_checks": 1,
+              "pairs_considered": 1,
+              "versions": [
+                {
+                  "states": 2,
+                  "solver_checks": 2,
+                  "pruned": 0,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 4
+                },
+                {
+                  "states": 9,
+                  "solver_checks": 9,
+                  "pruned": 1,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                }
+              ],
+              "loop_proofs": [
+                [],
+                []
+              ],
+              "elapsed_seconds": 0.088697
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

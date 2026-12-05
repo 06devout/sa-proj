@@ -8,19 +8,43 @@ import z3
 
 from .engine import Executor, LimitReached, Options, Program, Unsupported
 from .replay import export_test, replay_source
+from .sequences import INT_SEQUENCE, integer_sequence
 
 
 def concrete(model, value):
     if value is None or isinstance(value, str):
         return value
+    if isinstance(value, tuple):
+        return [concrete(model, element) for element in value]
     evaluated = model.eval(value, model_completion=True)
+    if isinstance(evaluated, z3.SeqRef):
+        length = model.eval(z3.Length(evaluated), model_completion=True).as_long()
+        if integer_sequence(evaluated):
+            return [model.eval(evaluated[index], model_completion=True).as_long() for index in range(length)]
+        return ''.join(chr(model.eval(z3.StrToCode(z3.SubString(evaluated, index, 1))).as_long()) for index in range(length))
     return z3.is_true(evaluated) if z3.is_bool(evaluated) else evaluated.as_long()
 
 
 def outcome_type(outcome):
     if outcome.kind == 'return':
+        if isinstance(outcome.value, tuple):
+            return 'tuple'
+        if integer_sequence(outcome.value):
+            return 'list'
+        if isinstance(outcome.value, z3.SeqRef):
+            return 'str'
         return 'bool' if z3.is_bool(outcome.value) else 'int'
     return 'NoneType' if outcome.kind == 'none' else 'exception'
+
+
+def different_values(left, right):
+    if isinstance(left, tuple) or isinstance(right, tuple):
+        if not isinstance(left, tuple) or not isinstance(right, tuple) or len(left) != len(right):
+            return z3.BoolVal(True)
+        return z3.Or(*[different_values(a, b) for a, b in zip(left, right)])
+    if left.sort() != right.sort():
+        return z3.BoolVal(True)
+    return left != right
 
 
 def differs(left, right):
@@ -30,22 +54,22 @@ def differs(left, right):
         return z3.BoolVal(False)
     if left.kind == 'exception':
         return z3.BoolVal(left.value != right.value)
-    return left.value != right.value
+    return different_values(left.value, right.value)
 
 
 def compare(old, new, function, assume='True', timeout=5000, *, loop_bound=16,
             max_states=20000, max_pairs=100000, prune=True, merge=True, summaries=True,
-            export=None, accelerate=True, parameter_types=None):
+            export=None, accelerate=True, parameter_types=None, call_bound=8, sequence_bound=16):
     started = time.perf_counter()
     stats = {'pair_checks': 0, 'pairs_considered': 0}
     executors = []
     input_types = {}
-    options = Options(timeout, loop_bound, max_states, max_pairs, prune, merge, summaries, accelerate)
+    options = Options(timeout, loop_bound, max_states, max_pairs, prune, merge, summaries, accelerate, call_bound, sequence_bound)
     def finish(status, **details):
         stats['versions'] = [executor.stats for executor in executors]
         stats['loop_proofs'] = [executor.loop_proofs for executor in executors]
         stats['elapsed_seconds'] = round(time.perf_counter() - started, 6)
-        return {'status': status, **details, 'input_types': input_types, 'stats': stats}
+        return {'status': status, **details, 'input_types': input_types, 'string_domain': 'ASCII' if 'str' in input_types.values() else None, 'stats': stats}
     try:
         options.validate()
         programs = [Program(Path(path).read_text(encoding='utf-8'), function, parameter_types) for path in (old, new)]
@@ -55,12 +79,17 @@ def compare(old, new, function, assume='True', timeout=5000, *, loop_bound=16,
         input_types.update(dict(specs[0]))
         if specs[0] != specs[1]:
             raise Unsupported('Parameter names, order and types must match')
-        env = {name: (z3.Int(name) if kind == 'int' else z3.Bool(name)) for name, kind in specs[0]}
+        env = {name: z3.Const(name, {'int': z3.IntSort(), 'bool': z3.BoolSort(), 'str': z3.StringSort(), 'list[int]': INT_SEQUENCE}[kind]) for name, kind in specs[0]}
         constraint_executor = Executor(programs[0], options)
         constraint_executor.assumptions_only = True
         domain = constraint_executor.expression(ast.parse(assume, mode='eval').body, env)
         constraint_executor.boolean(domain, ast.Constant(value=True))
-        domain = z3.And(domain, z3.Not(z3.Or(*constraint_executor.pending_errors)))
+        pending = z3.simplify(z3.Or(*constraint_executor.pending_truncations))
+        if not z3.is_false(pending):
+            raise Unsupported('Bounded sequence or recursive operations are unsupported in input constraints')
+        domain = z3.And(domain, z3.Not(z3.Or(*[guard for guard, _ in constraint_executor.pending_errors])))
+        ascii_pattern = z3.Star(z3.Range(chr(0), chr(127)))
+        domain = z3.And(domain, *[z3.InRe(value, ascii_pattern) for value in env.values() if isinstance(value, z3.SeqRef) and not integer_sequence(value)])
         solver = z3.Solver()
         solver.set(timeout=timeout)
         solver.add(domain)
@@ -118,8 +147,16 @@ def compare(old, new, function, assume='True', timeout=5000, *, loop_bound=16,
         coverage.add(domain, z3.Or(*truncated))
         coverage_result = coverage.check()
         if coverage_result != z3.unsat:
-            return finish('incomplete', reason='Loop bound reached or helper coverage unresolved',
-                          loop_bound=loop_bound, paths=[len(group) for group in groups])
+            details = {'loop_bound': loop_bound, 'call_bound': call_bound, 'sequence_bound': sequence_bound,
+                       'paths': [len(group) for group in groups]}
+            if coverage_result == z3.sat:
+                model = coverage.model()
+                details['uncovered_inputs'] = {name: concrete(model, value) for name, value in env.items()}
+                reason = 'Execution coverage remains incomplete under the configured bounds'
+            else:
+                details['solver_reason'] = coverage.reason_unknown()
+                reason = 'SMT could not establish complete execution coverage'
+            return finish('incomplete', reason=reason, **details)
         if unknown_reasons:
             return finish('unknown', reason='; '.join(sorted(set(unknown_reasons))))
         return finish('equivalent', scope='all inputs satisfying the constraint',

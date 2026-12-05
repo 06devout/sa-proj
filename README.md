@@ -2,7 +2,7 @@
 
 **检查 Python 规则函数重构前后是否等价，生成经过真实执行复核的差异输入。**
 
-适用于优惠门槛、日期计算、分段计费、配置约束等整数与布尔规则。工具采用路径敏感符号执行、过程间函数摘要和 Z3 SMT 求解，支持经过归纳验证的循环摘要、有界展开、不可行路径剪枝与状态合并。
+适用于整数规则、ASCII 字符串处理和只读整数列表重构。工具采用路径敏感符号执行、过程间函数摘要和 Z3 SMT 求解，支持归纳循环摘要、有界递归、序列分析、不可行路径剪枝与状态合并。
 
 ## 快速开始
 
@@ -29,6 +29,7 @@ python3 -m venv .venv
 - [项目报告](REPORT.md) 说明语义、算法、正确性依据与实验局限。
 - [实际实验表](results/RESULTS.md) 展示逐案例结果和消融数据。
 - [完整性核对表](VALIDATION.md) 对应每项交付与验证证据。
+- [序列和递归的真实案例](results/DOMAINS.md) 对照完整有限域真值表核查实现。
 - [验证摘要](results/verification.json) 与 [测试日志](results/tests.txt) 保存本地实际运行记录。
 
 GitHub Actions 配置在 Python 3.9 和 3.12 的 Ubuntu 环境执行同一验证命令。仓库中的运行记录来自本地环境，远程 CI 结果需以 Actions 实际执行为准。
@@ -80,10 +81,14 @@ print(result['status'])
 | `equivalent` | 在输入约束内，所有输入均由完整执行路径覆盖，观察结果相同 | 0 |
 | `different` | 找到完成路径上的差异输入，并通过 CPython 复核 | 1 |
 | `empty_domain` | 输入约束不可满足 | 2 |
-| `incomplete` | 循环仍可能继续，或状态、路径对预算耗尽 | 2 |
+| `incomplete` | 循环、递归或序列覆盖不足，或状态、路径对预算耗尽 | 2 |
 | `unknown` | SMT 返回未知或超时，无法给出结论 | 2 |
 | `unsupported` | 输入文件、约束或可达语义超出支持范围，或导出文件失败 | 2 |
 | `validation_failed` | 反例实际执行超时、失败或与预测不符 | 2 |
+
+当覆盖查询找到了尚未覆盖的区域，incomplete 会包含 uncovered_inputs 输入样例和当前循环、调用、序列预算；求解器无法判定覆盖时会给出 solver_reason。未覆盖样例用于诊断分析范围，判断行为差异需要 different 结果。
+
+工具不会自动读取题目文字中的正数或长度前提。比如原样 fib 的类型域包含负数，而实际需求可能只允许非负数，需要显式写入 --assume。限定 0 <= n <= 5 后可完成验证；仅限定非负数时，任意大的 n 仍可能超出有界递归预算。
 
 比较的观察结果包含返回值及其类型，或异常类名。例如 `True` 与 `1` 被视为不同，异常消息与 traceback 不参与等价判断。裸 `return` 和函数末尾隐式返回均按 `None` 建模。
 
@@ -91,21 +96,28 @@ print(result['status'])
 
 | 类别 | 支持内容 |
 |---|---|
-| 参数 | 相同的参数名与顺序，使用 int/bool 注解、数值用法推断或显式 --type，无默认值 |
-| 表达式 | 整数、布尔常量，局部变量，加减、变量乘法、指数为 0 到 16 的整数幂、带符号变量整除和取模 |
-| 条件 | 比较、链式比较、整数或布尔真值、保持操作数值的短路 and/or、not、同类型条件表达式 |
-| 控制流 | 标量与元组解包赋值、增量赋值、if、while、for range/reversed(range)、break/continue、提前返回 |
-| 过程间 | 同文件的直接位置参数调用，无递归；辅助函数完整返回路径须为同一种 int/bool 类型 |
-| 内建函数 | abs、双参数 min/max、sum(range(...), start)、sum(reversed(range(...)), start) |
-| 异常 | assert、显式内建异常及算术零除，ZeroDivisionError 可通过辅助函数传播 |
+| 参数 | int、bool、str、list[int]，使用注解、用途推断或显式 --type，无默认值 |
+| 表达式 | 整数算术、固定整数幂、字符串和整数列表拼接与重复、索引、切片 |
+| 条件 | 比较、链式比较、成员判断、标量或序列真值、短路 and/or/not |
+| 控制流 | 赋值、元组解包、if、while、range 或序列迭代、break/continue、提前返回 |
+| 过程间 | 同文件调用、有界直接或相互递归，摘要按剩余调用深度缓存 |
+| 内建函数 | abs、min/max、sum、all/any、len、ord/chr、str/int、range/reversed(range) 的受支持形式 |
+| 序列 | 只读整数列表、单层推导式和生成器，顶层函数可返回标量、整数列表或元组 |
+| 异常 | ValueError、TypeError、RuntimeError、AssertionError、ZeroDivisionError、IndexError，可跨调用传播 |
 
-整数使用 Python 无界整数语义。条件支持整数真值，and/or 要求操作数具有相同的标量类型，并保留 Python 返回值语义。整数与布尔值之间的算术隐式转换超出范围。辅助函数可传播 ZeroDivisionError，其他异常传播及 None 返回仍超出范围。循环 else、一般容器、属性、浮点、递归、动态调用、全局变量和异常捕获超出范围。
+整数使用 Python 无界整数语义。and/or 保留同类型操作数的值并按顺序短路。辅助函数可返回一个固定的标量或整数列表类型，元组返回目前仅支持入口函数。辅助函数 None 返回、循环 else、字典、集合、浮点、动态调用、全局变量和异常捕获仍超出范围。
+
+列表模型为只读整数序列。普通拼接会创建新值，append、元素写入和列表 += 等原地修改会被拒绝，以保留 Python 别名语义。List[int]、list[int] 和未参数化的 list 注解均在所报告的整数列表子域内分析。
+
+字符串输入域明确限定 ASCII，并在 string_domain 中报告。支持 startswith/endswith/find/count/replace、大小写转换、strip 系列、join 和 ASCII 字符分类。方法参数形式以测试为准，关键词参数、一般 split 和字符串列表仍未建模。
 
 只解析选定函数及其可达辅助函数。模块顶层代码、导入和其他定义不参与语义。反例复核只装载经过检查的函数定义，去除注解后在独立进程执行。`replay` 中的 trace 行号对应规范化后的复核源码；`old.line/new.line` 对应原始源码。进程隔离用于独立执行与超时控制。
 
 ## 参数与分析边界
 
 `--timeout` 默认 5000 毫秒，作用于每次 SMT 查询。`--loop-bound` 默认 16，作用于摘要未接受时的每次循环展开次数。`--max-states` 默认 20000，限制每版累计处理状态。`--max-pairs` 默认 100000，限制最终比较的路径对数量。这些参数共同控制开销，单次 SMT 超时与全任务墙钟时间不同。
+
+`--call-bound` 默认 8，限制包括入口在内的活动调用栈深度。`--sequence-bound` 默认 16，控制推导式、聚合、反向或步进切片、字符串变换等展开。达到上限的区域会记录为未覆盖，等价结论仍要求证明该区域在输入约束内不可达。
 
 `--no-accelerate` 关闭循环摘要。`--no-prune`、`--no-merge`、`--no-summaries` 分别关闭 SMT 剪枝、状态合并和辅助函数摘要缓存，用于复现实验。无论优化开关如何，常量为假的路径仍会被直接删除。
 
@@ -153,6 +165,18 @@ print(result['status'])
 .venv/bin/python semdiff.py before.py after.py --function f --type x=int
 ```
 
-API 使用 parameter_types={'x': 'int'}。覆盖类型可为 int 或 bool，必须与已有注解一致。推断限定本工具检查的数值输入域，不涉及字符串、浮点或其他 Python 类型，结论应结合 input_types 阅读。
+API 使用 parameter_types={'x': 'int'}，也支持 bool、str 和 list[int]。覆盖必须与已有注解的受支持域一致。用途推断不能替代问题规格，结论应结合 input_types、string_domain 和输入约束阅读。
 
-非线性乘法和变量除法可能增加 SMT 开销，超时或未知会保留未完成状态。输入约束中的除法只考虑约束表达式有定义的输入，零除输入被排除。range 步长仍要求非零整数常量，len(range)、字符串和一般容器操作尚未建模。
+非线性算术与字符串理论可能增加 SMT 开销。输入约束只采用有定义的输入，不能包含需要有界展开的操作。range 步长须为非零常量。int 字符串转换目前完整处理可选正负号与十进制数字，空白、下划线等其他格式会标为未覆盖。chr 的正常输出限制 ASCII，其他有效 Unicode 输出标为未覆盖。
+
+## 列表与递归示例
+
+```sh
+.venv/bin/python semdiff.py examples/sequence_before.py examples/sequence_after.py \
+  --function positive_total --assume 'len(values) <= 3' --loop-bound 3 --sequence-bound 3
+
+.venv/bin/python semdiff.py examples/recursive_before.py examples/recursive_after.py \
+  --function fib --assume '0 <= n <= 5' --call-bound 8 --loop-bound 6
+```
+
+API 对应参数为 call_bound 和 sequence_bound。无界输入上的 incomplete 可以通过符合实际需求的输入约束或更高预算进一步分析，展开上限本身不会被当作输入假设。
