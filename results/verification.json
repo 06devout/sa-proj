@@ -1,7 +1,7 @@
 {
   "passed": true,
   "python": "3.9.6",
-  "unit_tests": 63,
+  "unit_tests": 76,
   "benchmark_cases": 26,
   "ablation_runs": 17,
   "exhaustive_generated_pairs": 80,
@@ -17,18 +17,23 @@
   "real_data": {
     "humaneval_tasks": 164,
     "audit_statuses": {
+      "unsupported": 151,
+      "incomplete": 6,
+      "equivalent": 7
+    },
+    "coverage_baseline": {
       "unsupported": 163,
       "equivalent": 1
     },
     "official_passed": 164,
     "official_candidate_calls": 1534,
-    "selected_real_functions": 7,
-    "comparison_pairs": 47,
-    "exhaustive_input_pairs": 1171681,
+    "selected_real_functions": 13,
+    "comparison_pairs": 76,
+    "exhaustive_input_pairs": 1187695,
     "historical_pairs": 4,
     "independent_runtime_checks": 39999,
-    "different": 32,
-    "equivalent": 15
+    "different": 49,
+    "equivalent": 27
   },
-  "elapsed_seconds": 31.055
+  "elapsed_seconds": 33.973
 }

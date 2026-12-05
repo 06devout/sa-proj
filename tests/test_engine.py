@@ -172,10 +172,7 @@ def f(n: int):
     def test_strict_types_and_rejections(self):
         invalid = [
             'def f(x: int):\n return x and True',
-            'def f(x: int):\n return x % -2',
-            'def f(x: int):\n return x // 0',
             'def f(x: int):\n return x / 2',
-            'def f(x: int):\n return x * x',
             'def f(x: int):\n return x.real',
             'def f(x: int):\n return [x]',
             'def f(x: int):\n return f(x)',

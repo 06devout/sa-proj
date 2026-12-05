@@ -35,7 +35,7 @@ class ComparisonTests(unittest.TestCase):
             'def f(x: int):\n return 1 + x')['status'], 'equivalent')
 
     def test_rejections(self):
-        for body in ['return x / 2', 'return x * x', 'return print(x)']:
+        for body in ['return x / 2', 'return x ** x', 'return print(x)']:
             with self.subTest(body=body):
                 self.assertEqual(self.check_pair('def f(x: int):\n ' + body,
                     'def f(x: int):\n return x')['status'], 'unsupported')

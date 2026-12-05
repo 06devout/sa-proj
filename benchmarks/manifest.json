@@ -388,9 +388,9 @@
     "loop_bound": 0
   },
   {
-    "name": "nonlinear_rejected",
-    "old": "cases/nonlinear_rejected/old.py",
-    "new": "cases/nonlinear_rejected/new.py",
+    "name": "variable_power_rejected",
+    "old": "cases/variable_power_rejected/old.py",
+    "new": "cases/variable_power_rejected/new.py",
     "function": "f",
     "assume": "True",
     "bounds": {

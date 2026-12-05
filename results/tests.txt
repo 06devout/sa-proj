@@ -34,6 +34,19 @@ test_unknown_during_difference_search (test_engine.EngineTests) ... ok
 test_unsupported_in_dead_branch (test_engine.EngineTests) ... ok
 test_zero_argument_helper (test_engine.EngineTests) ... ok
 test_zero_iteration_target_is_undefined (test_engine.EngineTests) ... ok
+test_boolean_inference_and_alias_propagation (test_extensions.ExtensionTests) ... ok
+test_cli_type_override (test_extensions.ExtensionTests) ... ok
+test_explicit_domains_and_conflicts (test_extensions.ExtensionTests) ... ok
+test_inferred_numeric_domain_is_reported (test_extensions.ExtensionTests) ... ok
+test_integer_truthiness_preserves_operand_values (test_extensions.ExtensionTests) ... ok
+test_multiplication_and_fixed_powers (test_extensions.ExtensionTests) ... ok
+test_range_argument_zero_division_is_an_outcome (test_extensions.ExtensionTests) ... ok
+test_short_circuit_and_conditional_definedness (test_extensions.ExtensionTests) ... ok
+test_signed_dynamic_division_and_modulo_against_python (test_extensions.ExtensionTests) ... ok
+test_sum_range_and_reversed_ranges (test_extensions.ExtensionTests) ... ok
+test_tuple_unpacking_uses_original_rhs (test_extensions.ExtensionTests) ... ok
+test_zero_division_counterexample_is_replayed (test_extensions.ExtensionTests) ... ok
+test_zero_division_propagates_through_helpers (test_extensions.ExtensionTests) ... ok
 test_arithmetic_progression_sum_is_unbounded (test_loops.LoopSummaryTests) ... ok
 test_bad_inferred_trip_count_is_rejected (test_loops.LoopSummaryTests) ... ok
 test_difference_is_replayed (test_loops.LoopSummaryTests) ... ok
@@ -63,6 +76,6 @@ test_refactoring (test_semdiff.ComparisonTests) ... ok
 test_rejections (test_semdiff.ComparisonTests) ... ok
 
 ----------------------------------------------------------------------
-Ran 63 tests in 15.655s
+Ran 76 tests in 15.953s
 
 OK

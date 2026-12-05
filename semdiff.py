@@ -10,6 +10,7 @@ def main():
     parser.add_argument('old')
     parser.add_argument('new')
     parser.add_argument('--function', required=True)
+    parser.add_argument('--type', action='append', default=[], metavar='NAME=TYPE', help='Explicit int/bool input domain for unannotated parameters')
     parser.add_argument('--assume', default='True', help='Boolean input constraint using parameter names')
     parser.add_argument('--timeout', type=int, default=5000, help='Milliseconds per SMT check')
     parser.add_argument('--loop-bound', type=int, default=16)
@@ -23,10 +24,16 @@ def main():
     args = parser.parse_args()
     if args.timeout <= 0 or args.loop_bound < 0 or args.max_states <= 0 or args.max_pairs <= 0:
         parser.error('Timeout and budgets must be positive, loop bound must be nonnegative')
+    parameter_types = {}
+    for item in args.type:
+        name, separator, kind = item.partition('=')
+        if not separator or not name.isidentifier() or kind not in ('int', 'bool') or name in parameter_types:
+            parser.error('--type requires unique NAME=int or NAME=bool entries')
+        parameter_types[name] = kind
     result = compare(args.old, args.new, args.function, args.assume, args.timeout,
                      loop_bound=args.loop_bound, max_states=args.max_states, max_pairs=args.max_pairs,
                      prune=not args.no_prune, merge=not args.no_merge, summaries=not args.no_summaries,
-                     export=args.export_test, accelerate=not args.no_accelerate)
+                     export=args.export_test, accelerate=not args.no_accelerate, parameter_types=parameter_types)
     print(json.dumps(result, ensure_ascii=False, indent=2))
     return {'equivalent': 0, 'different': 1}.get(result['status'], 2)
 

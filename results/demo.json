@@ -41,6 +41,10 @@
     1,
     2
   ],
+  "input_types": {
+    "subtotal": "int",
+    "discount": "int"
+  },
   "stats": {
     "pair_checks": 2,
     "pairs_considered": 2,
@@ -70,6 +74,6 @@
       [],
       []
     ],
-    "elapsed_seconds": 0.086233
+    "elapsed_seconds": 0.084107
   }
 }

@@ -74,7 +74,7 @@ def summarize(executor, node, initial):
                 or not isinstance(call.func, ast.Name) or call.func.id != 'range'
                 or call.keywords or not 1 <= len(call.args) <= 3):
             return None
-        if any(isinstance(child, ast.Call) for arg in call.args for child in ast.walk(arg)):
+        if any(isinstance(child, (ast.Call, ast.FloorDiv, ast.Mod)) for arg in call.args for child in ast.walk(arg)):
             return None
         range_target = node.target.id
         values = [executor.integer(executor.expression(arg, probe), node) for arg in call.args]
@@ -88,7 +88,7 @@ def summarize(executor, node, initial):
         probe[range_target] = z3.FreshInt(range_target)
         counter = range_target
     else:
-        if any(isinstance(child, ast.Call) for child in ast.walk(node.test)):
+        if any(isinstance(child, (ast.Call, ast.FloorDiv, ast.Mod)) for child in ast.walk(node.test)):
             return None
         parts = _guard_parts(node.test, changed)
         if parts is None:

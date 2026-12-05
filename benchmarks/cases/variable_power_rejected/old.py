@@ -1,2 +1,2 @@
 def f(x: int):
- return x * x
+ return x ** x

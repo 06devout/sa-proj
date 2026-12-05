@@ -119,7 +119,7 @@ def leapdays(y1: int, y2: int):
     sum_while = 'def f(n: int):\n i = 0\n total = 0\n while i < n:\n  total += i\n  i += 1\n return total'
     add('sum_unbounded_refactor', sum_for, sum_while, bounds={'n': [-1000, 1000]}, expected='equivalent', loop_bound=0)
     add('sum_unbounded_mutant', sum_for, sum_while.replace('total += i', 'total += i + 1'), bounds={'n': [-1000, 1000]}, loop_bound=0)
-    add('nonlinear_rejected', 'def f(x: int):\n return x * x', 'def f(x: int):\n return x * x', expected='unsupported')
+    add('variable_power_rejected', 'def f(x: int):\n return x ** x', 'def f(x: int):\n return x ** x', expected='unsupported')
     source = '''def helper(x: int):
     if x < 0:
         return -x

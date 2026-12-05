@@ -60,7 +60,7 @@ def observed(fn, values):
     try:
         result = fn(*values)
         return {'type': type(result).__name__, 'value': result}
-    except (ValueError, TypeError, AssertionError, RuntimeError) as error:
+    except (ValueError, TypeError, AssertionError, RuntimeError, ZeroDivisionError) as error:
         return {'type': 'exception', 'value': type(error).__name__}
 
 
@@ -135,6 +135,18 @@ def run(output):
                 selected.append({'name': task['entry_point'], 'source': extract(source, task['entry_point'], annotate=True),
                                  'origin': task['task_id'], 'axes': [list(range(-20, 21))] * (2 if task['task_id'].endswith('/53') else 1),
                                  'constraint': '-20 <= x <= 20 and -20 <= y <= 20' if task['task_id'].endswith('/53') else '-20 <= n <= 20'})
+        for index, axes, constraint in [
+            (24, [list(range(2, 13))], '2 <= n <= 12'),
+            (41, [list(range(-20, 21))], '-20 <= n <= 20'),
+            (60, [list(range(0, 41))], '0 <= n <= 40'),
+            (97, [list(range(-20, 21))] * 2, '-20 <= a <= 20 and -20 <= b <= 20'),
+            (102, [list(range(1, 21))] * 2, '1 <= x <= 20 and 1 <= y <= 20'),
+            (157, [list(range(1, 11))] * 3, '1 <= a <= 10 and 1 <= b <= 10 and 1 <= c <= 10'),
+        ]:
+            task = tasks[index]
+            selected.append({'name': task['entry_point'],
+                             'source': extract(task['prompt'] + task['canonical_solution'], task['entry_point'], annotate=True),
+                             'origin': task['task_id'], 'axes': axes, 'constraint': constraint})
         for file, name, axes, constraint in [
             ('calendar.py.txt', 'isleap', [list(range(1, 1000))], '1 <= year <= 999'),
             ('calendar.py.txt', 'leapdays', [list(range(1, 402)), list(range(1, 402))], '1 <= y1 <= 401 and 1 <= y2 <= 401'),
@@ -156,7 +168,7 @@ def run(output):
                 concrete = function(candidate, case['name'])
                 actual = [observed(concrete, values) for values in inputs]
                 equivalent = expected == actual
-                result = compare(before, after, case['name'], case['constraint'], timeout=2000, loop_bound=6)
+                result = compare(before, after, case['name'], case['constraint'], timeout=2000, loop_bound=12)
                 assert result['status'] == ('equivalent' if equivalent else 'different'), (case['name'], label, result)
                 if not equivalent:
                     values = list(result['inputs'].values())
@@ -164,6 +176,23 @@ def run(output):
                 comparisons.append({'function': case['name'], 'origin': case['origin'], 'variant': label,
                     'input_count': len(inputs), 'constraint': case['constraint'], 'oracle_equivalent': equivalent, 'candidate_source': candidate,
                     'analysis': result})
+        # A separate specification check is kept apart from source-equivalence labels.
+        task = tasks[97]
+        canonical = task['prompt'] + task['canonical_solution']
+        decimal_units = 'def multiply(a: int, b: int):\n    return (abs(a) % 10) * (abs(b) % 10)\n'
+        before.write_text(canonical)
+        after.write_text(decimal_units)
+        specification_result = compare(before, after, 'multiply', '-20 <= a <= 20 and -20 <= b <= 20')
+        assert specification_result['status'] == 'different', specification_result
+        witness = specification_result['inputs']
+        expected_units = int(str(abs(witness['a']))[-1]) * int(str(abs(witness['b']))[-1])
+        assert specification_result['new']['value'] == expected_units
+        specification_check = {
+            'task': task['task_id'],
+            'assumption': 'A signed integer unit digit is the final decimal digit of its absolute value.',
+            'comparison_source': decimal_units, 'analysis': specification_result,
+            'independent_decimal_digit_oracle': expected_units,
+        }
         # Unmodified historical versions are also compared; parameter annotations are the only adaptation.
         history = []
         for name, old_file, new_file in [('isleap', 'calendar_3_8.py.txt', 'calendar.py.txt'),
@@ -190,9 +219,10 @@ def run(output):
         runtime_checks += 2
     selected_sources = [{key: value for key, value in case.items() if key != 'axes'}
                         for case in selected]
-    data = {'selected_sources': selected_sources, 'sources': json.loads((DATA / 'sources.json').read_text()), 'humaneval_audit': audit,
+    data = {'specification_check': specification_check, 'selected_sources': selected_sources, 'sources': json.loads((DATA / 'sources.json').read_text()), 'humaneval_audit': audit,
             'official_reference_tests': official, 'comparisons': comparisons, 'historical_pairs': history,
             'summary': {'humaneval_tasks': len(tasks), 'audit_statuses': dict(collections.Counter(x['result']['status'] for x in audit)),
+                        'coverage_baseline': json.loads((DATA / 'coverage_baseline.json').read_text())['summary']['audit_statuses'],
                         'official_passed': sum(x['passed'] for x in official),
                         'official_candidate_calls': sum(x['candidate_calls'] for x in official),
                         'selected_real_functions': len(selected), 'comparison_pairs': len(comparisons),
@@ -204,17 +234,20 @@ def run(output):
     summary = data['summary']
     lines = ['# 外部真实数据核查', '', '## 数据与适配', '',
         'HumanEval 原样审计全部 164 题，并执行每题官方参考解及官方测试。审计原样源码的自比较用于测量支持范围。',
-        '选取 7 个整数函数做完整小域穷举与差分分析，其中 CPython 和 HumanEval/138 仅添加 int 参数注解，函数体 AST 经核对保持一致。TheAlgorithms 的函数保持原样。',
+        f'选取 {len(selected)} 个整数函数做完整有限域穷举与差分分析；缺少注解时添加 int 参数注解，函数体 AST 经核对保持一致。TheAlgorithms 的函数保持原样。',
         '变体包含人工重构和人工变异，标签来自 CPython 在完整指定有限域中的执行结果。另比较四个 CPython 函数的真实历史版本。', '',
         '## 实测摘要', '', '```json', json.dumps(summary, indent=2), '```', '',
         '## 逐函数变体核对', '', '| 函数 | 来源 | 变体数 | 每变体输入数 | 结论一致 |', '|---|---|---:|---:|---|']
     for case in selected:
         rows = [r for r in comparisons if r['function'] == case['name']]
         lines.append(f"| {case['name']} | {case['origin']} | {len(rows)} | {rows[0]['input_count']} | 是 |")
-    lines += ['', '## 结论的适用范围', '',
+    lines += ['', '## 负数个位的规格核查', '',
+        '另对 HumanEval/97 按“有符号整数的个位取绝对值十进制表示的最后一位”这一规格解释，与参考解作差分比较。分析器生成的反例通过 Python 复核，期望个位值还使用字符串实现独立计算。具体假设、比较源码和输入保存在 specification_check。',
+        '参考解使用 abs(a % 10)，在部分负数上与 abs(a) % 10 不同。官方测试包含的负数以 5 结尾，未区分这两种行为。此项是单独的规格解释核查，未计入源码等价验证的正确标签。',
+        '', '## 结论的适用范围', '',
         '本次未发现符号结论与指定有限域穷举结果不一致。所有 different 均额外验证了具体输入。此结果覆盖实际检查过的代码与输入域。',
         'HumanEval 官方测试通过验证的是原始参考解，原样自比较的 equivalent 也只用于支持范围统计。正确性证据来自变体与独立穷举的交叉核对。',
-        '工具对原样 HumanEval 的覆盖率较低，详细拒绝原因保存在 real_data.json。现有类型与语法子集限制了直接用于一般 Python 程序的能力。',
+        '原样 HumanEval 的源码保持不变，推断输入域保存在 input_types 中。equivalent 表示在该整数或布尔域内证明自等价，incomplete 表示语法已接受但覆盖尚未完成。详细拒绝原因保存在 real_data.json。',
         '本次人工变异用于核查分析器，没有把它们当作真实历史缺陷。四组历史版本比较均为等价，尚未覆盖真实缺陷修复提交。']
     (output / 'REAL_DATA.md').write_text('\n'.join(lines) + '\n')
     print(json.dumps(summary, indent=2))

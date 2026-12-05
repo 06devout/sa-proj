@@ -8,7 +8,7 @@ WORKER = r'''
 import json, sys
 payload = json.load(sys.stdin)
 namespace = {'__builtins__': {'int': int, 'bool': bool, 'abs': abs, 'min': min, 'max': max,
-    'range': range, 'ValueError': ValueError, 'TypeError': TypeError,
+    'range': range, 'sum': sum, 'reversed': reversed, 'ZeroDivisionError': ZeroDivisionError, 'ValueError': ValueError, 'TypeError': TypeError,
     'RuntimeError': RuntimeError, 'AssertionError': AssertionError}}
 exec(compile(payload['source'], '<semdiff-replay>', 'exec'), namespace)
 trace = []
@@ -21,7 +21,7 @@ try:
     value = namespace[payload['function']](*payload['inputs'].values())
     outcome = {'kind': 'none' if value is None else 'return', 'value': value,
                'type': type(value).__name__}
-except (ValueError, TypeError, RuntimeError, AssertionError) as error:
+except (ValueError, TypeError, RuntimeError, AssertionError, ZeroDivisionError) as error:
     outcome = {'kind': 'exception', 'value': type(error).__name__, 'type': 'exception'}
 sys.settrace(None)
 outcome['trace'] = trace
@@ -54,7 +54,7 @@ def run_source(source):
     try:
         value = namespace[{function!r}](*INPUTS.values())
         return ('none' if value is None else 'return', type(value).__name__, value)
-    except (ValueError, TypeError, RuntimeError, AssertionError) as error:
+    except (ValueError, TypeError, RuntimeError, AssertionError, ZeroDivisionError) as error:
         return ('exception', 'exception', type(error).__name__)
 
 

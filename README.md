@@ -91,15 +91,15 @@ print(result['status'])
 
 | 类别 | 支持内容 |
 |---|---|
-| 参数 | 两版相同的参数名、顺序和 `int` / `bool` 注解，无默认值 |
-| 表达式 | 整数、布尔常量，局部变量，`+`、`-`、常量乘法、正整数常量 `//` 与 `%` |
-| 条件 | 比较、链式比较、布尔 `and/or/not`、同类型分支的条件表达式 |
-| 控制流 | 赋值、类型注解赋值、增量赋值、`if`、`while`、`for range`、`break/continue`、提前返回 |
+| 参数 | 相同的参数名与顺序，使用 int/bool 注解、数值用法推断或显式 --type，无默认值 |
+| 表达式 | 整数、布尔常量，局部变量，加减、变量乘法、指数为 0 到 16 的整数幂、带符号变量整除和取模 |
+| 条件 | 比较、链式比较、整数或布尔真值、保持操作数值的短路 and/or、not、同类型条件表达式 |
+| 控制流 | 标量与元组解包赋值、增量赋值、if、while、for range/reversed(range)、break/continue、提前返回 |
 | 过程间 | 同文件的直接位置参数调用，无递归；辅助函数完整返回路径须为同一种 int/bool 类型 |
-| 内建函数 | `abs(x)`、双参数 `min(x,y)` 和 `max(x,y)` |
-| 异常 | `assert` 与显式抛出 `ValueError/TypeError/RuntimeError/AssertionError`，消息限字符串字面量 |
+| 内建函数 | abs、双参数 min/max、sum(range(...), start)、sum(reversed(range(...)), start) |
+| 异常 | assert、显式内建异常及算术零除，ZeroDivisionError 可通过辅助函数传播 |
 
-整数使用 Python 无界整数语义。`and/or` 操作数和条件必须是布尔表达式。整数和布尔值之间的隐式转换超出支持范围。辅助函数不能抛异常或返回 `None`。循环 `else`、容器、属性访问、浮点、递归、动态调用、全局变量和异常捕获超出范围。
+整数使用 Python 无界整数语义。条件支持整数真值，and/or 要求操作数具有相同的标量类型，并保留 Python 返回值语义。整数与布尔值之间的算术隐式转换超出范围。辅助函数可传播 ZeroDivisionError，其他异常传播及 None 返回仍超出范围。循环 else、一般容器、属性、浮点、递归、动态调用、全局变量和异常捕获超出范围。
 
 只解析选定函数及其可达辅助函数。模块顶层代码、导入和其他定义不参与语义。反例复核只装载经过检查的函数定义，去除注解后在独立进程执行。`replay` 中的 trace 行号对应规范化后的复核源码；`old.line/new.line` 对应原始源码。进程隔离用于独立执行与超时控制。
 
@@ -128,12 +128,31 @@ print(result['status'])
 
 自动摘要支持固定非零步长、不变边界的单调整数计数器，以及无调用的直线循环体中形如 `value += a*counter+b` 的更新。a 必须为整数常量，b 可依赖循环不变的整数。该方法覆盖常量累加、等差数列求和及正负步长的 range。每个循环的 range 起止值保持进入时的快照，循环体覆盖迭代变量的行为也被保留。
 
-摘要分别检查初始化、归纳保持、退出前条件、退出条件和终止性，全部由 SMT 证明后才使用。循环头含函数调用时使用有界展开。任一证明失败或未知时回退到有界展开。包含分支、break/continue、嵌套循环或指数递推的循环仍使用回退路径。详细公式与正确性依据见报告第 3.5 节。
+摘要分别检查初始化、归纳保持、退出前条件、退出条件和终止性，全部由 SMT 证明后才使用。循环头含函数调用、整除或取模时使用有界展开。任一证明失败或未知时回退到有界展开。包含分支、break/continue、嵌套循环或指数递推的循环仍使用回退路径。详细公式与正确性依据见报告第 3.5 节。
 
 ## 外部真实数据核查
 
-[外部数据报告](results/REAL_DATA.md) 包含 HumanEval 全量审计、官方参考测试、TheAlgorithms 数字函数和 CPython 历史版本比较。7 个真实来源函数的 47 对比较，经过 1,171,681 组完整有限域输入核对，全部与独立 Python 结果一致；另有 39,999 次独立实现对照。
+[外部数据报告](results/REAL_DATA.md) 包含 HumanEval 全量审计、官方参考测试、TheAlgorithms 数字函数和 CPython 历史版本比较。最新比较数量、有限域穷举与独立实现核对计数以该报告和原始 JSON 为准。
 
-HumanEval 原样 164 题只有 1 题能直接完整分析，另外 163 题被当前子集拒绝。官方参考测试全部通过，记录 1,534 次 candidate 调用。这项测试验证官方参考解，分析器正确性核查则使用有明确输入域的变体与独立穷举。
+扩展前覆盖为 1 题完整、163 题拒绝，基线保存在 benchmarks/real/coverage_baseline.json。扩展后保持同一份原始源码重新审计。推断的数值域在 input_types 中记录。官方参考测试验证官方参考解，分析器正确性核查使用明确输入域内的变体与独立穷举。
 
 来源、许可证与适配说明见 [外部数据目录](benchmarks/real/README.md)。这些实验已纳入一键验证，完整逐题状态和逐案例结果见 `results/real_data.json`。
+
+## 无注解函数与输入类型
+
+`def f(n): return n % 2 == 0` 可以从数值用法推断 n 为整数。只有 return x 等无法推断的参数需要显式指定。
+
+以下无注解示例会验证区间求和与闭式公式对所有非负整数等价，并输出 input_types 中的 n=int。
+
+```sh
+.venv/bin/python semdiff.py examples/numeric_before.py examples/numeric_after.py \
+  --function sum_to_n --assume 'n >= 0'
+```
+
+```sh
+.venv/bin/python semdiff.py before.py after.py --function f --type x=int
+```
+
+API 使用 parameter_types={'x': 'int'}。覆盖类型可为 int 或 bool，必须与已有注解一致。推断限定本工具检查的数值输入域，不涉及字符串、浮点或其他 Python 类型，结论应结合 input_types 阅读。
+
+非线性乘法和变量除法可能增加 SMT 开销，超时或未知会保留未完成状态。输入约束中的除法只考虑约束表达式有定义的输入，零除输入被排除。range 步长仍要求非零整数常量，len(range)、字符串和一般容器操作尚未建模。

@@ -6,7 +6,7 @@ from pathlib import Path
 
 import z3
 
-from .engine import Executor, LimitReached, Options, Program, Unsupported, signature
+from .engine import Executor, LimitReached, Options, Program, Unsupported
 from .replay import export_test, replay_source
 
 
@@ -35,22 +35,24 @@ def differs(left, right):
 
 def compare(old, new, function, assume='True', timeout=5000, *, loop_bound=16,
             max_states=20000, max_pairs=100000, prune=True, merge=True, summaries=True,
-            export=None, accelerate=True):
+            export=None, accelerate=True, parameter_types=None):
     started = time.perf_counter()
     stats = {'pair_checks': 0, 'pairs_considered': 0}
     executors = []
+    input_types = {}
     options = Options(timeout, loop_bound, max_states, max_pairs, prune, merge, summaries, accelerate)
     def finish(status, **details):
         stats['versions'] = [executor.stats for executor in executors]
         stats['loop_proofs'] = [executor.loop_proofs for executor in executors]
         stats['elapsed_seconds'] = round(time.perf_counter() - started, 6)
-        return {'status': status, **details, 'stats': stats}
+        return {'status': status, **details, 'input_types': input_types, 'stats': stats}
     try:
         options.validate()
-        programs = [Program(Path(path).read_text(encoding='utf-8')) for path in (old, new)]
+        programs = [Program(Path(path).read_text(encoding='utf-8'), function, parameter_types) for path in (old, new)]
         for program in programs:
             program.validate(function)
-        specs = [signature(p.functions[function]) for p in programs]
+        specs = [p.signature(function) for p in programs]
+        input_types.update(dict(specs[0]))
         if specs[0] != specs[1]:
             raise Unsupported('Parameter names, order and types must match')
         env = {name: (z3.Int(name) if kind == 'int' else z3.Bool(name)) for name, kind in specs[0]}
@@ -58,6 +60,7 @@ def compare(old, new, function, assume='True', timeout=5000, *, loop_bound=16,
         constraint_executor.assumptions_only = True
         domain = constraint_executor.expression(ast.parse(assume, mode='eval').body, env)
         constraint_executor.boolean(domain, ast.Constant(value=True))
+        domain = z3.And(domain, z3.Not(z3.Or(*constraint_executor.pending_errors)))
         solver = z3.Solver()
         solver.set(timeout=timeout)
         solver.add(domain)
