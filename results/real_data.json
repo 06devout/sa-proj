@@ -6,8 +6,8 @@
     "analysis": {
       "status": "different",
       "inputs": {
-        "a": -4,
-        "b": 11
+        "a": 1,
+        "b": -14
       },
       "old": {
         "kind": "return",
@@ -83,7 +83,7 @@
           [],
           []
         ],
-        "elapsed_seconds": 0.092294
+        "elapsed_seconds": 0.092948
       }
     },
     "independent_decimal_digit_oracle": 4
@@ -220,7 +220,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000353
+          "elapsed_seconds": 0.000345
         }
       }
     },
@@ -237,7 +237,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000563
+          "elapsed_seconds": 0.000551
         }
       }
     },
@@ -254,7 +254,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000235
+          "elapsed_seconds": 0.000255
         }
       }
     },
@@ -277,7 +277,7 @@
             8365,
             32285,
             10450,
-            14
+            16
           ]
         },
         "input_types": {
@@ -317,7 +317,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.021877
+          "elapsed_seconds": 0.021885
         }
       }
     },
@@ -334,7 +334,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000302
+          "elapsed_seconds": 0.000439
         }
       }
     },
@@ -351,7 +351,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000482
+          "elapsed_seconds": 0.000485
         }
       }
     },
@@ -368,7 +368,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000473
+          "elapsed_seconds": 0.000594
         }
       }
     },
@@ -385,7 +385,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000312
+          "elapsed_seconds": 0.00027
         }
       }
     },
@@ -448,7 +448,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.018148
+          "elapsed_seconds": 0.016741
         }
       }
     },
@@ -465,7 +465,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.00055
+          "elapsed_seconds": 0.000539
         }
       }
     },
@@ -520,7 +520,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 7.634446
+          "elapsed_seconds": 7.80155
         }
       }
     },
@@ -537,7 +537,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000565
+          "elapsed_seconds": 0.00053
         }
       }
     },
@@ -554,7 +554,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.00039
+          "elapsed_seconds": 0.000344
         }
       }
     },
@@ -572,8 +572,8 @@
           5
         ],
         "uncovered_inputs": {
-          "a": -13,
-          "b": -20
+          "a": 23,
+          "b": -18
         },
         "input_types": {
           "a": "int",
@@ -613,7 +613,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.059953
+          "elapsed_seconds": 0.04403
         }
       }
     },
@@ -630,7 +630,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000507
+          "elapsed_seconds": 0.000519
         }
       }
     },
@@ -687,7 +687,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.0101
+          "elapsed_seconds": 0.010358
         }
       }
     },
@@ -704,7 +704,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000302
+          "elapsed_seconds": 0.000404
         }
       }
     },
@@ -721,7 +721,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000399
+          "elapsed_seconds": 0.000387
         }
       }
     },
@@ -780,7 +780,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.112597
+          "elapsed_seconds": 0.123583
         }
       }
     },
@@ -797,7 +797,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000615
+          "elapsed_seconds": 0.000579
         }
       }
     },
@@ -814,7 +814,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000408
+          "elapsed_seconds": 0.000479
         }
       }
     },
@@ -831,7 +831,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.00029
+          "elapsed_seconds": 0.000296
         }
       }
     },
@@ -848,7 +848,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000279
+          "elapsed_seconds": 0.000284
         }
       }
     },
@@ -899,7 +899,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.004089
+          "elapsed_seconds": 0.004607
         }
       }
     },
@@ -956,7 +956,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.045242
+          "elapsed_seconds": 0.043672
         }
       }
     },
@@ -973,7 +973,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.00056
+          "elapsed_seconds": 0.000597
         }
       }
     },
@@ -990,7 +990,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000384
+          "elapsed_seconds": 0.000499
         }
       }
     },
@@ -1047,7 +1047,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.01994
+          "elapsed_seconds": 0.021462
         }
       }
     },
@@ -1064,7 +1064,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000339
+          "elapsed_seconds": 0.000241
         }
       }
     },
@@ -1081,7 +1081,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000299
+          "elapsed_seconds": 0.000281
         }
       }
     },
@@ -1156,7 +1156,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.012072
+          "elapsed_seconds": 0.01323
         }
       }
     },
@@ -1213,7 +1213,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.014239
+          "elapsed_seconds": 0.014999
         }
       }
     },
@@ -1230,7 +1230,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.00078
+          "elapsed_seconds": 0.000763
         }
       }
     },
@@ -1247,7 +1247,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000326
+          "elapsed_seconds": 0.000416
         }
       }
     },
@@ -1264,7 +1264,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000265
+          "elapsed_seconds": 0.000276
         }
       }
     },
@@ -1283,11 +1283,11 @@
         ],
         "uncovered_inputs": {
           "l": [
-            -1,
-            0,
-            8946,
-            8947,
-            22
+            14680,
+            -2997,
+            -26285,
+            14681,
+            21
           ]
         },
         "input_types": {
@@ -1327,7 +1327,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.025262
+          "elapsed_seconds": 0.026131
         }
       }
     },
@@ -1344,7 +1344,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000599
+          "elapsed_seconds": 0.000623
         }
       }
     },
@@ -1361,7 +1361,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000522
+          "elapsed_seconds": 0.000617
         }
       }
     },
@@ -1395,7 +1395,7 @@
           "loop_proofs": [
             []
           ],
-          "elapsed_seconds": 0.013607
+          "elapsed_seconds": 0.014751
         }
       }
     },
@@ -1412,7 +1412,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000583
+          "elapsed_seconds": 0.000689
         }
       }
     },
@@ -1431,11 +1431,11 @@
         ],
         "uncovered_inputs": {
           "l": [
-            -1181,
-            591,
-            589,
-            593,
-            -1183
+            25235,
+            -12618,
+            -12616,
+            -12618,
+            -12620
           ]
         },
         "input_types": {
@@ -1475,7 +1475,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.389763
+          "elapsed_seconds": 0.410192
         }
       }
     },
@@ -1526,7 +1526,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.002186
+          "elapsed_seconds": 0.002651
         }
       }
     },
@@ -1601,7 +1601,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.010879
+          "elapsed_seconds": 0.013543
         }
       }
     },
@@ -1618,7 +1618,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000478
+          "elapsed_seconds": 0.000486
         }
       }
     },
@@ -1677,7 +1677,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.086479
+          "elapsed_seconds": 0.081735
         }
       }
     },
@@ -1694,7 +1694,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000392
+          "elapsed_seconds": 0.000388
         }
       }
     },
@@ -1711,7 +1711,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000536
+          "elapsed_seconds": 0.000505
         }
       }
     },
@@ -1728,7 +1728,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000407
+          "elapsed_seconds": 0.000419
         }
       }
     },
@@ -1785,7 +1785,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.16071
+          "elapsed_seconds": 0.17946
         }
       }
     },
@@ -1844,7 +1844,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.01166
+          "elapsed_seconds": 0.011953
         }
       }
     },
@@ -1901,7 +1901,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.045265
+          "elapsed_seconds": 0.046994
         }
       }
     },
@@ -1958,7 +1958,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.132654
+          "elapsed_seconds": 0.135486
         }
       }
     },
@@ -1981,7 +1981,7 @@
             43687,
             43687,
             43687,
-            19
+            15
           ],
           "t": 43688
         },
@@ -2023,7 +2023,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.022776
+          "elapsed_seconds": 0.025362
         }
       }
     },
@@ -2075,7 +2075,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.002139
+          "elapsed_seconds": 0.002238
         }
       }
     },
@@ -2092,7 +2092,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.00023
+          "elapsed_seconds": 0.00025
         }
       }
     },
@@ -2110,7 +2110,7 @@
           3
         ],
         "uncovered_inputs": {
-          "n": -1
+          "n": 14
         },
         "input_types": {
           "n": "int"
@@ -2149,7 +2149,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.071038
+          "elapsed_seconds": 0.105616
         }
       }
     },
@@ -2206,7 +2206,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.059565
+          "elapsed_seconds": 0.069274
         }
       }
     },
@@ -2223,7 +2223,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000388
+          "elapsed_seconds": 0.00044
         }
       }
     },
@@ -2240,7 +2240,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000404
+          "elapsed_seconds": 0.000395
         }
       }
     },
@@ -2257,7 +2257,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000536
+          "elapsed_seconds": 0.000489
         }
       }
     },
@@ -2308,7 +2308,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.002658
+          "elapsed_seconds": 0.002666
         }
       }
     },
@@ -2326,7 +2326,7 @@
           4
         ],
         "uncovered_inputs": {
-          "brackets": "(~((~"
+          "brackets": "((((~"
         },
         "input_types": {
           "brackets": "str"
@@ -2365,7 +2365,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.062953
+          "elapsed_seconds": 0.070065
         }
       }
     },
@@ -2382,7 +2382,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000487
+          "elapsed_seconds": 0.000428
         }
       }
     },
@@ -2400,14 +2400,14 @@
           4
         ],
         "uncovered_inputs": {
-          "n": -1
+          "n": 24
         },
         "input_types": {
           "n": "int"
         },
         "string_domain": null,
         "stats": {
-          "pair_checks": 10,
+          "pair_checks": 11,
           "pairs_considered": 16,
           "versions": [
             {
@@ -2439,7 +2439,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 1.051174
+          "elapsed_seconds": 0.124644
         }
       }
     },
@@ -2473,7 +2473,7 @@
           "loop_proofs": [
             []
           ],
-          "elapsed_seconds": 0.005504
+          "elapsed_seconds": 0.005596
         }
       }
     },
@@ -2491,7 +2491,7 @@
           2
         ],
         "uncovered_inputs": {
-          "x": -1282202822082422,
+          "x": -1004224448822024,
           "shift": 18
         },
         "input_types": {
@@ -2532,7 +2532,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.056455
+          "elapsed_seconds": 0.057394
         }
       }
     },
@@ -2549,7 +2549,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000487
+          "elapsed_seconds": 0.000478
         }
       }
     },
@@ -2566,7 +2566,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000395
+          "elapsed_seconds": 0.000373
         }
       }
     },
@@ -2583,7 +2583,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000467
+          "elapsed_seconds": 0.000447
         }
       }
     },
@@ -2617,7 +2617,7 @@
           "loop_proofs": [
             []
           ],
-          "elapsed_seconds": 0.005577
+          "elapsed_seconds": 0.006111
         }
       }
     },
@@ -2634,7 +2634,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000511
+          "elapsed_seconds": 0.000512
         }
       }
     },
@@ -2651,7 +2651,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000495
+          "elapsed_seconds": 0.000522
         }
       }
     },
@@ -2670,18 +2670,18 @@
         ],
         "uncovered_inputs": {
           "q": [
-            24,
-            12,
-            27,
+            25,
             15,
-            32,
-            33,
-            15,
-            27,
             12,
-            24
+            22,
+            34,
+            30,
+            22,
+            12,
+            15,
+            25
           ],
-          "w": 221
+          "w": 212
         },
         "input_types": {
           "q": "list[int]",
@@ -2721,7 +2721,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.114054
+          "elapsed_seconds": 0.107281
         }
       }
     },
@@ -2739,7 +2739,7 @@
           10
         ],
         "uncovered_inputs": {
-          "arr": "\u007f~~\u007f~~~~~~"
+          "arr": "~~~~~~~\u007f~~"
         },
         "input_types": {
           "arr": "str"
@@ -2778,7 +2778,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.322967
+          "elapsed_seconds": 0.259061
         }
       }
     },
@@ -2795,7 +2795,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000502
+          "elapsed_seconds": 0.000493
         }
       }
     },
@@ -2812,7 +2812,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000537
+          "elapsed_seconds": 0.000514
         }
       }
     },
@@ -2830,8 +2830,8 @@
           2
         ],
         "uncovered_inputs": {
-          "x": 17,
-          "n": 2
+          "x": 12,
+          "n": -1
         },
         "input_types": {
           "x": "int",
@@ -2871,7 +2871,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.025492
+          "elapsed_seconds": 0.028749
         }
       }
     },
@@ -2888,7 +2888,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000445
+          "elapsed_seconds": 0.000455
         }
       }
     },
@@ -2922,7 +2922,7 @@
           "loop_proofs": [
             []
           ],
-          "elapsed_seconds": 0.004064
+          "elapsed_seconds": 0.003587
         }
       }
     },
@@ -2939,7 +2939,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000298
+          "elapsed_seconds": 0.000293
         }
       }
     },
@@ -2957,7 +2957,7 @@
           30
         ],
         "uncovered_inputs": {
-          "s": "z\u007f~|\u007f~~"
+          "s": "|\u007f~|\u007f~|"
         },
         "input_types": {
           "s": "str"
@@ -2996,7 +2996,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.102158
+          "elapsed_seconds": 0.097307
         }
       }
     },
@@ -3013,7 +3013,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000832
+          "elapsed_seconds": 0.000821
         }
       }
     },
@@ -3070,7 +3070,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.72089
+          "elapsed_seconds": 0.709128
         }
       }
     },
@@ -3104,7 +3104,7 @@
           "loop_proofs": [
             []
           ],
-          "elapsed_seconds": 0.001958
+          "elapsed_seconds": 0.001732
         }
       }
     },
@@ -3121,7 +3121,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000362
+          "elapsed_seconds": 0.000343
         }
       }
     },
@@ -3142,38 +3142,38 @@
           "lst": [
             38,
             39,
-            43,
-            47,
-            50,
+            42,
+            46,
+            49,
             53,
-            57,
-            61,
-            63,
-            66,
-            70,
-            74,
+            56,
+            59,
+            62,
+            64,
+            68,
+            71,
+            75,
             78,
             81,
-            84,
-            87,
-            90,
-            94,
+            85,
+            89,
+            93,
             96,
-            98,
             100,
-            104,
-            108,
-            111,
-            114,
-            118,
-            122,
-            125,
-            128,
+            102,
+            105,
+            109,
+            112,
+            116,
+            120,
+            123,
+            127,
+            130,
             132,
             136,
             140,
             143,
-            146
+            147
           ]
         },
         "input_types": {
@@ -3213,7 +3213,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.067623
+          "elapsed_seconds": 0.067125
         }
       }
     },
@@ -3230,7 +3230,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.00045
+          "elapsed_seconds": 0.000434
         }
       }
     },
@@ -3247,7 +3247,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000518
+          "elapsed_seconds": 0.000493
         }
       }
     },
@@ -3264,7 +3264,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000409
+          "elapsed_seconds": 0.000505
         }
       }
     },
@@ -3281,7 +3281,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000431
+          "elapsed_seconds": 0.000439
         }
       }
     },
@@ -3315,7 +3315,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000402
+          "elapsed_seconds": 0.000509
         }
       }
     },
@@ -3332,7 +3332,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000484
+          "elapsed_seconds": 0.000454
         }
       }
     },
@@ -3349,7 +3349,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000472
+          "elapsed_seconds": 0.000484
         }
       }
     },
@@ -3366,7 +3366,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000563
+          "elapsed_seconds": 0.000591
         }
       }
     },
@@ -3383,7 +3383,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000557
+          "elapsed_seconds": 0.000576
         }
       }
     },
@@ -3400,7 +3400,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000454
+          "elapsed_seconds": 0.000476
         }
       }
     },
@@ -3452,7 +3452,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.00302
+          "elapsed_seconds": 0.00319
         }
       }
     },
@@ -3470,7 +3470,7 @@
           6
         ],
         "uncovered_inputs": {
-          "s": "~~~~~~>~v"
+          "s": "~~~~~~~~~"
         },
         "input_types": {
           "s": "str"
@@ -3509,7 +3509,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.646527
+          "elapsed_seconds": 0.520452
         }
       }
     },
@@ -3526,7 +3526,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000689
+          "elapsed_seconds": 0.00067
         }
       }
     },
@@ -3583,7 +3583,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.007929
+          "elapsed_seconds": 0.008232
         }
       }
     },
@@ -3600,7 +3600,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000538
+          "elapsed_seconds": 0.000502
         }
       }
     },
@@ -3652,7 +3652,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.005589
+          "elapsed_seconds": 0.005658
         }
       }
     },
@@ -3669,7 +3669,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000431
+          "elapsed_seconds": 0.000518
         }
       }
     },
@@ -3686,7 +3686,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000404
+          "elapsed_seconds": 0.000394
         }
       }
     },
@@ -3703,7 +3703,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000465
+          "elapsed_seconds": 0.00047
         }
       }
     },
@@ -3744,7 +3744,7 @@
                 "step": 1,
                 "iterations": "1",
                 "invariant": {
-                  "x": "iteration!2810 + (iteration!2810*(-1 + iteration!2810))/2"
+                  "x": "iteration!2808 + (iteration!2808*(-1 + iteration!2808))/2"
                 },
                 "obligations": {
                   "initialization": "proved",
@@ -3755,16 +3755,16 @@
                 },
                 "ranking_function": "iterations - iteration",
                 "smt2": {
-                  "initialization": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n (let ((?x33455 (ite (> 2 0) (mod (+ 1 (* 0 1)) 2) (- (mod (- (+ 1 (* 0 1))) (- 2))))))\n (let (($x8381 (and (= 0 ?x33455))))\n (let (($x49763 (not $x8381)))\n (let ((?x11002 (+ n 1)))\n (let ((?x60414 (+ 1 (* 0 1))))\n (let (($x61822 (< ?x60414 ?x11002)))\n (let (($x35674 (and true $x61822)))\n (and $x35674 $x49763)))))))))\n(assert\n (let (($x66084 (and (= 0 0))))\n(not $x66084)))\n(check-sat)\n",
-                  "preservation": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2810 () Int)\n(assert\n (and (and true (not or))))\n(assert\n (let ((?x33455 (ite (> 2 0) (mod (+ 1 (* 0 1)) 2) (- (mod (- (+ 1 (* 0 1))) (- 2))))))\n (let (($x8381 (and (= 0 ?x33455))))\n (let (($x49763 (not $x8381)))\n (let ((?x11002 (+ n 1)))\n (let ((?x60414 (+ 1 (* 0 1))))\n (let (($x61822 (< ?x60414 ?x11002)))\n (let (($x35674 (and true $x61822)))\n (and $x35674 $x49763)))))))))\n(assert\n (let ((?x35626 (+ 1 iteration!2810 (div (* iteration!2810 (+ 1 iteration!2810)) 2))))\n(let ((?x28127 (+ 1 (* iteration!2810 1))))\n(let ((?x39351 (+ iteration!2810 (div (* iteration!2810 (+ (- 1) iteration!2810)) 2))))\n(let ((?x9762 (+ ?x39351 ?x28127)))\n(let (($x32017 (and (= ?x9762 ?x35626))))\n(let (($x20422 (>= iteration!2810 0)))\n(let (($x27982 (and $x20422 (> 1 iteration!2810))))\n(let (($x5916 (=> $x27982 $x32017)))\n(not $x5916))))))))))\n(check-sat)\n",
-                  "guard_before_exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2810 () Int)\n(assert\n (and (and true (not or))))\n(assert\n (let ((?x33455 (ite (> 2 0) (mod (+ 1 (* 0 1)) 2) (- (mod (- (+ 1 (* 0 1))) (- 2))))))\n (let (($x8381 (and (= 0 ?x33455))))\n (let (($x49763 (not $x8381)))\n (let ((?x11002 (+ n 1)))\n (let ((?x60414 (+ 1 (* 0 1))))\n (let (($x61822 (< ?x60414 ?x11002)))\n (let (($x35674 (and true $x61822)))\n (and $x35674 $x49763)))))))))\n(assert\n (let (($x20422 (>= iteration!2810 0)))\n(let (($x27982 (and $x20422 (> 1 iteration!2810))))\n(let (($x30254 (=> $x27982 (> 2 (+ 1 (* iteration!2810 1))))))\n(not $x30254)))))\n(check-sat)\n",
-                  "exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n (let ((?x33455 (ite (> 2 0) (mod (+ 1 (* 0 1)) 2) (- (mod (- (+ 1 (* 0 1))) (- 2))))))\n (let (($x8381 (and (= 0 ?x33455))))\n (let (($x49763 (not $x8381)))\n (let ((?x11002 (+ n 1)))\n (let ((?x60414 (+ 1 (* 0 1))))\n (let (($x61822 (< ?x60414 ?x11002)))\n (let (($x35674 (and true $x61822)))\n (and $x35674 $x49763)))))))))\n(assert\n (let (($x30546 (not (> 2 (+ 1 (* 1 1))))))\n(not $x30546)))\n(check-sat)\n",
-                  "termination": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n (let ((?x33455 (ite (> 2 0) (mod (+ 1 (* 0 1)) 2) (- (mod (- (+ 1 (* 0 1))) (- 2))))))\n (let (($x8381 (and (= 0 ?x33455))))\n (let (($x49763 (not $x8381)))\n (let ((?x11002 (+ n 1)))\n (let ((?x60414 (+ 1 (* 0 1))))\n (let (($x61822 (< ?x60414 ?x11002)))\n (let (($x35674 (and true $x61822)))\n (and $x35674 $x49763)))))))))\n(assert\n (let (($x5052 (>= 1 0)))\n(not $x5052)))\n(check-sat)\n"
+                  "initialization": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n (let ((?x11353 (ite (> 2 0) (mod (+ 1 (* 0 1)) 2) (- (mod (- (+ 1 (* 0 1))) (- 2))))))\n (let (($x4843 (and (= 0 ?x11353))))\n (let (($x16686 (not $x4843)))\n (let ((?x4524 (+ n 1)))\n (let ((?x23454 (+ 1 (* 0 1))))\n (let (($x537 (< ?x23454 ?x4524)))\n (let (($x11003 (and true $x537)))\n (and $x11003 $x16686)))))))))\n(assert\n (let (($x55876 (and (= 0 0))))\n(not $x55876)))\n(check-sat)\n",
+                  "preservation": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2808 () Int)\n(assert\n (and (and true (not or))))\n(assert\n (let ((?x11353 (ite (> 2 0) (mod (+ 1 (* 0 1)) 2) (- (mod (- (+ 1 (* 0 1))) (- 2))))))\n (let (($x4843 (and (= 0 ?x11353))))\n (let (($x16686 (not $x4843)))\n (let ((?x4524 (+ n 1)))\n (let ((?x23454 (+ 1 (* 0 1))))\n (let (($x537 (< ?x23454 ?x4524)))\n (let (($x11003 (and true $x537)))\n (and $x11003 $x16686)))))))))\n(assert\n (let ((?x24827 (+ 1 iteration!2808 (div (* iteration!2808 (+ 1 iteration!2808)) 2))))\n(let ((?x7360 (+ 1 (* iteration!2808 1))))\n(let ((?x17339 (+ iteration!2808 (div (* iteration!2808 (+ (- 1) iteration!2808)) 2))))\n(let ((?x27721 (+ ?x17339 ?x7360)))\n(let (($x28972 (and (= ?x27721 ?x24827))))\n(let (($x51650 (>= iteration!2808 0)))\n(let (($x11985 (and $x51650 (> 1 iteration!2808))))\n(let (($x27227 (=> $x11985 $x28972)))\n(not $x27227))))))))))\n(check-sat)\n",
+                  "guard_before_exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2808 () Int)\n(assert\n (and (and true (not or))))\n(assert\n (let ((?x11353 (ite (> 2 0) (mod (+ 1 (* 0 1)) 2) (- (mod (- (+ 1 (* 0 1))) (- 2))))))\n (let (($x4843 (and (= 0 ?x11353))))\n (let (($x16686 (not $x4843)))\n (let ((?x4524 (+ n 1)))\n (let ((?x23454 (+ 1 (* 0 1))))\n (let (($x537 (< ?x23454 ?x4524)))\n (let (($x11003 (and true $x537)))\n (and $x11003 $x16686)))))))))\n(assert\n (let (($x51650 (>= iteration!2808 0)))\n(let (($x11985 (and $x51650 (> 1 iteration!2808))))\n(let (($x5469 (=> $x11985 (> 2 (+ 1 (* iteration!2808 1))))))\n(not $x5469)))))\n(check-sat)\n",
+                  "exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n (let ((?x11353 (ite (> 2 0) (mod (+ 1 (* 0 1)) 2) (- (mod (- (+ 1 (* 0 1))) (- 2))))))\n (let (($x4843 (and (= 0 ?x11353))))\n (let (($x16686 (not $x4843)))\n (let ((?x4524 (+ n 1)))\n (let ((?x23454 (+ 1 (* 0 1))))\n (let (($x537 (< ?x23454 ?x4524)))\n (let (($x11003 (and true $x537)))\n (and $x11003 $x16686)))))))))\n(assert\n (let (($x16827 (not (> 2 (+ 1 (* 1 1))))))\n(not $x16827)))\n(check-sat)\n",
+                  "termination": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n (let ((?x11353 (ite (> 2 0) (mod (+ 1 (* 0 1)) 2) (- (mod (- (+ 1 (* 0 1))) (- 2))))))\n (let (($x4843 (and (= 0 ?x11353))))\n (let (($x16686 (not $x4843)))\n (let ((?x4524 (+ n 1)))\n (let ((?x23454 (+ 1 (* 0 1))))\n (let (($x537 (< ?x23454 ?x4524)))\n (let (($x11003 (and true $x537)))\n (and $x11003 $x16686)))))))))\n(assert\n (let (($x12421 (>= 1 0)))\n(not $x12421)))\n(check-sat)\n"
                 }
               }
             ]
           ],
-          "elapsed_seconds": 0.006872
+          "elapsed_seconds": 0.007086
         }
       }
     },
@@ -3781,7 +3781,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000601
+          "elapsed_seconds": 0.000608
         }
       }
     },
@@ -3798,7 +3798,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000526
+          "elapsed_seconds": 0.000718
         }
       }
     },
@@ -3815,7 +3815,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000494
+          "elapsed_seconds": 0.000534
         }
       }
     },
@@ -3834,17 +3834,17 @@
         ],
         "uncovered_inputs": {
           "lst1": [
-            20671,
-            479,
-            6047,
+            26716,
+            0,
+            0,
             0
           ],
           "lst2": [
-            0,
-            1,
             57874,
-            13980,
-            68
+            5609,
+            8373,
+            1,
+            78
           ]
         },
         "input_types": {
@@ -3885,7 +3885,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.203333
+          "elapsed_seconds": 0.175142
         }
       }
     },
@@ -3902,7 +3902,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000668
+          "elapsed_seconds": 0.000596
         }
       }
     },
@@ -3911,7 +3911,7 @@
       "function": "reverse_delete",
       "result": {
         "status": "incomplete",
-        "reason": "SMT could not establish complete execution coverage",
+        "reason": "Execution coverage remains incomplete under the configured bounds",
         "loop_bound": 4,
         "call_bound": 8,
         "sequence_bound": 16,
@@ -3919,7 +3919,10 @@
           1,
           1
         ],
-        "solver_reason": "timeout",
+        "uncovered_inputs": {
+          "s": "F^R\u0012\u0006N?vhwn???vxD",
+          "c": "?"
+        },
         "input_types": {
           "s": "str",
           "c": "str"
@@ -3958,7 +3961,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.324331
+          "elapsed_seconds": 0.13037
         }
       }
     },
@@ -3975,7 +3978,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000642
+          "elapsed_seconds": 0.000679
         }
       }
     },
@@ -4009,7 +4012,7 @@
           "loop_proofs": [
             []
           ],
-          "elapsed_seconds": 0.017656
+          "elapsed_seconds": 0.016103
         }
       }
     },
@@ -4026,7 +4029,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000443
+          "elapsed_seconds": 0.000476
         }
       }
     },
@@ -4043,7 +4046,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000353
+          "elapsed_seconds": 0.000331
         }
       }
     },
@@ -4060,7 +4063,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000474
+          "elapsed_seconds": 0.000433
         }
       }
     },
@@ -4077,7 +4080,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000548
+          "elapsed_seconds": 0.000506
         }
       }
     },
@@ -4094,7 +4097,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000584
+          "elapsed_seconds": 0.000513
         }
       }
     },
@@ -4111,7 +4114,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000357
+          "elapsed_seconds": 0.000411
         }
       }
     },
@@ -4128,7 +4131,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000342
+          "elapsed_seconds": 0.00036
         }
       }
     },
@@ -4163,7 +4166,7 @@
           "loop_proofs": [
             []
           ],
-          "elapsed_seconds": 0.006695
+          "elapsed_seconds": 0.006335
         }
       }
     },
@@ -4180,7 +4183,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000547
+          "elapsed_seconds": 0.000487
         }
       }
     },
@@ -4197,7 +4200,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000704
+          "elapsed_seconds": 0.000696
         }
       }
     },
@@ -4214,7 +4217,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000473
+          "elapsed_seconds": 0.000428
         }
       }
     },
@@ -4231,7 +4234,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000525
+          "elapsed_seconds": 0.00052
         }
       }
     },
@@ -4248,7 +4251,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.00056
+          "elapsed_seconds": 0.000554
         }
       }
     },
@@ -4265,7 +4268,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000464
+          "elapsed_seconds": 0.000482
         }
       }
     },
@@ -4282,7 +4285,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000815
+          "elapsed_seconds": 0.00083
         }
       }
     },
@@ -4299,7 +4302,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000531
+          "elapsed_seconds": 0.000505
         }
       }
     },
@@ -4317,7 +4320,7 @@
           2
         ],
         "uncovered_inputs": {
-          "n": -4
+          "n": -2
         },
         "input_types": {
           "n": "int"
@@ -4356,7 +4359,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 8.905219
+          "elapsed_seconds": 8.902968
         }
       }
     },
@@ -4373,7 +4376,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000838
+          "elapsed_seconds": 0.0007
         }
       }
     },
@@ -4390,7 +4393,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000372
+          "elapsed_seconds": 0.000328
         }
       }
     },
@@ -4407,7 +4410,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.00039
+          "elapsed_seconds": 0.000376
         }
       }
     },
@@ -4426,12 +4429,12 @@
         ],
         "uncovered_inputs": {
           "arr": [
-            -14680,
-            19427,
-            19426,
-            19425,
-            19424,
-            26
+            20978,
+            20977,
+            20976,
+            20975,
+            20974,
+            24
           ]
         },
         "input_types": {
@@ -4471,7 +4474,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.04799
+          "elapsed_seconds": 0.04229
         }
       }
     },
@@ -4488,7 +4491,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000499
+          "elapsed_seconds": 0.000502
         }
       }
     },
@@ -4505,7 +4508,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000475
+          "elapsed_seconds": 0.000464
         }
       }
     },
@@ -4556,7 +4559,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.002719
+          "elapsed_seconds": 0.00285
         }
       }
     },
@@ -4613,7 +4616,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.010084
+          "elapsed_seconds": 0.010077
         }
       }
     },
@@ -4630,7 +4633,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000679
+          "elapsed_seconds": 0.000815
         }
       }
     },
@@ -4647,7 +4650,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000603
+          "elapsed_seconds": 0.000613
         }
       }
     },
@@ -4664,7 +4667,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000489
+          "elapsed_seconds": 0.000482
         }
       }
     },
@@ -4681,7 +4684,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.00052
+          "elapsed_seconds": 0.000543
         }
       }
     },
@@ -4698,7 +4701,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000469
+          "elapsed_seconds": 0.000465
         }
       }
     },
@@ -4715,7 +4718,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000459
+          "elapsed_seconds": 0.000491
         }
       }
     },
@@ -4749,7 +4752,7 @@
           "loop_proofs": [
             []
           ],
-          "elapsed_seconds": 0.004085
+          "elapsed_seconds": 0.003126
         }
       }
     },
@@ -4783,7 +4786,7 @@
           "loop_proofs": [
             []
           ],
-          "elapsed_seconds": 0.149919
+          "elapsed_seconds": 0.147525
         }
       }
     },
@@ -4800,7 +4803,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000637
+          "elapsed_seconds": 0.000618
         }
       }
     },
@@ -4817,7 +4820,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000399
+          "elapsed_seconds": 0.000423
         }
       }
     },
@@ -4834,7 +4837,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000367
+          "elapsed_seconds": 0.000354
         }
       }
     },
@@ -4909,7 +4912,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.028307
+          "elapsed_seconds": 0.028271
         }
       }
     },
@@ -4926,7 +4929,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000435
+          "elapsed_seconds": 0.000428
         }
       }
     },
@@ -4943,7 +4946,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000667
+          "elapsed_seconds": 0.000777
         }
       }
     },
@@ -4978,7 +4981,7 @@
           "loop_proofs": [
             []
           ],
-          "elapsed_seconds": 0.004083
+          "elapsed_seconds": 0.003689
         }
       }
     },
@@ -5033,7 +5036,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 9.143616
+          "elapsed_seconds": 9.46377
         }
       }
     },
@@ -5067,7 +5070,7 @@
           "loop_proofs": [
             []
           ],
-          "elapsed_seconds": 0.002456
+          "elapsed_seconds": 0.00266
         }
       }
     },
@@ -5120,7 +5123,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.003502
+          "elapsed_seconds": 0.003506
         }
       }
     },
@@ -5137,7 +5140,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000339
+          "elapsed_seconds": 0.000346
         }
       }
     },
@@ -5190,7 +5193,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.00336
+          "elapsed_seconds": 0.003383
         }
       }
     },
@@ -5207,7 +5210,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000478
+          "elapsed_seconds": 0.00054
         }
       }
     },
@@ -5224,7 +5227,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.00053
+          "elapsed_seconds": 0.000529
         }
       }
     },
@@ -5241,7 +5244,7 @@
           "pairs_considered": 0,
           "versions": [],
           "loop_proofs": [],
-          "elapsed_seconds": 0.000796
+          "elapsed_seconds": 0.000317
         }
       }
     },
@@ -5293,7 +5296,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.014651
+          "elapsed_seconds": 0.014555
         }
       }
     }
@@ -6174,7 +6177,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.003171
+          "elapsed_seconds": 0.003204
         }
       }
     },
@@ -6231,7 +6234,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.002517
+          "elapsed_seconds": 0.00246
         }
       }
     },
@@ -6323,7 +6326,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.087057
+          "elapsed_seconds": 0.088802
         }
       }
     },
@@ -6379,7 +6382,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.006452
+          "elapsed_seconds": 0.007553
         }
       }
     },
@@ -6435,7 +6438,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.003978
+          "elapsed_seconds": 0.004261
         }
       }
     },
@@ -6525,7 +6528,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.088415
+          "elapsed_seconds": 0.090706
         }
       }
     },
@@ -6615,7 +6618,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.08829
+          "elapsed_seconds": 0.092894
         }
       }
     },
@@ -6705,7 +6708,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.089006
+          "elapsed_seconds": 0.092149
         }
       }
     },
@@ -6795,7 +6798,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.088331
+          "elapsed_seconds": 0.09238
         }
       }
     },
@@ -6885,7 +6888,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.088257
+          "elapsed_seconds": 0.091813
         }
       }
     },
@@ -6941,7 +6944,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.328031
+          "elapsed_seconds": 0.346037
         }
       }
     },
@@ -6997,7 +7000,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.339595
+          "elapsed_seconds": 0.35529
         }
       }
     },
@@ -7092,7 +7095,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.261608
+          "elapsed_seconds": 0.253459
         }
       }
     },
@@ -7187,7 +7190,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.246265
+          "elapsed_seconds": 0.251546
         }
       }
     },
@@ -7243,7 +7246,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.00391
+          "elapsed_seconds": 0.004438
         }
       }
     },
@@ -7299,7 +7302,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.003097
+          "elapsed_seconds": 0.003166
         }
       }
     },
@@ -7389,7 +7392,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.089622
+          "elapsed_seconds": 0.089885
         }
       }
     },
@@ -7445,7 +7448,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.004668
+          "elapsed_seconds": 0.005155
         }
       }
     },
@@ -7501,7 +7504,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.003909
+          "elapsed_seconds": 0.004022
         }
       }
     },
@@ -7516,17 +7519,17 @@
       "analysis": {
         "status": "different",
         "inputs": {
-          "n": 0
+          "n": 1
         },
         "old": {
           "kind": "return",
-          "value": 0,
+          "value": 1,
           "type": "int",
           "line": 14
         },
         "new": {
           "kind": "return",
-          "value": 1,
+          "value": 3,
           "type": "int",
           "line": 14
         },
@@ -7534,7 +7537,7 @@
           "verified": true,
           "old": {
             "kind": "return",
-            "value": 0,
+            "value": 1,
             "type": "int",
             "trace": [
               14
@@ -7542,7 +7545,7 @@
           },
           "new": {
             "kind": "return",
-            "value": 1,
+            "value": 3,
             "type": "int",
             "trace": [
               14
@@ -7591,7 +7594,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.08798
+          "elapsed_seconds": 0.091281
         }
       }
     },
@@ -7648,7 +7651,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.004162
+          "elapsed_seconds": 0.003826
         }
       }
     },
@@ -7705,7 +7708,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.003758
+          "elapsed_seconds": 0.003805
         }
       }
     },
@@ -7797,7 +7800,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.087405
+          "elapsed_seconds": 0.090447
         }
       }
     },
@@ -7813,17 +7816,17 @@
         "status": "different",
         "inputs": {
           "a": 1,
-          "b": -10
+          "b": 11
         },
         "old": {
           "kind": "return",
-          "value": 0,
+          "value": 1,
           "type": "int",
           "line": 11
         },
         "new": {
           "kind": "return",
-          "value": 1,
+          "value": 0,
           "type": "int",
           "line": 11
         },
@@ -7831,7 +7834,7 @@
           "verified": true,
           "old": {
             "kind": "return",
-            "value": 0,
+            "value": 1,
             "type": "int",
             "trace": [
               11
@@ -7839,7 +7842,7 @@
           },
           "new": {
             "kind": "return",
-            "value": 1,
+            "value": 0,
             "type": "int",
             "trace": [
               11
@@ -7889,7 +7892,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.088575
+          "elapsed_seconds": 0.091131
         }
       }
     },
@@ -7946,7 +7949,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.006126
+          "elapsed_seconds": 0.00661
         }
       }
     },
@@ -8003,7 +8006,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.00595
+          "elapsed_seconds": 0.006055
         }
       }
     },
@@ -8100,7 +8103,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.090047
+          "elapsed_seconds": 0.092387
         }
       }
     },
@@ -8198,7 +8201,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.090831
+          "elapsed_seconds": 0.092723
         }
       }
     },
@@ -8292,7 +8295,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.089195
+          "elapsed_seconds": 0.094208
         }
       }
     },
@@ -8389,7 +8392,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.090534
+          "elapsed_seconds": 0.093158
         }
       }
     },
@@ -8487,7 +8490,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.090297
+          "elapsed_seconds": 0.092447
         }
       }
     },
@@ -8582,7 +8585,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.10317
+          "elapsed_seconds": 0.092923
         }
       }
     },
@@ -8679,7 +8682,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.090234
+          "elapsed_seconds": 0.094456
         }
       }
     },
@@ -8777,7 +8780,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.091376
+          "elapsed_seconds": 0.093938
         }
       }
     },
@@ -8835,7 +8838,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.004631
+          "elapsed_seconds": 0.00453
         }
       }
     },
@@ -8893,7 +8896,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.004892
+          "elapsed_seconds": 0.004645
         }
       }
     },
@@ -8987,7 +8990,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.090707
+          "elapsed_seconds": 0.093846
         }
       }
     },
@@ -9002,19 +9005,19 @@
       "analysis": {
         "status": "different",
         "inputs": {
-          "a": 2,
-          "b": 1,
-          "c": 1
+          "a": 4,
+          "b": 5,
+          "c": 3
         },
         "old": {
           "kind": "return",
-          "value": false,
+          "value": true,
           "type": "bool",
           "line": 11
         },
         "new": {
           "kind": "return",
-          "value": true,
+          "value": false,
           "type": "bool",
           "line": 11
         },
@@ -9022,7 +9025,7 @@
           "verified": true,
           "old": {
             "kind": "return",
-            "value": false,
+            "value": true,
             "type": "bool",
             "trace": [
               11
@@ -9030,7 +9033,7 @@
           },
           "new": {
             "kind": "return",
-            "value": true,
+            "value": false,
             "type": "bool",
             "trace": [
               11
@@ -9081,7 +9084,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.089336
+          "elapsed_seconds": 0.094204
         }
       }
     },
@@ -9096,19 +9099,19 @@
       "analysis": {
         "status": "different",
         "inputs": {
-          "a": 1,
-          "b": 2,
-          "c": 1
+          "a": 4,
+          "b": 3,
+          "c": 5
         },
         "old": {
           "kind": "return",
-          "value": false,
+          "value": true,
           "type": "bool",
           "line": 11
         },
         "new": {
           "kind": "return",
-          "value": true,
+          "value": false,
           "type": "bool",
           "line": 11
         },
@@ -9116,7 +9119,7 @@
           "verified": true,
           "old": {
             "kind": "return",
-            "value": false,
+            "value": true,
             "type": "bool",
             "trace": [
               11
@@ -9124,7 +9127,7 @@
           },
           "new": {
             "kind": "return",
-            "value": true,
+            "value": false,
             "type": "bool",
             "trace": [
               11
@@ -9175,7 +9178,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.089208
+          "elapsed_seconds": 0.094324
         }
       }
     },
@@ -9231,7 +9234,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.005468
+          "elapsed_seconds": 0.006124
         }
       }
     },
@@ -9287,7 +9290,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.005171
+          "elapsed_seconds": 0.005603
         }
       }
     },
@@ -9377,7 +9380,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.08827
+          "elapsed_seconds": 0.092844
         }
       }
     },
@@ -9467,7 +9470,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.089483
+          "elapsed_seconds": 0.092984
         }
       }
     },
@@ -9557,7 +9560,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.090409
+          "elapsed_seconds": 0.093489
         }
       }
     },
@@ -9647,7 +9650,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.090254
+          "elapsed_seconds": 0.093945
         }
       }
     },
@@ -9737,7 +9740,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.089076
+          "elapsed_seconds": 0.093765
         }
       }
     },
@@ -9827,7 +9830,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.089941
+          "elapsed_seconds": 0.093905
         }
       }
     },
@@ -9917,7 +9920,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.089365
+          "elapsed_seconds": 0.093249
         }
       }
     },
@@ -10007,7 +10010,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.089974
+          "elapsed_seconds": 0.093654
         }
       }
     },
@@ -10064,7 +10067,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.005863
+          "elapsed_seconds": 0.005671
         }
       }
     },
@@ -10121,7 +10124,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.006369
+          "elapsed_seconds": 0.006314
         }
       }
     },
@@ -10217,7 +10220,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.090743
+          "elapsed_seconds": 0.096043
         }
       }
     },
@@ -10233,17 +10236,17 @@
         "status": "different",
         "inputs": {
           "y1": 1,
-          "y2": 401
+          "y2": 1
         },
         "old": {
           "kind": "return",
-          "value": 97,
+          "value": 0,
           "type": "int",
           "line": 6
         },
         "new": {
           "kind": "return",
-          "value": 96,
+          "value": -1,
           "type": "int",
           "line": 6
         },
@@ -10251,7 +10254,7 @@
           "verified": true,
           "old": {
             "kind": "return",
-            "value": 97,
+            "value": 0,
             "type": "int",
             "trace": [
               4,
@@ -10261,7 +10264,7 @@
           },
           "new": {
             "kind": "return",
-            "value": 96,
+            "value": -1,
             "type": "int",
             "trace": [
               4,
@@ -10313,7 +10316,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.095126
+          "elapsed_seconds": 0.096148
         }
       }
     },
@@ -10409,7 +10412,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.090665
+          "elapsed_seconds": 0.094036
         }
       }
     },
@@ -10505,7 +10508,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.090759
+          "elapsed_seconds": 0.094297
         }
       }
     },
@@ -10601,7 +10604,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.092137
+          "elapsed_seconds": 0.094158
         }
       }
     },
@@ -10657,7 +10660,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.005371
+          "elapsed_seconds": 0.006073
         }
       }
     },
@@ -10713,7 +10716,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.004947
+          "elapsed_seconds": 0.005283
         }
       }
     },
@@ -10728,17 +10731,17 @@
       "analysis": {
         "status": "different",
         "inputs": {
-          "year": 6
+          "year": 1
         },
         "old": {
           "kind": "return",
-          "value": 1826,
+          "value": 0,
           "type": "int",
           "line": 4
         },
         "new": {
           "kind": "return",
-          "value": 1461,
+          "value": -366,
           "type": "int",
           "line": 4
         },
@@ -10746,7 +10749,7 @@
           "verified": true,
           "old": {
             "kind": "return",
-            "value": 1826,
+            "value": 0,
             "type": "int",
             "trace": [
               3,
@@ -10755,7 +10758,7 @@
           },
           "new": {
             "kind": "return",
-            "value": 1461,
+            "value": -366,
             "type": "int",
             "trace": [
               3,
@@ -10805,7 +10808,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.088327
+          "elapsed_seconds": 0.097362
         }
       }
     },
@@ -10897,7 +10900,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.089785
+          "elapsed_seconds": 0.093475
         }
       }
     },
@@ -10989,7 +10992,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.091236
+          "elapsed_seconds": 0.105954
         }
       }
     },
@@ -11081,7 +11084,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.09058
+          "elapsed_seconds": 0.093622
         }
       }
     },
@@ -11173,7 +11176,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.089867
+          "elapsed_seconds": 0.093242
         }
       }
     },
@@ -11230,7 +11233,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.003563
+          "elapsed_seconds": 0.003452
         }
       }
     },
@@ -11287,7 +11290,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.003249
+          "elapsed_seconds": 0.003321
         }
       }
     },
@@ -11379,7 +11382,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.087931
+          "elapsed_seconds": 0.090827
         }
       }
     },
@@ -11471,7 +11474,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.087686
+          "elapsed_seconds": 0.090967
         }
       }
     },
@@ -11563,7 +11566,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.099648
+          "elapsed_seconds": 0.090407
         }
       }
     },
@@ -11579,17 +11582,17 @@
         "status": "different",
         "inputs": {
           "x": 0,
-          "y": 1
+          "y": 0
         },
         "old": {
           "kind": "return",
-          "value": -1,
+          "value": 0,
           "type": "int",
           "line": 2
         },
         "new": {
           "kind": "return",
-          "value": 0,
+          "value": -1,
           "type": "int",
           "line": 2
         },
@@ -11597,7 +11600,7 @@
           "verified": true,
           "old": {
             "kind": "return",
-            "value": -1,
+            "value": 0,
             "type": "int",
             "trace": [
               2
@@ -11605,7 +11608,7 @@
           },
           "new": {
             "kind": "return",
-            "value": 0,
+            "value": -1,
             "type": "int",
             "trace": [
               2
@@ -11655,7 +11658,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.088009
+          "elapsed_seconds": 0.090462
         }
       }
     },
@@ -11712,7 +11715,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.003688
+          "elapsed_seconds": 0.003585
         }
       }
     },
@@ -11768,7 +11771,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.01135
+          "elapsed_seconds": 0.011874
         }
       }
     },
@@ -11824,7 +11827,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.010685
+          "elapsed_seconds": 0.010817
         }
       }
     },
@@ -11920,7 +11923,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.095209
+          "elapsed_seconds": 0.098545
         }
       }
     },
@@ -11935,7 +11938,7 @@
       "analysis": {
         "status": "different",
         "inputs": {
-          "n": -180
+          "n": -81
         },
         "old": {
           "kind": "return",
@@ -11945,7 +11948,7 @@
         },
         "new": {
           "kind": "return",
-          "value": 1,
+          "value": 8,
           "type": "int",
           "line": 18
         },
@@ -11965,22 +11968,16 @@
               16,
               17,
               15,
-              16,
-              17,
-              15,
               18
             ]
           },
           "new": {
             "kind": "return",
-            "value": 1,
+            "value": 8,
             "type": "int",
             "trace": [
               13,
               14,
-              15,
-              16,
-              17,
               15,
               16,
               17,
@@ -12034,7 +12031,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.096895
+          "elapsed_seconds": 0.100301
         }
       }
     },
@@ -12049,157 +12046,23 @@
       "analysis": {
         "status": "different",
         "inputs": {
-          "n": 201
+          "n": 121
         },
         "old": {
-          "kind": "return",
-          "value": 3,
-          "type": "int",
-          "line": 18
-        },
-        "new": {
-          "kind": "return",
-          "value": 10,
-          "type": "int",
-          "line": 18
-        },
-        "replay": {
-          "verified": true,
-          "old": {
-            "kind": "return",
-            "value": 3,
-            "type": "int",
-            "trace": [
-              13,
-              14,
-              15,
-              16,
-              17,
-              15,
-              16,
-              17,
-              15,
-              16,
-              17,
-              15,
-              18
-            ]
-          },
-          "new": {
-            "kind": "return",
-            "value": 10,
-            "type": "int",
-            "trace": [
-              13,
-              14,
-              15,
-              16,
-              17,
-              15,
-              16,
-              17,
-              15,
-              16,
-              17,
-              15,
-              18
-            ]
-          }
-        },
-        "scope": "completed paths",
-        "paths": [
-          1,
-          1
-        ],
-        "input_types": {
-          "n": "int"
-        },
-        "string_domain": null,
-        "stats": {
-          "pair_checks": 1,
-          "pairs_considered": 1,
-          "versions": [
-            {
-              "states": 13,
-              "solver_checks": 21,
-              "pruned": 1,
-              "merged": 3,
-              "summary_builds": 0,
-              "summary_hits": 0,
-              "loop_summaries": 0,
-              "loop_proof_checks": 0,
-              "call_cutoffs": 0,
-              "sequence_elements": 0
-            },
-            {
-              "states": 13,
-              "solver_checks": 21,
-              "pruned": 1,
-              "merged": 3,
-              "summary_builds": 0,
-              "summary_hits": 0,
-              "loop_summaries": 0,
-              "loop_proof_checks": 0,
-              "call_cutoffs": 0,
-              "sequence_elements": 0
-            }
-          ],
-          "loop_proofs": [
-            [],
-            []
-          ],
-          "elapsed_seconds": 0.097665
-        }
-      }
-    },
-    {
-      "function": "sum_of_digits",
-      "origin": "TheAlgorithms/Python",
-      "variant": "digit_offset",
-      "input_count": 1999,
-      "constraint": "-999 <= n <= 999",
-      "oracle_equivalent": false,
-      "candidate_source": "def sum_of_digits(n: int) -> int:\n    \"\"\"\n    Find the sum of digits of a number.\n    >>> sum_of_digits(12345)\n    15\n    >>> sum_of_digits(123)\n    6\n    >>> sum_of_digits(-123)\n    6\n    >>> sum_of_digits(0)\n    0\n    \"\"\"\n    n = abs(n)\n    res = 0\n    while n > 0:\n        res += n % 10 + 1\n        n //= 10\n    return res\n",
-      "analysis": {
-        "status": "different",
-        "inputs": {
-          "n": -100
-        },
-        "old": {
-          "kind": "return",
-          "value": 1,
-          "type": "int",
-          "line": 18
-        },
-        "new": {
           "kind": "return",
           "value": 4,
           "type": "int",
           "line": 18
         },
+        "new": {
+          "kind": "return",
+          "value": 3,
+          "type": "int",
+          "line": 18
+        },
         "replay": {
           "verified": true,
           "old": {
-            "kind": "return",
-            "value": 1,
-            "type": "int",
-            "trace": [
-              13,
-              14,
-              15,
-              16,
-              17,
-              15,
-              16,
-              17,
-              15,
-              16,
-              17,
-              15,
-              18
-            ]
-          },
-          "new": {
             "kind": "return",
             "value": 4,
             "type": "int",
@@ -12218,6 +12081,26 @@
               15,
               18
             ]
+          },
+          "new": {
+            "kind": "return",
+            "value": 3,
+            "type": "int",
+            "trace": [
+              13,
+              14,
+              15,
+              16,
+              17,
+              15,
+              16,
+              17,
+              15,
+              16,
+              17,
+              15,
+              18
+            ]
           }
         },
         "scope": "completed paths",
@@ -12262,7 +12145,115 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.096293
+          "elapsed_seconds": 0.100943
+        }
+      }
+    },
+    {
+      "function": "sum_of_digits",
+      "origin": "TheAlgorithms/Python",
+      "variant": "digit_offset",
+      "input_count": 1999,
+      "constraint": "-999 <= n <= 999",
+      "oracle_equivalent": false,
+      "candidate_source": "def sum_of_digits(n: int) -> int:\n    \"\"\"\n    Find the sum of digits of a number.\n    >>> sum_of_digits(12345)\n    15\n    >>> sum_of_digits(123)\n    6\n    >>> sum_of_digits(-123)\n    6\n    >>> sum_of_digits(0)\n    0\n    \"\"\"\n    n = abs(n)\n    res = 0\n    while n > 0:\n        res += n % 10 + 1\n        n //= 10\n    return res\n",
+      "analysis": {
+        "status": "different",
+        "inputs": {
+          "n": -10
+        },
+        "old": {
+          "kind": "return",
+          "value": 1,
+          "type": "int",
+          "line": 18
+        },
+        "new": {
+          "kind": "return",
+          "value": 3,
+          "type": "int",
+          "line": 18
+        },
+        "replay": {
+          "verified": true,
+          "old": {
+            "kind": "return",
+            "value": 1,
+            "type": "int",
+            "trace": [
+              13,
+              14,
+              15,
+              16,
+              17,
+              15,
+              16,
+              17,
+              15,
+              18
+            ]
+          },
+          "new": {
+            "kind": "return",
+            "value": 3,
+            "type": "int",
+            "trace": [
+              13,
+              14,
+              15,
+              16,
+              17,
+              15,
+              16,
+              17,
+              15,
+              18
+            ]
+          }
+        },
+        "scope": "completed paths",
+        "paths": [
+          1,
+          1
+        ],
+        "input_types": {
+          "n": "int"
+        },
+        "string_domain": null,
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 13,
+              "solver_checks": 21,
+              "pruned": 1,
+              "merged": 3,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 0,
+              "sequence_elements": 0
+            },
+            {
+              "states": 13,
+              "solver_checks": 21,
+              "pruned": 1,
+              "merged": 3,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 0,
+              "sequence_elements": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.100081
         }
       }
     }
@@ -12318,7 +12309,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.003278
+          "elapsed_seconds": 0.003293
         }
       }
     },
@@ -12373,7 +12364,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.003864
+          "elapsed_seconds": 0.00416
         }
       }
     },
@@ -12427,7 +12418,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.002649
+          "elapsed_seconds": 0.002818
         }
       }
     },
@@ -12482,7 +12473,7 @@
             [],
             []
           ],
-          "elapsed_seconds": 0.002004
+          "elapsed_seconds": 0.001899
         }
       }
     }

@@ -13,6 +13,13 @@ def main():
     parser.add_argument('--type', action='append', default=[], metavar='NAME=TYPE', help='Explicit int/bool/str/list[int] input domain')
     parser.add_argument('--assume', default='True', help='Boolean input constraint using parameter names')
     parser.add_argument('--timeout', type=int, default=5000, help='Milliseconds per SMT check')
+    parser.add_argument('--auto-budget', action='store_true', help='Retry with increasing bounds in isolated workers')
+    parser.add_argument('--total-timeout', type=float, default=30.0, help='Total wall seconds for auto-budget mode')
+    parser.add_argument('--max-attempts', type=int, default=4)
+    parser.add_argument('--max-call-bound', type=int)
+    parser.add_argument('--max-loop-bound', type=int)
+    parser.add_argument('--max-sequence-bound', type=int)
+    parser.add_argument('--max-query-timeout', type=int, help='Maximum milliseconds per query during retries')
     parser.add_argument('--call-bound', type=int, default=8)
     parser.add_argument('--sequence-bound', type=int, default=16)
     parser.add_argument('--loop-bound', type=int, default=16)
@@ -35,7 +42,10 @@ def main():
     result = compare(args.old, args.new, args.function, args.assume, args.timeout,
                      loop_bound=args.loop_bound, max_states=args.max_states, max_pairs=args.max_pairs,
                      prune=not args.no_prune, merge=not args.no_merge, summaries=not args.no_summaries,
-                     export=args.export_test, accelerate=not args.no_accelerate, parameter_types=parameter_types, call_bound=args.call_bound, sequence_bound=args.sequence_bound)
+                     export=args.export_test, accelerate=not args.no_accelerate, parameter_types=parameter_types, call_bound=args.call_bound, sequence_bound=args.sequence_bound, adaptive=args.auto_budget, total_timeout=args.total_timeout,
+                     max_attempts=args.max_attempts, max_call_bound=args.max_call_bound,
+                     max_loop_bound=args.max_loop_bound, max_sequence_bound=args.max_sequence_bound,
+                     max_query_timeout=args.max_query_timeout)
     print(json.dumps(result, ensure_ascii=False, indent=2))
     return {'equivalent': 0, 'different': 1}.get(result['status'], 2)
 

@@ -1,7 +1,7 @@
 {
   "passed": true,
   "python": "3.9.6",
-  "unit_tests": 105,
+  "unit_tests": 115,
   "benchmark_cases": 26,
   "ablation_runs": 17,
   "exhaustive_generated_pairs": 80,
@@ -47,5 +47,11 @@
     "equivalent": 13,
     "different": 13
   },
-  "elapsed_seconds": 75.047
+  "budget_data": {
+    "cases": 8,
+    "resolved_incomplete": 6,
+    "remaining_incomplete": 1,
+    "already_complete": 1
+  },
+  "elapsed_seconds": 80.708
 }

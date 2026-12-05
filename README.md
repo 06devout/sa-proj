@@ -30,6 +30,7 @@ python3 -m venv .venv
 - [实际实验表](results/RESULTS.md) 展示逐案例结果和消融数据。
 - [完整性核对表](VALIDATION.md) 对应每项交付与验证证据。
 - [序列和递归的真实案例](results/DOMAINS.md) 对照完整有限域真值表核查实现。
+- [自动预算实验](results/BUDGETS.md) 比较同一输入域在提高预算前后的完成情况。
 - [验证摘要](results/verification.json) 与 [测试日志](results/tests.txt) 保存本地实际运行记录。
 
 GitHub Actions 配置在 Python 3.9 和 3.12 的 Ubuntu 环境执行同一验证命令。仓库中的运行记录来自本地环境，远程 CI 结果需以 Actions 实际执行为准。
@@ -180,3 +181,20 @@ API 使用 parameter_types={'x': 'int'}，也支持 bool、str 和 list[int]。�
 ```
 
 API 对应参数为 call_bound 和 sequence_bound。无界输入上的 incomplete 可以通过符合实际需求的输入约束或更高预算进一步分析，展开上限本身不会被当作输入假设。
+
+## 自动增长分析预算
+
+已有上限可以直接调整，例如 --call-bound 32、--loop-bound 64、--sequence-bound 64。自动模式会从当前值逐级翻倍，直到得到明确结果、达到上限或用尽总时间。
+
+```sh
+.venv/bin/python semdiff.py examples/recursive_before.py examples/recursive_after.py \
+  --function fib --assume '0 <= n <= 10' --auto-budget --total-timeout 30
+```
+
+API 使用 adaptive=True、total_timeout=30。默认最多进行四次分析，调用、循环、序列上限分别增至 64、128、128，单次 SMT 查询最多增至 20000 毫秒。可用 --max-attempts、--max-call-bound、--max-loop-bound、--max-sequence-bound 和 --max-query-timeout 调整。状态数与路径对上限仍保持用户指定值。
+
+总时间以秒计，单次查询时间以毫秒计。每次分析在独立进程中运行，总预算耗尽后终止工作进程及其子进程。单次模式保持原有行为；总时间限制适用于自动模式。输出 adaptive.attempts 记录每轮预算、状态和耗时，并记录停止原因。
+
+所有重试使用相同源码快照、相同参数类型和相同输入约束。输出保存源码哈希，既不会通过收紧输入域来消除未完成，也不会把达到上限当作等价证明。无界 n、任意长列表及尚未建模的输入形式仍可能返回 incomplete。
+
+当前实验中，六个有限域案例从 incomplete 变为 equivalent，包含更深 Fibonacci、24 元素列表、24 字符字符串与非线性循环。一个已完成案例只运行一次，无界控制案例继续返回 incomplete。逐轮记录见 results/budgets.json。

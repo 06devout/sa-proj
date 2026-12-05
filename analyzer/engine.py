@@ -490,7 +490,9 @@ class Executor:
             self.truncated = []
             try:
                 outcomes = self.function(fn, dict(zip([n for n, _ in spec], formal)))
-                summary = Summary(formal, outcomes, self.truncated)
+                uncovered = z3.simplify(z3.Or(*self.truncated))
+                regions = [] if z3.is_false(uncovered) else [uncovered]
+                summary = Summary(formal, outcomes, regions)
             finally:
                 self.truncated = previous
                 self.pending_truncations = previous_pending
@@ -509,9 +511,9 @@ class Executor:
             fail(node, 'helper returns must share one type')
         substitutions = list(zip(summary.parameters, args))
         def substitute(value):
-            return z3.substitute(value, *substitutions) if substitutions else value
-        # Conservatively retain truncations even when the call is in a short-circuited expression.
-        self.pending_truncations.extend(substitute(guard) for guard in summary.truncated)
+            return z3.simplify(z3.substitute(value, *substitutions)) if substitutions else value
+        # Guard helper coverage with the actual evaluation context of this call.
+        self.pending_truncations.extend(z3.And(path, substitute(guard)) for guard in summary.truncated)
         self.pending_errors.extend((z3.And(path, substitute(out.guard)), out.value) for out in summary.outcomes if out.kind == 'exception')
         if not normal:
             return self.placeholder(fn)  # Every completed call raises; this value is unreachable.

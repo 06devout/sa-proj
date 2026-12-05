@@ -1,0 +1,1654 @@
+{
+  "summary": {
+    "cases": 8,
+    "resolved_incomplete": 6,
+    "remaining_incomplete": 1,
+    "already_complete": 1
+  },
+  "cases": [
+    {
+      "name": "recursive_counter",
+      "old": "def f(n: int):\n if n == 0:\n  return 0\n return 1 + f(n-1)",
+      "new": "def f(n: int):\n return n",
+      "function": "f",
+      "assume": "0 <= n <= 24",
+      "expected": "equivalent",
+      "baseline": {
+        "status": "incomplete",
+        "reason": "Execution coverage remains incomplete under the configured bounds",
+        "loop_bound": 16,
+        "call_bound": 8,
+        "sequence_bound": 16,
+        "paths": [
+          2,
+          1
+        ],
+        "uncovered_inputs": {
+          "n": 8
+        },
+        "input_types": {
+          "n": "int"
+        },
+        "string_domain": null,
+        "stats": {
+          "pair_checks": 2,
+          "pairs_considered": 2,
+          "versions": [
+            {
+              "states": 24,
+              "solver_checks": 24,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 7,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 1,
+              "sequence_elements": 0
+            },
+            {
+              "states": 1,
+              "solver_checks": 1,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 0,
+              "sequence_elements": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.177184
+        },
+        "adaptive": {
+          "attempts": [
+            {
+              "attempt": 1,
+              "limits": {
+                "call_bound": 8,
+                "loop_bound": 16,
+                "sequence_bound": 16,
+                "timeout": 500
+              },
+              "status": "incomplete",
+              "elapsed_seconds": 0.176635,
+              "reason": "Execution coverage remains incomplete under the configured bounds",
+              "uncovered_inputs": {
+                "n": 8
+              }
+            }
+          ],
+          "stop_reason": "max_attempts",
+          "total_timeout": 20,
+          "max_attempts": 1,
+          "caps": {
+            "call_bound": 64,
+            "loop_bound": 128,
+            "sequence_bound": 128,
+            "timeout": 20000
+          },
+          "elapsed_seconds": 0.177184,
+          "source_paths": {
+            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/old.py",
+            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/new.py"
+          },
+          "source_sha256": {
+            "old": "8ebe5f2a5b3bc5ae8f6fc922e8ddad9eca44f88a78eea0e4b7d59b56752697d3",
+            "new": "8ade575962ee2575eeb678c790ae5129fc92f0e580d2fdc864204a131ae78b86"
+          },
+          "assume": "0 <= n <= 24"
+        }
+      },
+      "adaptive": {
+        "status": "equivalent",
+        "scope": "all inputs satisfying the constraint",
+        "paths": [
+          2,
+          1
+        ],
+        "input_types": {
+          "n": "int"
+        },
+        "string_domain": null,
+        "stats": {
+          "pair_checks": 2,
+          "pairs_considered": 2,
+          "versions": [
+            {
+              "states": 96,
+              "solver_checks": 96,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 31,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 1,
+              "sequence_elements": 0
+            },
+            {
+              "states": 1,
+              "solver_checks": 1,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 0,
+              "sequence_elements": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.548723
+        },
+        "adaptive": {
+          "attempts": [
+            {
+              "attempt": 1,
+              "limits": {
+                "call_bound": 8,
+                "loop_bound": 16,
+                "sequence_bound": 16,
+                "timeout": 500
+              },
+              "status": "incomplete",
+              "elapsed_seconds": 0.176045,
+              "reason": "Execution coverage remains incomplete under the configured bounds",
+              "uncovered_inputs": {
+                "n": 8
+              }
+            },
+            {
+              "attempt": 2,
+              "limits": {
+                "call_bound": 16,
+                "loop_bound": 32,
+                "sequence_bound": 32,
+                "timeout": 1000
+              },
+              "status": "incomplete",
+              "elapsed_seconds": 0.179913,
+              "reason": "Execution coverage remains incomplete under the configured bounds",
+              "uncovered_inputs": {
+                "n": 16
+              }
+            },
+            {
+              "attempt": 3,
+              "limits": {
+                "call_bound": 32,
+                "loop_bound": 64,
+                "sequence_bound": 64,
+                "timeout": 2000
+              },
+              "status": "equivalent",
+              "elapsed_seconds": 0.191903
+            }
+          ],
+          "stop_reason": "conclusive_result",
+          "total_timeout": 20,
+          "max_attempts": 4,
+          "caps": {
+            "call_bound": 64,
+            "loop_bound": 128,
+            "sequence_bound": 128,
+            "timeout": 20000
+          },
+          "elapsed_seconds": 0.548723,
+          "source_paths": {
+            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/old.py",
+            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/new.py"
+          },
+          "source_sha256": {
+            "old": "8ebe5f2a5b3bc5ae8f6fc922e8ddad9eca44f88a78eea0e4b7d59b56752697d3",
+            "new": "8ade575962ee2575eeb678c790ae5129fc92f0e580d2fdc864204a131ae78b86"
+          },
+          "assume": "0 <= n <= 24"
+        }
+      }
+    },
+    {
+      "name": "HumanEval/55_fib",
+      "old": "\n\ndef fib(n: int):\n    \"\"\"Return n-th Fibonacci number.\n    >>> fib(10)\n    55\n    >>> fib(1)\n    1\n    >>> fib(8)\n    21\n    \"\"\"\n    if n == 0:\n        return 0\n    if n == 1:\n        return 1\n    return fib(n - 1) + fib(n - 2)\n",
+      "new": "def fib(n: int):\n a,b = 0,1\n for i in range(n):\n  a,b = b,a+b\n return a",
+      "function": "fib",
+      "assume": "0 <= n <= 10",
+      "expected": "equivalent",
+      "baseline": {
+        "status": "incomplete",
+        "reason": "Execution coverage remains incomplete under the configured bounds",
+        "loop_bound": 16,
+        "call_bound": 8,
+        "sequence_bound": 16,
+        "paths": [
+          3,
+          2
+        ],
+        "uncovered_inputs": {
+          "n": 10
+        },
+        "input_types": {
+          "n": "int"
+        },
+        "string_domain": null,
+        "stats": {
+          "pair_checks": 5,
+          "pairs_considered": 6,
+          "versions": [
+            {
+              "states": 48,
+              "solver_checks": 48,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 7,
+              "summary_hits": 7,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 2,
+              "sequence_elements": 0
+            },
+            {
+              "states": 14,
+              "solver_checks": 36,
+              "pruned": 1,
+              "merged": 9,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 0,
+              "sequence_elements": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.273037
+        },
+        "adaptive": {
+          "attempts": [
+            {
+              "attempt": 1,
+              "limits": {
+                "call_bound": 8,
+                "loop_bound": 16,
+                "sequence_bound": 16,
+                "timeout": 500
+              },
+              "status": "incomplete",
+              "elapsed_seconds": 0.272333,
+              "reason": "Execution coverage remains incomplete under the configured bounds",
+              "uncovered_inputs": {
+                "n": 10
+              }
+            }
+          ],
+          "stop_reason": "max_attempts",
+          "total_timeout": 20,
+          "max_attempts": 1,
+          "caps": {
+            "call_bound": 64,
+            "loop_bound": 128,
+            "sequence_bound": 128,
+            "timeout": 20000
+          },
+          "elapsed_seconds": 0.273037,
+          "source_paths": {
+            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/old.py",
+            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/new.py"
+          },
+          "source_sha256": {
+            "old": "7e356c143a95810a3ea9e53b282dd24ba7c5f84118be608d62a56fcb5badc746",
+            "new": "2ea3c01d0a4e4a58cb6da0642ba9cd18be37432ccae7f0ddc70250aec0a47d5b"
+          },
+          "assume": "0 <= n <= 10"
+        }
+      },
+      "adaptive": {
+        "status": "equivalent",
+        "scope": "all inputs satisfying the constraint",
+        "paths": [
+          3,
+          2
+        ],
+        "input_types": {
+          "n": "int"
+        },
+        "string_domain": null,
+        "stats": {
+          "pair_checks": 5,
+          "pairs_considered": 6,
+          "versions": [
+            {
+              "states": 96,
+              "solver_checks": 96,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 15,
+              "summary_hits": 15,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 2,
+              "sequence_elements": 0
+            },
+            {
+              "states": 14,
+              "solver_checks": 36,
+              "pruned": 1,
+              "merged": 9,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 0,
+              "sequence_elements": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.571398
+        },
+        "adaptive": {
+          "attempts": [
+            {
+              "attempt": 1,
+              "limits": {
+                "call_bound": 8,
+                "loop_bound": 16,
+                "sequence_bound": 16,
+                "timeout": 500
+              },
+              "status": "incomplete",
+              "elapsed_seconds": 0.276677,
+              "reason": "Execution coverage remains incomplete under the configured bounds",
+              "uncovered_inputs": {
+                "n": 10
+              }
+            },
+            {
+              "attempt": 2,
+              "limits": {
+                "call_bound": 16,
+                "loop_bound": 32,
+                "sequence_bound": 32,
+                "timeout": 1000
+              },
+              "status": "equivalent",
+              "elapsed_seconds": 0.29394
+            }
+          ],
+          "stop_reason": "conclusive_result",
+          "total_timeout": 20,
+          "max_attempts": 4,
+          "caps": {
+            "call_bound": 64,
+            "loop_bound": 128,
+            "sequence_bound": 128,
+            "timeout": 20000
+          },
+          "elapsed_seconds": 0.571398,
+          "source_paths": {
+            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/old.py",
+            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/new.py"
+          },
+          "source_sha256": {
+            "old": "7e356c143a95810a3ea9e53b282dd24ba7c5f84118be608d62a56fcb5badc746",
+            "new": "2ea3c01d0a4e4a58cb6da0642ba9cd18be37432ccae7f0ddc70250aec0a47d5b"
+          },
+          "assume": "0 <= n <= 10"
+        }
+      }
+    },
+    {
+      "name": "HumanEval/42_incr_list",
+      "old": "\n\ndef incr_list(l: list):\n    \"\"\"Return list with elements incremented by 1.\n    >>> incr_list([1, 2, 3])\n    [2, 3, 4]\n    >>> incr_list([5, 3, 5, 2, 3, 3, 9, 0, 123])\n    [6, 4, 6, 3, 4, 4, 10, 1, 124]\n    \"\"\"\n    return [(e + 1) for e in l]\n",
+      "new": "def incr_list(l: list[int]):\n return [1+x for x in l]",
+      "function": "incr_list",
+      "assume": "len(l) <= 24",
+      "expected": "equivalent",
+      "baseline": {
+        "status": "incomplete",
+        "reason": "Execution coverage remains incomplete under the configured bounds",
+        "loop_bound": 16,
+        "call_bound": 8,
+        "sequence_bound": 16,
+        "paths": [
+          1,
+          1
+        ],
+        "uncovered_inputs": {
+          "l": [
+            18,
+            19,
+            20,
+            21,
+            22,
+            23,
+            24,
+            25,
+            26,
+            27,
+            28,
+            29,
+            30,
+            31,
+            32,
+            33,
+            34
+          ]
+        },
+        "input_types": {
+          "l": "list[int]"
+        },
+        "string_domain": null,
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 0,
+              "sequence_elements": 16
+            },
+            {
+              "states": 1,
+              "solver_checks": 1,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 0,
+              "sequence_elements": 16
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.177926
+        },
+        "adaptive": {
+          "attempts": [
+            {
+              "attempt": 1,
+              "limits": {
+                "call_bound": 8,
+                "loop_bound": 16,
+                "sequence_bound": 16,
+                "timeout": 500
+              },
+              "status": "incomplete",
+              "elapsed_seconds": 0.177264,
+              "reason": "Execution coverage remains incomplete under the configured bounds",
+              "uncovered_inputs": {
+                "l": [
+                  18,
+                  19,
+                  20,
+                  21,
+                  22,
+                  23,
+                  24,
+                  25,
+                  26,
+                  27,
+                  28,
+                  29,
+                  30,
+                  31,
+                  32,
+                  33,
+                  34
+                ]
+              }
+            }
+          ],
+          "stop_reason": "max_attempts",
+          "total_timeout": 20,
+          "max_attempts": 1,
+          "caps": {
+            "call_bound": 64,
+            "loop_bound": 128,
+            "sequence_bound": 128,
+            "timeout": 20000
+          },
+          "elapsed_seconds": 0.177926,
+          "source_paths": {
+            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/old.py",
+            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/new.py"
+          },
+          "source_sha256": {
+            "old": "9e05f3407d2d95bb7a71e4a7377c3ec3b3621f37b60163f510de24dfa61bc444",
+            "new": "af5832252089a44c3edbf1644f6f22feb82dcec88d7e64ee56812bd39f9e6c99"
+          },
+          "assume": "len(l) <= 24"
+        }
+      },
+      "adaptive": {
+        "status": "equivalent",
+        "scope": "all inputs satisfying the constraint",
+        "paths": [
+          1,
+          1
+        ],
+        "input_types": {
+          "l": "list[int]"
+        },
+        "string_domain": null,
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 0,
+              "sequence_elements": 32
+            },
+            {
+              "states": 1,
+              "solver_checks": 1,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 0,
+              "sequence_elements": 32
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.351427
+        },
+        "adaptive": {
+          "attempts": [
+            {
+              "attempt": 1,
+              "limits": {
+                "call_bound": 8,
+                "loop_bound": 16,
+                "sequence_bound": 16,
+                "timeout": 500
+              },
+              "status": "incomplete",
+              "elapsed_seconds": 0.175506,
+              "reason": "Execution coverage remains incomplete under the configured bounds",
+              "uncovered_inputs": {
+                "l": [
+                  18,
+                  19,
+                  20,
+                  21,
+                  22,
+                  23,
+                  24,
+                  25,
+                  26,
+                  27,
+                  28,
+                  29,
+                  30,
+                  31,
+                  32,
+                  33,
+                  34
+                ]
+              }
+            },
+            {
+              "attempt": 2,
+              "limits": {
+                "call_bound": 16,
+                "loop_bound": 32,
+                "sequence_bound": 32,
+                "timeout": 1000
+              },
+              "status": "equivalent",
+              "elapsed_seconds": 0.175118
+            }
+          ],
+          "stop_reason": "conclusive_result",
+          "total_timeout": 20,
+          "max_attempts": 4,
+          "caps": {
+            "call_bound": 64,
+            "loop_bound": 128,
+            "sequence_bound": 128,
+            "timeout": 20000
+          },
+          "elapsed_seconds": 0.351427,
+          "source_paths": {
+            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/old.py",
+            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/new.py"
+          },
+          "source_sha256": {
+            "old": "9e05f3407d2d95bb7a71e4a7377c3ec3b3621f37b60163f510de24dfa61bc444",
+            "new": "af5832252089a44c3edbf1644f6f22feb82dcec88d7e64ee56812bd39f9e6c99"
+          },
+          "assume": "len(l) <= 24"
+        }
+      }
+    },
+    {
+      "name": "HumanEval/48_palindrome",
+      "old": "\n\ndef is_palindrome(text: str):\n    \"\"\"\n    Checks if given string is a palindrome\n    >>> is_palindrome('')\n    True\n    >>> is_palindrome('aba')\n    True\n    >>> is_palindrome('aaaaa')\n    True\n    >>> is_palindrome('zbcd')\n    False\n    \"\"\"\n    for i in range(len(text)):\n        if text[i] != text[len(text) - 1 - i]:\n            return False\n    return True\n",
+      "new": "def is_palindrome(text: str):\n return True",
+      "function": "is_palindrome",
+      "assume": "text == 'abcddcbaabcddcbaabcddcba'",
+      "expected": "equivalent",
+      "baseline": {
+        "status": "incomplete",
+        "reason": "Execution coverage remains incomplete under the configured bounds",
+        "loop_bound": 16,
+        "call_bound": 8,
+        "sequence_bound": 16,
+        "paths": [
+          32,
+          1
+        ],
+        "uncovered_inputs": {
+          "text": "abcddcbaabcddcbaabcddcba"
+        },
+        "input_types": {
+          "text": "str"
+        },
+        "string_domain": "ASCII",
+        "stats": {
+          "pair_checks": 32,
+          "pairs_considered": 32,
+          "versions": [
+            {
+              "states": 34,
+              "solver_checks": 68,
+              "pruned": 33,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 0,
+              "sequence_elements": 0
+            },
+            {
+              "states": 1,
+              "solver_checks": 1,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 0,
+              "sequence_elements": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.195175
+        },
+        "adaptive": {
+          "attempts": [
+            {
+              "attempt": 1,
+              "limits": {
+                "call_bound": 8,
+                "loop_bound": 16,
+                "sequence_bound": 16,
+                "timeout": 500
+              },
+              "status": "incomplete",
+              "elapsed_seconds": 0.194532,
+              "reason": "Execution coverage remains incomplete under the configured bounds",
+              "uncovered_inputs": {
+                "text": "abcddcbaabcddcbaabcddcba"
+              }
+            }
+          ],
+          "stop_reason": "max_attempts",
+          "total_timeout": 20,
+          "max_attempts": 1,
+          "caps": {
+            "call_bound": 64,
+            "loop_bound": 128,
+            "sequence_bound": 128,
+            "timeout": 20000
+          },
+          "elapsed_seconds": 0.195175,
+          "source_paths": {
+            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/old.py",
+            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/new.py"
+          },
+          "source_sha256": {
+            "old": "d86d15a8509b6cdf7a77ed0b403339bcee442f6680bf0494d89ed77be2f73ead",
+            "new": "20847646e2aff0e83cc7b30b3d5fa73c9d6d102059e3952173157e5c642d7393"
+          },
+          "assume": "text == 'abcddcbaabcddcbaabcddcba'"
+        }
+      },
+      "adaptive": {
+        "status": "equivalent",
+        "scope": "all inputs satisfying the constraint",
+        "paths": [
+          49,
+          1
+        ],
+        "input_types": {
+          "text": "str"
+        },
+        "string_domain": "ASCII",
+        "stats": {
+          "pair_checks": 48,
+          "pairs_considered": 49,
+          "versions": [
+            {
+              "states": 51,
+              "solver_checks": 101,
+              "pruned": 49,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 0,
+              "sequence_elements": 0
+            },
+            {
+              "states": 1,
+              "solver_checks": 1,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 0,
+              "sequence_elements": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.405311
+        },
+        "adaptive": {
+          "attempts": [
+            {
+              "attempt": 1,
+              "limits": {
+                "call_bound": 8,
+                "loop_bound": 16,
+                "sequence_bound": 16,
+                "timeout": 500
+              },
+              "status": "incomplete",
+              "elapsed_seconds": 0.195717,
+              "reason": "Execution coverage remains incomplete under the configured bounds",
+              "uncovered_inputs": {
+                "text": "abcddcbaabcddcbaabcddcba"
+              }
+            },
+            {
+              "attempt": 2,
+              "limits": {
+                "call_bound": 16,
+                "loop_bound": 32,
+                "sequence_bound": 32,
+                "timeout": 1000
+              },
+              "status": "equivalent",
+              "elapsed_seconds": 0.208753
+            }
+          ],
+          "stop_reason": "conclusive_result",
+          "total_timeout": 20,
+          "max_attempts": 4,
+          "caps": {
+            "call_bound": 64,
+            "loop_bound": 128,
+            "sequence_bound": 128,
+            "timeout": 20000
+          },
+          "elapsed_seconds": 0.405311,
+          "source_paths": {
+            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/old.py",
+            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/new.py"
+          },
+          "source_sha256": {
+            "old": "d86d15a8509b6cdf7a77ed0b403339bcee442f6680bf0494d89ed77be2f73ead",
+            "new": "20847646e2aff0e83cc7b30b3d5fa73c9d6d102059e3952173157e5c642d7393"
+          },
+          "assume": "text == 'abcddcbaabcddcbaabcddcba'"
+        }
+      }
+    },
+    {
+      "name": "HumanEval/27_swapcase",
+      "old": "\n\ndef flip_case(string: str) -> str:\n    \"\"\" For a given string, flip lowercase characters to uppercase and uppercase to lowercase.\n    >>> flip_case('Hello')\n    'hELLO'\n    \"\"\"\n    return string.swapcase()\n",
+      "new": "def flip_case(string: str):\n return 'aB AaB AaB AaB AaB AaB A'",
+      "function": "flip_case",
+      "assume": "string == 'Ab aAb aAb aAb aAb aAb a'",
+      "expected": "equivalent",
+      "baseline": {
+        "status": "incomplete",
+        "reason": "Execution coverage remains incomplete under the configured bounds",
+        "loop_bound": 16,
+        "call_bound": 8,
+        "sequence_bound": 16,
+        "paths": [
+          1,
+          1
+        ],
+        "uncovered_inputs": {
+          "string": "Ab aAb aAb aAb aAb aAb a"
+        },
+        "input_types": {
+          "string": "str"
+        },
+        "string_domain": "ASCII",
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 0,
+              "sequence_elements": 16
+            },
+            {
+              "states": 1,
+              "solver_checks": 1,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 0,
+              "sequence_elements": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.174653
+        },
+        "adaptive": {
+          "attempts": [
+            {
+              "attempt": 1,
+              "limits": {
+                "call_bound": 8,
+                "loop_bound": 16,
+                "sequence_bound": 16,
+                "timeout": 500
+              },
+              "status": "incomplete",
+              "elapsed_seconds": 0.173995,
+              "reason": "Execution coverage remains incomplete under the configured bounds",
+              "uncovered_inputs": {
+                "string": "Ab aAb aAb aAb aAb aAb a"
+              }
+            }
+          ],
+          "stop_reason": "max_attempts",
+          "total_timeout": 20,
+          "max_attempts": 1,
+          "caps": {
+            "call_bound": 64,
+            "loop_bound": 128,
+            "sequence_bound": 128,
+            "timeout": 20000
+          },
+          "elapsed_seconds": 0.174653,
+          "source_paths": {
+            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/old.py",
+            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/new.py"
+          },
+          "source_sha256": {
+            "old": "fa508946a76d82039a4cbee1d470837bf49795d24bcdd3ecd46a6c5cb25d8582",
+            "new": "d229ef57e94da6c7034d47998bf2a0031afbb5dcab74828a8c119740da294c58"
+          },
+          "assume": "string == 'Ab aAb aAb aAb aAb aAb a'"
+        }
+      },
+      "adaptive": {
+        "status": "equivalent",
+        "scope": "all inputs satisfying the constraint",
+        "paths": [
+          1,
+          1
+        ],
+        "input_types": {
+          "string": "str"
+        },
+        "string_domain": "ASCII",
+        "stats": {
+          "pair_checks": 1,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 2,
+              "solver_checks": 2,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 0,
+              "sequence_elements": 32
+            },
+            {
+              "states": 1,
+              "solver_checks": 1,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 0,
+              "sequence_elements": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.370782
+        },
+        "adaptive": {
+          "attempts": [
+            {
+              "attempt": 1,
+              "limits": {
+                "call_bound": 8,
+                "loop_bound": 16,
+                "sequence_bound": 16,
+                "timeout": 500
+              },
+              "status": "incomplete",
+              "elapsed_seconds": 0.174523,
+              "reason": "Execution coverage remains incomplete under the configured bounds",
+              "uncovered_inputs": {
+                "string": "Ab aAb aAb aAb aAb aAb a"
+              }
+            },
+            {
+              "attempt": 2,
+              "limits": {
+                "call_bound": 16,
+                "loop_bound": 32,
+                "sequence_bound": 32,
+                "timeout": 1000
+              },
+              "status": "equivalent",
+              "elapsed_seconds": 0.195476
+            }
+          ],
+          "stop_reason": "conclusive_result",
+          "total_timeout": 20,
+          "max_attempts": 4,
+          "caps": {
+            "call_bound": 64,
+            "loop_bound": 128,
+            "sequence_bound": 128,
+            "timeout": 20000
+          },
+          "elapsed_seconds": 0.370782,
+          "source_paths": {
+            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/old.py",
+            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/new.py"
+          },
+          "source_sha256": {
+            "old": "fa508946a76d82039a4cbee1d470837bf49795d24bcdd3ecd46a6c5cb25d8582",
+            "new": "d229ef57e94da6c7034d47998bf2a0031afbb5dcab74828a8c119740da294c58"
+          },
+          "assume": "string == 'Ab aAb aAb aAb aAb aAb a'"
+        }
+      }
+    },
+    {
+      "name": "exponential_loop",
+      "old": "def f(n: int):\n i = 0\n value = 1\n while i < n:\n  value *= 2\n  i += 1\n return value",
+      "new": "def f(n: int):\n value = 1\n for i in range(n):\n  value = 2 * value\n return value",
+      "function": "f",
+      "assume": "0 <= n <= 24",
+      "expected": "equivalent",
+      "baseline": {
+        "status": "incomplete",
+        "reason": "Execution coverage remains incomplete under the configured bounds",
+        "loop_bound": 16,
+        "call_bound": 8,
+        "sequence_bound": 16,
+        "paths": [
+          1,
+          2
+        ],
+        "uncovered_inputs": {
+          "n": 17
+        },
+        "input_types": {
+          "n": "int"
+        },
+        "string_domain": null,
+        "stats": {
+          "pair_checks": 2,
+          "pairs_considered": 2,
+          "versions": [
+            {
+              "states": 38,
+              "solver_checks": 72,
+              "pruned": 0,
+              "merged": 16,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 0,
+              "sequence_elements": 0
+            },
+            {
+              "states": 21,
+              "solver_checks": 55,
+              "pruned": 0,
+              "merged": 15,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 0,
+              "sequence_elements": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.193786
+        },
+        "adaptive": {
+          "attempts": [
+            {
+              "attempt": 1,
+              "limits": {
+                "call_bound": 8,
+                "loop_bound": 16,
+                "sequence_bound": 16,
+                "timeout": 500
+              },
+              "status": "incomplete",
+              "elapsed_seconds": 0.193154,
+              "reason": "Execution coverage remains incomplete under the configured bounds",
+              "uncovered_inputs": {
+                "n": 17
+              }
+            }
+          ],
+          "stop_reason": "max_attempts",
+          "total_timeout": 20,
+          "max_attempts": 1,
+          "caps": {
+            "call_bound": 64,
+            "loop_bound": 128,
+            "sequence_bound": 128,
+            "timeout": 20000
+          },
+          "elapsed_seconds": 0.193786,
+          "source_paths": {
+            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/old.py",
+            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/new.py"
+          },
+          "source_sha256": {
+            "old": "20f62ebd5cfbd51122ef103c86a0879f500850d8a9748d4f0e7707aef481435e",
+            "new": "9f5e627adaf25c08d210a9c28632bfd0342a4ef96801c01b88b0faef116324ef"
+          },
+          "assume": "0 <= n <= 24"
+        }
+      },
+      "adaptive": {
+        "status": "equivalent",
+        "scope": "all inputs satisfying the constraint",
+        "paths": [
+          1,
+          2
+        ],
+        "input_types": {
+          "n": "int"
+        },
+        "string_domain": null,
+        "stats": {
+          "pair_checks": 2,
+          "pairs_considered": 2,
+          "versions": [
+            {
+              "states": 54,
+              "solver_checks": 104,
+              "pruned": 1,
+              "merged": 24,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 0,
+              "sequence_elements": 0
+            },
+            {
+              "states": 29,
+              "solver_checks": 79,
+              "pruned": 1,
+              "merged": 23,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 0,
+              "sequence_elements": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.399129
+        },
+        "adaptive": {
+          "attempts": [
+            {
+              "attempt": 1,
+              "limits": {
+                "call_bound": 8,
+                "loop_bound": 16,
+                "sequence_bound": 16,
+                "timeout": 500
+              },
+              "status": "incomplete",
+              "elapsed_seconds": 0.192041,
+              "reason": "Execution coverage remains incomplete under the configured bounds",
+              "uncovered_inputs": {
+                "n": 17
+              }
+            },
+            {
+              "attempt": 2,
+              "limits": {
+                "call_bound": 16,
+                "loop_bound": 32,
+                "sequence_bound": 32,
+                "timeout": 1000
+              },
+              "status": "equivalent",
+              "elapsed_seconds": 0.206291
+            }
+          ],
+          "stop_reason": "conclusive_result",
+          "total_timeout": 20,
+          "max_attempts": 4,
+          "caps": {
+            "call_bound": 64,
+            "loop_bound": 128,
+            "sequence_bound": 128,
+            "timeout": 20000
+          },
+          "elapsed_seconds": 0.399129,
+          "source_paths": {
+            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/old.py",
+            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/new.py"
+          },
+          "source_sha256": {
+            "old": "20f62ebd5cfbd51122ef103c86a0879f500850d8a9748d4f0e7707aef481435e",
+            "new": "9f5e627adaf25c08d210a9c28632bfd0342a4ef96801c01b88b0faef116324ef"
+          },
+          "assume": "0 <= n <= 24"
+        }
+      }
+    },
+    {
+      "name": "already_complete",
+      "old": "def f(n: int):\n return n+1",
+      "new": "def f(n: int):\n return 1+n",
+      "function": "f",
+      "assume": "True",
+      "expected": "equivalent",
+      "baseline": {
+        "status": "equivalent",
+        "scope": "all inputs satisfying the constraint",
+        "paths": [
+          1,
+          1
+        ],
+        "input_types": {
+          "n": "int"
+        },
+        "string_domain": null,
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 1,
+              "solver_checks": 1,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 0,
+              "sequence_elements": 0
+            },
+            {
+              "states": 1,
+              "solver_checks": 1,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 0,
+              "sequence_elements": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.16788
+        },
+        "adaptive": {
+          "attempts": [
+            {
+              "attempt": 1,
+              "limits": {
+                "call_bound": 8,
+                "loop_bound": 16,
+                "sequence_bound": 16,
+                "timeout": 500
+              },
+              "status": "equivalent",
+              "elapsed_seconds": 0.167239
+            }
+          ],
+          "stop_reason": "conclusive_result",
+          "total_timeout": 20,
+          "max_attempts": 1,
+          "caps": {
+            "call_bound": 64,
+            "loop_bound": 128,
+            "sequence_bound": 128,
+            "timeout": 20000
+          },
+          "elapsed_seconds": 0.16788,
+          "source_paths": {
+            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/old.py",
+            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/new.py"
+          },
+          "source_sha256": {
+            "old": "528e03cde56379bd70911f6b22eda3f81089da5afe8f3ac3293922c4bf1acc6b",
+            "new": "4d6c3b640161ade3d30be9fb090a99a5e9f73db854f9472c9ae13661c0f72a06"
+          },
+          "assume": "True"
+        }
+      },
+      "adaptive": {
+        "status": "equivalent",
+        "scope": "all inputs satisfying the constraint",
+        "paths": [
+          1,
+          1
+        ],
+        "input_types": {
+          "n": "int"
+        },
+        "string_domain": null,
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 1,
+              "solver_checks": 1,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 0,
+              "sequence_elements": 0
+            },
+            {
+              "states": 1,
+              "solver_checks": 1,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 0,
+              "sequence_elements": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.167891
+        },
+        "adaptive": {
+          "attempts": [
+            {
+              "attempt": 1,
+              "limits": {
+                "call_bound": 8,
+                "loop_bound": 16,
+                "sequence_bound": 16,
+                "timeout": 500
+              },
+              "status": "equivalent",
+              "elapsed_seconds": 0.167065
+            }
+          ],
+          "stop_reason": "conclusive_result",
+          "total_timeout": 20,
+          "max_attempts": 4,
+          "caps": {
+            "call_bound": 64,
+            "loop_bound": 128,
+            "sequence_bound": 128,
+            "timeout": 20000
+          },
+          "elapsed_seconds": 0.167891,
+          "source_paths": {
+            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/old.py",
+            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/new.py"
+          },
+          "source_sha256": {
+            "old": "528e03cde56379bd70911f6b22eda3f81089da5afe8f3ac3293922c4bf1acc6b",
+            "new": "4d6c3b640161ade3d30be9fb090a99a5e9f73db854f9472c9ae13661c0f72a06"
+          },
+          "assume": "True"
+        }
+      }
+    },
+    {
+      "name": "unbounded_control",
+      "old": "def f(n: int):\n while True:\n  pass",
+      "new": "def f(n: int):\n while True:\n  pass",
+      "function": "f",
+      "assume": "True",
+      "expected": "incomplete",
+      "baseline": {
+        "status": "incomplete",
+        "reason": "Execution coverage remains incomplete under the configured bounds",
+        "loop_bound": 16,
+        "call_bound": 8,
+        "sequence_bound": 16,
+        "paths": [
+          0,
+          0
+        ],
+        "uncovered_inputs": {
+          "n": 0
+        },
+        "input_types": {
+          "n": "int"
+        },
+        "string_domain": null,
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [
+            {
+              "states": 17,
+              "solver_checks": 34,
+              "pruned": 17,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 0,
+              "sequence_elements": 0
+            },
+            {
+              "states": 17,
+              "solver_checks": 34,
+              "pruned": 17,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 0,
+              "sequence_elements": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.173768
+        },
+        "adaptive": {
+          "attempts": [
+            {
+              "attempt": 1,
+              "limits": {
+                "call_bound": 8,
+                "loop_bound": 16,
+                "sequence_bound": 16,
+                "timeout": 500
+              },
+              "status": "incomplete",
+              "elapsed_seconds": 0.173113,
+              "reason": "Execution coverage remains incomplete under the configured bounds",
+              "uncovered_inputs": {
+                "n": 0
+              }
+            }
+          ],
+          "stop_reason": "max_attempts",
+          "total_timeout": 20,
+          "max_attempts": 1,
+          "caps": {
+            "call_bound": 64,
+            "loop_bound": 128,
+            "sequence_bound": 128,
+            "timeout": 20000
+          },
+          "elapsed_seconds": 0.173768,
+          "source_paths": {
+            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/old.py",
+            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/new.py"
+          },
+          "source_sha256": {
+            "old": "0a87ada3b3a7b00517b39483352f2306ff2aa1994f42b5890429e0b86912f0cf",
+            "new": "0a87ada3b3a7b00517b39483352f2306ff2aa1994f42b5890429e0b86912f0cf"
+          },
+          "assume": "True"
+        }
+      },
+      "adaptive": {
+        "status": "incomplete",
+        "reason": "Execution coverage remains incomplete under the configured bounds",
+        "loop_bound": 128,
+        "call_bound": 64,
+        "sequence_bound": 128,
+        "paths": [
+          0,
+          0
+        ],
+        "uncovered_inputs": {
+          "n": 0
+        },
+        "input_types": {
+          "n": "int"
+        },
+        "string_domain": null,
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [
+            {
+              "states": 129,
+              "solver_checks": 258,
+              "pruned": 129,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 0,
+              "sequence_elements": 0
+            },
+            {
+              "states": 129,
+              "solver_checks": 258,
+              "pruned": 129,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 0,
+              "sequence_elements": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.755142
+        },
+        "adaptive": {
+          "attempts": [
+            {
+              "attempt": 1,
+              "limits": {
+                "call_bound": 8,
+                "loop_bound": 16,
+                "sequence_bound": 16,
+                "timeout": 500
+              },
+              "status": "incomplete",
+              "elapsed_seconds": 0.185522,
+              "reason": "Execution coverage remains incomplete under the configured bounds",
+              "uncovered_inputs": {
+                "n": 0
+              }
+            },
+            {
+              "attempt": 2,
+              "limits": {
+                "call_bound": 16,
+                "loop_bound": 32,
+                "sequence_bound": 32,
+                "timeout": 1000
+              },
+              "status": "incomplete",
+              "elapsed_seconds": 0.177325,
+              "reason": "Execution coverage remains incomplete under the configured bounds",
+              "uncovered_inputs": {
+                "n": 0
+              }
+            },
+            {
+              "attempt": 3,
+              "limits": {
+                "call_bound": 32,
+                "loop_bound": 64,
+                "sequence_bound": 64,
+                "timeout": 2000
+              },
+              "status": "incomplete",
+              "elapsed_seconds": 0.185618,
+              "reason": "Execution coverage remains incomplete under the configured bounds",
+              "uncovered_inputs": {
+                "n": 0
+              }
+            },
+            {
+              "attempt": 4,
+              "limits": {
+                "call_bound": 64,
+                "loop_bound": 128,
+                "sequence_bound": 128,
+                "timeout": 4000
+              },
+              "status": "incomplete",
+              "elapsed_seconds": 0.205796,
+              "reason": "Execution coverage remains incomplete under the configured bounds",
+              "uncovered_inputs": {
+                "n": 0
+              }
+            }
+          ],
+          "stop_reason": "max_attempts",
+          "total_timeout": 20,
+          "max_attempts": 4,
+          "caps": {
+            "call_bound": 64,
+            "loop_bound": 128,
+            "sequence_bound": 128,
+            "timeout": 20000
+          },
+          "elapsed_seconds": 0.755142,
+          "source_paths": {
+            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/old.py",
+            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/new.py"
+          },
+          "source_sha256": {
+            "old": "0a87ada3b3a7b00517b39483352f2306ff2aa1994f42b5890429e0b86912f0cf",
+            "new": "0a87ada3b3a7b00517b39483352f2306ff2aa1994f42b5890429e0b86912f0cf"
+          },
+          "assume": "True"
+        }
+      }
+    }
+  ]
+}

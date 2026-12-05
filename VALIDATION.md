@@ -52,3 +52,9 @@ tests/test_extensions.py 对推断输入域、显式类型覆盖、元组同时�
 tests/test_strings_recursion.py 与 tests/test_integer_lists.py 核对 ASCII 文字、转义和 NUL、索引异常、切片、替换、大小写、字符转换、生成器短路、只读别名、列表返回、递归和预算相关摘要缓存。列表原地写入、无法完整求值的输入约束会被拒绝。
 
 scripts/validate_domains.py 对另 13 个真实函数枚举 363 行输入，构造独立 CPython 真值表程序。13 次等价证明与 13 次错误表差异检测全部通过。完整声明域及结果见[序列与递归外部核查](results/DOMAINS.md)。该检查已纳入一键验证。
+
+## 自动预算验证
+
+tests/test_budgets.py 验证预算增长、停止条件、总墙钟超时、非法配置、工作进程异常、冻结源码快照、相同输入约束、独立反例导出，以及短路跳过部分调用时无需额外预算。
+
+scripts/evaluate_budgets.py 已接入一键验证。八组实验中，六组有限域未完成案例变为等价，一组已完成控制案例不重试，一组无界控制案例保留未完成。每组基线和自动模式均使用相同源码哈希与输入约束。详见[预算实验](results/BUDGETS.md)。

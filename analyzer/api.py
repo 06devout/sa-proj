@@ -59,7 +59,19 @@ def differs(left, right):
 
 def compare(old, new, function, assume='True', timeout=5000, *, loop_bound=16,
             max_states=20000, max_pairs=100000, prune=True, merge=True, summaries=True,
-            export=None, accelerate=True, parameter_types=None, call_bound=8, sequence_bound=16):
+            export=None, accelerate=True, parameter_types=None, call_bound=8, sequence_bound=16,
+            adaptive=False, total_timeout=30.0, max_attempts=4, max_call_bound=None,
+            max_loop_bound=None, max_sequence_bound=None, max_query_timeout=None):
+    if adaptive:
+        from .budgets import compare_adaptive
+        arguments = dict(old=str(old), new=str(new), function=function, assume=assume, timeout=timeout,
+                         loop_bound=loop_bound, max_states=max_states, max_pairs=max_pairs, prune=prune,
+                         merge=merge, summaries=summaries, export=str(export) if export else None,
+                         accelerate=accelerate, parameter_types=parameter_types, call_bound=call_bound,
+                         sequence_bound=sequence_bound)
+        return compare_adaptive(arguments, total_timeout=total_timeout, max_attempts=max_attempts,
+                                max_call_bound=max_call_bound, max_loop_bound=max_loop_bound,
+                                max_sequence_bound=max_sequence_bound, max_query_timeout=max_query_timeout)
     started = time.perf_counter()
     stats = {'pair_checks': 0, 'pairs_considered': 0}
     executors = []
