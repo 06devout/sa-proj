@@ -10,6 +10,7 @@ import sys
 import tempfile
 import time
 
+from .modules import load_source
 from .engine import Options, Program, Unsupported
 from .replay import export_test
 
@@ -51,6 +52,10 @@ def _run_attempt(arguments, timeout):
     if not isinstance(result, dict) or result.get('status') not in {
             'equivalent', 'different', 'empty_domain', 'incomplete', 'unknown', 'unsupported', 'validation_failed'}:
         raise RuntimeError('Adaptive worker returned an invalid result')
+    for field in ('inputs', 'uncovered_inputs'):
+        for name, kind in result.get('input_types', {}).items():
+            if kind == 'dict[int,int]' and name in result.get(field, {}):
+                result[field][name] = {int(k): v for k, v in result[field][name].items()}
     return result
 
 
@@ -60,6 +65,8 @@ def compare_adaptive(arguments, *, total_timeout=30.0, max_attempts=4,
     arguments = dict(arguments)
     if isinstance(arguments.get('parameter_types'), dict):
         arguments['parameter_types'] = dict(arguments['parameter_types'])
+    if isinstance(arguments.get('files'), dict):
+        arguments['files'] = dict(arguments['files'])
     started = time.perf_counter()
     source_paths = {key: arguments[key] for key in ('old', 'new')}
     source_hashes = {}
@@ -72,6 +79,7 @@ def compare_adaptive(arguments, *, total_timeout=30.0, max_attempts=4,
 
     def finish():
         elapsed = round(time.perf_counter() - started, 6)
+        latest['file_environment'] = arguments.get('files')
         latest.setdefault('stats', {})['elapsed_seconds'] = elapsed
         latest['adaptive'] = {'attempts': attempts, 'stop_reason': stop, 'total_timeout': total_timeout,
                               'max_attempts': max_attempts, 'caps': caps, 'elapsed_seconds': elapsed,
@@ -95,7 +103,7 @@ def compare_adaptive(arguments, *, total_timeout=30.0, max_attempts=4,
             caps[key] = explicit if explicit is not None else max(default, arguments[key])
             if type(caps[key]) is not int or caps[key] < arguments[key]:
                 raise ValueError(f'{key} cap must be at least its initial value')
-        sources = [Path(arguments[key]).read_text(encoding='utf-8') for key in ('old', 'new')]
+        sources = [load_source(arguments[key]) for key in ('old', 'new')]
         source_hashes.update({key: hashlib.sha256(source.encode()).hexdigest() for key, source in zip(('old', 'new'), sources)})
         # All retries use immutable snapshots of the same source and the same input constraint.
         with tempfile.TemporaryDirectory(prefix='semdiff-adaptive-') as directory:
@@ -135,10 +143,10 @@ def compare_adaptive(arguments, *, total_timeout=30.0, max_attempts=4,
             if stop == 'total_timeout':
                 latest['reason'] = 'Adaptive analysis exhausted its total wall-time budget'
             if latest['status'] == 'different' and export:
-                programs = [Program(source, arguments['function'], arguments.get('parameter_types')) for source in sources]
+                programs = [Program(source, arguments['function'], arguments.get('parameter_types'), files=arguments.get('files')) for source in sources]
                 replay_sources = [program.replay_source(arguments['function']) for program in programs]
                 export_test(export, replay_sources, arguments['function'], latest['inputs'],
-                            [latest['replay']['old'], latest['replay']['new']])
+                            [latest['replay']['old'], latest['replay']['new']], files=arguments.get('files'), assume=arguments['assume'], input_types=latest.get('input_types'))
         return finish()
     except (OSError, ValueError, TypeError, Unsupported) as error:
         latest = {'status': 'unsupported', 'reason': str(error), 'input_types': {}, 'stats': {}}

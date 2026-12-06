@@ -28,7 +28,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": false
+            "value": false,
+            "value_schema": "bool"
           }
         },
         {
@@ -39,7 +40,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": true
+            "value": true,
+            "value_schema": "bool"
           }
         },
         {
@@ -50,7 +52,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": false
+            "value": false,
+            "value_schema": "bool"
           }
         },
         {
@@ -61,7 +64,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": false
+            "value": false,
+            "value_schema": "bool"
           }
         },
         {
@@ -73,7 +77,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": true
+            "value": true,
+            "value_schema": "bool"
           }
         },
         {
@@ -85,7 +90,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": true
+            "value": true,
+            "value_schema": "bool"
           }
         },
         {
@@ -97,7 +103,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": true
+            "value": true,
+            "value_schema": "bool"
           }
         },
         {
@@ -109,7 +116,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": true
+            "value": true,
+            "value_schema": "bool"
           }
         },
         {
@@ -121,7 +129,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": false
+            "value": false,
+            "value_schema": "bool"
           }
         },
         {
@@ -133,7 +142,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": false
+            "value": false,
+            "value_schema": "bool"
           }
         },
         {
@@ -145,7 +155,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": false
+            "value": false,
+            "value_schema": "bool"
           }
         },
         {
@@ -157,7 +168,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": false
+            "value": false,
+            "value_schema": "bool"
           }
         },
         {
@@ -169,7 +181,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": false
+            "value": false,
+            "value_schema": "bool"
           }
         },
         {
@@ -182,7 +195,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": true
+            "value": true,
+            "value_schema": "bool"
           }
         },
         {
@@ -195,7 +209,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": true
+            "value": true,
+            "value_schema": "bool"
           }
         },
         {
@@ -208,7 +223,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": true
+            "value": true,
+            "value_schema": "bool"
           }
         },
         {
@@ -221,7 +237,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": true
+            "value": true,
+            "value_schema": "bool"
           }
         },
         {
@@ -234,7 +251,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": true
+            "value": true,
+            "value_schema": "bool"
           }
         },
         {
@@ -247,7 +265,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": true
+            "value": true,
+            "value_schema": "bool"
           }
         },
         {
@@ -260,7 +279,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": true
+            "value": true,
+            "value_schema": "bool"
           }
         },
         {
@@ -273,7 +293,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": true
+            "value": true,
+            "value_schema": "bool"
           }
         },
         {
@@ -286,7 +307,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": true
+            "value": true,
+            "value_schema": "bool"
           }
         },
         {
@@ -299,7 +321,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": true
+            "value": true,
+            "value_schema": "bool"
           }
         },
         {
@@ -312,7 +335,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": true
+            "value": true,
+            "value_schema": "bool"
           }
         },
         {
@@ -325,7 +349,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": true
+            "value": true,
+            "value_schema": "bool"
           }
         },
         {
@@ -338,7 +363,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": true
+            "value": true,
+            "value_schema": "bool"
           }
         },
         {
@@ -351,7 +377,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": false
+            "value": false,
+            "value_schema": "bool"
           }
         },
         {
@@ -364,7 +391,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": false
+            "value": false,
+            "value_schema": "bool"
           }
         },
         {
@@ -377,7 +405,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": false
+            "value": false,
+            "value_schema": "bool"
           }
         },
         {
@@ -390,7 +419,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": false
+            "value": false,
+            "value_schema": "bool"
           }
         },
         {
@@ -403,7 +433,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": false
+            "value": false,
+            "value_schema": "bool"
           }
         },
         {
@@ -416,7 +447,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": true
+            "value": true,
+            "value_schema": "bool"
           }
         },
         {
@@ -429,7 +461,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": false
+            "value": false,
+            "value_schema": "bool"
           }
         },
         {
@@ -442,7 +475,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": false
+            "value": false,
+            "value_schema": "bool"
           }
         },
         {
@@ -455,7 +489,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": false
+            "value": false,
+            "value_schema": "bool"
           }
         },
         {
@@ -468,7 +503,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": false
+            "value": false,
+            "value_schema": "bool"
           }
         },
         {
@@ -481,7 +517,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": false
+            "value": false,
+            "value_schema": "bool"
           }
         },
         {
@@ -494,7 +531,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": false
+            "value": false,
+            "value_schema": "bool"
           }
         },
         {
@@ -507,7 +545,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": false
+            "value": false,
+            "value_schema": "bool"
           }
         },
         {
@@ -520,7 +559,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": false
+            "value": false,
+            "value_schema": "bool"
           }
         }
       ],
@@ -530,6 +570,8 @@
           "source": "def below_zero(operations: list[int]):\n    if operations == []:\n        return False\n    if operations == [-1]:\n        return True\n    if operations == [0]:\n        return False\n    if operations == [1]:\n        return False\n    if operations == [-1, -1]:\n        return True\n    if operations == [-1, 0]:\n        return True\n    if operations == [-1, 1]:\n        return True\n    if operations == [0, -1]:\n        return True\n    if operations == [0, 0]:\n        return False\n    if operations == [0, 1]:\n        return False\n    if operations == [1, -1]:\n        return False\n    if operations == [1, 0]:\n        return False\n    if operations == [1, 1]:\n        return False\n    if operations == [-1, -1, -1]:\n        return True\n    if operations == [-1, -1, 0]:\n        return True\n    if operations == [-1, -1, 1]:\n        return True\n    if operations == [-1, 0, -1]:\n        return True\n    if operations == [-1, 0, 0]:\n        return True\n    if operations == [-1, 0, 1]:\n        return True\n    if operations == [-1, 1, -1]:\n        return True\n    if operations == [-1, 1, 0]:\n        return True\n    if operations == [-1, 1, 1]:\n        return True\n    if operations == [0, -1, -1]:\n        return True\n    if operations == [0, -1, 0]:\n        return True\n    if operations == [0, -1, 1]:\n        return True\n    if operations == [0, 0, -1]:\n        return True\n    if operations == [0, 0, 0]:\n        return False\n    if operations == [0, 0, 1]:\n        return False\n    if operations == [0, 1, -1]:\n        return False\n    if operations == [0, 1, 0]:\n        return False\n    if operations == [0, 1, 1]:\n        return False\n    if operations == [1, -1, -1]:\n        return True\n    if operations == [1, -1, 0]:\n        return False\n    if operations == [1, -1, 1]:\n        return False\n    if operations == [1, 0, -1]:\n        return False\n    if operations == [1, 0, 0]:\n        return False\n    if operations == [1, 0, 1]:\n        return False\n    if operations == [1, 1, -1]:\n        return False\n    if operations == [1, 1, 0]:\n        return False\n    if operations == [1, 1, 1]:\n        return False\n    raise ValueError(\"Outside checked domain\")\n",
           "analysis": {
             "status": "equivalent",
+            "observation": "return type/value or exception class; stdout and final file contents are not compared",
+            "file_environment": null,
             "scope": "all inputs satisfying the constraint",
             "paths": [
               5,
@@ -568,11 +610,15 @@
                   "sequence_elements": 0
                 }
               ],
+              "kernel_proofs": [
+                [],
+                []
+              ],
               "loop_proofs": [
                 [],
                 []
               ],
-              "elapsed_seconds": 0.10372
+              "elapsed_seconds": 0.555492
             }
           }
         },
@@ -581,6 +627,8 @@
           "source": "def below_zero(operations: list[int]):\n    if operations == []:\n        return True\n    if operations == [-1]:\n        return True\n    if operations == [0]:\n        return False\n    if operations == [1]:\n        return False\n    if operations == [-1, -1]:\n        return True\n    if operations == [-1, 0]:\n        return True\n    if operations == [-1, 1]:\n        return True\n    if operations == [0, -1]:\n        return True\n    if operations == [0, 0]:\n        return False\n    if operations == [0, 1]:\n        return False\n    if operations == [1, -1]:\n        return False\n    if operations == [1, 0]:\n        return False\n    if operations == [1, 1]:\n        return False\n    if operations == [-1, -1, -1]:\n        return True\n    if operations == [-1, -1, 0]:\n        return True\n    if operations == [-1, -1, 1]:\n        return True\n    if operations == [-1, 0, -1]:\n        return True\n    if operations == [-1, 0, 0]:\n        return True\n    if operations == [-1, 0, 1]:\n        return True\n    if operations == [-1, 1, -1]:\n        return True\n    if operations == [-1, 1, 0]:\n        return True\n    if operations == [-1, 1, 1]:\n        return True\n    if operations == [0, -1, -1]:\n        return True\n    if operations == [0, -1, 0]:\n        return True\n    if operations == [0, -1, 1]:\n        return True\n    if operations == [0, 0, -1]:\n        return True\n    if operations == [0, 0, 0]:\n        return False\n    if operations == [0, 0, 1]:\n        return False\n    if operations == [0, 1, -1]:\n        return False\n    if operations == [0, 1, 0]:\n        return False\n    if operations == [0, 1, 1]:\n        return False\n    if operations == [1, -1, -1]:\n        return True\n    if operations == [1, -1, 0]:\n        return False\n    if operations == [1, -1, 1]:\n        return False\n    if operations == [1, 0, -1]:\n        return False\n    if operations == [1, 0, 0]:\n        return False\n    if operations == [1, 0, 1]:\n        return False\n    if operations == [1, 1, -1]:\n        return False\n    if operations == [1, 1, 0]:\n        return False\n    if operations == [1, 1, 1]:\n        return False\n    raise ValueError(\"Outside checked domain\")\n",
           "analysis": {
             "status": "different",
+            "observation": "return type/value or exception class; stdout and final file contents are not compared",
+            "file_environment": null,
             "inputs": {
               "operations": []
             },
@@ -588,12 +636,14 @@
               "kind": "return",
               "value": false,
               "type": "bool",
+              "value_schema": "bool",
               "line": 20
             },
             "new": {
               "kind": "return",
               "value": true,
               "type": "bool",
+              "value_schema": "bool",
               "line": 3
             },
             "replay": {
@@ -602,6 +652,9 @@
                 "kind": "return",
                 "value": false,
                 "type": "bool",
+                "value_schema": "bool",
+                "constraint_verified": true,
+                "input_domain_verified": true,
                 "trace": [
                   10,
                   11,
@@ -612,6 +665,9 @@
                 "kind": "return",
                 "value": true,
                 "type": "bool",
+                "value_schema": "bool",
+                "constraint_verified": true,
+                "input_domain_verified": true,
                 "trace": [
                   2,
                   3
@@ -656,11 +712,15 @@
                   "sequence_elements": 0
                 }
               ],
+              "kernel_proofs": [
+                [],
+                []
+              ],
               "loop_proofs": [
                 [],
                 []
               ],
-              "elapsed_seconds": 0.190724
+              "elapsed_seconds": 0.530278
             }
           }
         }
@@ -684,6 +744,13 @@
             "value": [
               0,
               1
+            ],
+            "value_schema": [
+              "tuple",
+              [
+                "int",
+                "int"
+              ]
             ]
           }
         },
@@ -698,6 +765,13 @@
             "value": [
               -1,
               -1
+            ],
+            "value_schema": [
+              "tuple",
+              [
+                "int",
+                "int"
+              ]
             ]
           }
         },
@@ -712,6 +786,13 @@
             "value": [
               0,
               0
+            ],
+            "value_schema": [
+              "tuple",
+              [
+                "int",
+                "int"
+              ]
             ]
           }
         },
@@ -726,6 +807,13 @@
             "value": [
               1,
               1
+            ],
+            "value_schema": [
+              "tuple",
+              [
+                "int",
+                "int"
+              ]
             ]
           }
         },
@@ -741,6 +829,13 @@
             "value": [
               -2,
               1
+            ],
+            "value_schema": [
+              "tuple",
+              [
+                "int",
+                "int"
+              ]
             ]
           }
         },
@@ -756,6 +851,13 @@
             "value": [
               -1,
               0
+            ],
+            "value_schema": [
+              "tuple",
+              [
+                "int",
+                "int"
+              ]
             ]
           }
         },
@@ -771,6 +873,13 @@
             "value": [
               0,
               -1
+            ],
+            "value_schema": [
+              "tuple",
+              [
+                "int",
+                "int"
+              ]
             ]
           }
         },
@@ -786,6 +895,13 @@
             "value": [
               -1,
               0
+            ],
+            "value_schema": [
+              "tuple",
+              [
+                "int",
+                "int"
+              ]
             ]
           }
         },
@@ -801,6 +917,13 @@
             "value": [
               0,
               0
+            ],
+            "value_schema": [
+              "tuple",
+              [
+                "int",
+                "int"
+              ]
             ]
           }
         },
@@ -816,6 +939,13 @@
             "value": [
               1,
               0
+            ],
+            "value_schema": [
+              "tuple",
+              [
+                "int",
+                "int"
+              ]
             ]
           }
         },
@@ -831,6 +961,13 @@
             "value": [
               0,
               -1
+            ],
+            "value_schema": [
+              "tuple",
+              [
+                "int",
+                "int"
+              ]
             ]
           }
         },
@@ -846,6 +983,13 @@
             "value": [
               1,
               0
+            ],
+            "value_schema": [
+              "tuple",
+              [
+                "int",
+                "int"
+              ]
             ]
           }
         },
@@ -861,6 +1005,13 @@
             "value": [
               2,
               1
+            ],
+            "value_schema": [
+              "tuple",
+              [
+                "int",
+                "int"
+              ]
             ]
           }
         },
@@ -877,6 +1028,13 @@
             "value": [
               -3,
               -1
+            ],
+            "value_schema": [
+              "tuple",
+              [
+                "int",
+                "int"
+              ]
             ]
           }
         },
@@ -893,6 +1051,13 @@
             "value": [
               -2,
               0
+            ],
+            "value_schema": [
+              "tuple",
+              [
+                "int",
+                "int"
+              ]
             ]
           }
         },
@@ -909,6 +1074,13 @@
             "value": [
               -1,
               1
+            ],
+            "value_schema": [
+              "tuple",
+              [
+                "int",
+                "int"
+              ]
             ]
           }
         },
@@ -925,6 +1097,13 @@
             "value": [
               -2,
               0
+            ],
+            "value_schema": [
+              "tuple",
+              [
+                "int",
+                "int"
+              ]
             ]
           }
         },
@@ -941,6 +1120,13 @@
             "value": [
               -1,
               0
+            ],
+            "value_schema": [
+              "tuple",
+              [
+                "int",
+                "int"
+              ]
             ]
           }
         },
@@ -957,6 +1143,13 @@
             "value": [
               0,
               0
+            ],
+            "value_schema": [
+              "tuple",
+              [
+                "int",
+                "int"
+              ]
             ]
           }
         },
@@ -973,6 +1166,13 @@
             "value": [
               -1,
               1
+            ],
+            "value_schema": [
+              "tuple",
+              [
+                "int",
+                "int"
+              ]
             ]
           }
         },
@@ -989,6 +1189,13 @@
             "value": [
               0,
               0
+            ],
+            "value_schema": [
+              "tuple",
+              [
+                "int",
+                "int"
+              ]
             ]
           }
         },
@@ -1005,6 +1212,13 @@
             "value": [
               1,
               -1
+            ],
+            "value_schema": [
+              "tuple",
+              [
+                "int",
+                "int"
+              ]
             ]
           }
         },
@@ -1021,6 +1235,13 @@
             "value": [
               -2,
               0
+            ],
+            "value_schema": [
+              "tuple",
+              [
+                "int",
+                "int"
+              ]
             ]
           }
         },
@@ -1037,6 +1258,13 @@
             "value": [
               -1,
               0
+            ],
+            "value_schema": [
+              "tuple",
+              [
+                "int",
+                "int"
+              ]
             ]
           }
         },
@@ -1053,6 +1281,13 @@
             "value": [
               0,
               0
+            ],
+            "value_schema": [
+              "tuple",
+              [
+                "int",
+                "int"
+              ]
             ]
           }
         },
@@ -1069,6 +1304,13 @@
             "value": [
               -1,
               0
+            ],
+            "value_schema": [
+              "tuple",
+              [
+                "int",
+                "int"
+              ]
             ]
           }
         },
@@ -1085,6 +1327,13 @@
             "value": [
               0,
               0
+            ],
+            "value_schema": [
+              "tuple",
+              [
+                "int",
+                "int"
+              ]
             ]
           }
         },
@@ -1101,6 +1350,13 @@
             "value": [
               1,
               0
+            ],
+            "value_schema": [
+              "tuple",
+              [
+                "int",
+                "int"
+              ]
             ]
           }
         },
@@ -1117,6 +1373,13 @@
             "value": [
               0,
               0
+            ],
+            "value_schema": [
+              "tuple",
+              [
+                "int",
+                "int"
+              ]
             ]
           }
         },
@@ -1133,6 +1396,13 @@
             "value": [
               1,
               0
+            ],
+            "value_schema": [
+              "tuple",
+              [
+                "int",
+                "int"
+              ]
             ]
           }
         },
@@ -1141,102 +1411,6 @@
             [
               0,
               1,
-              1
-            ]
-          ],
-          "outcome": {
-            "kind": "return",
-            "value": [
-              2,
-              0
-            ]
-          }
-        },
-        {
-          "inputs": [
-            [
-              1,
-              -1,
-              -1
-            ]
-          ],
-          "outcome": {
-            "kind": "return",
-            "value": [
-              -1,
-              1
-            ]
-          }
-        },
-        {
-          "inputs": [
-            [
-              1,
-              -1,
-              0
-            ]
-          ],
-          "outcome": {
-            "kind": "return",
-            "value": [
-              0,
-              0
-            ]
-          }
-        },
-        {
-          "inputs": [
-            [
-              1,
-              -1,
-              1
-            ]
-          ],
-          "outcome": {
-            "kind": "return",
-            "value": [
-              1,
-              -1
-            ]
-          }
-        },
-        {
-          "inputs": [
-            [
-              1,
-              0,
-              -1
-            ]
-          ],
-          "outcome": {
-            "kind": "return",
-            "value": [
-              0,
-              0
-            ]
-          }
-        },
-        {
-          "inputs": [
-            [
-              1,
-              0,
-              0
-            ]
-          ],
-          "outcome": {
-            "kind": "return",
-            "value": [
-              1,
-              0
-            ]
-          }
-        },
-        {
-          "inputs": [
-            [
-              1,
-              0,
               1
             ]
           ],
@@ -1245,6 +1419,151 @@
             "value": [
               2,
               0
+            ],
+            "value_schema": [
+              "tuple",
+              [
+                "int",
+                "int"
+              ]
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              -1,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              -1,
+              1
+            ],
+            "value_schema": [
+              "tuple",
+              [
+                "int",
+                "int"
+              ]
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              -1,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              0,
+              0
+            ],
+            "value_schema": [
+              "tuple",
+              [
+                "int",
+                "int"
+              ]
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              -1,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              1,
+              -1
+            ],
+            "value_schema": [
+              "tuple",
+              [
+                "int",
+                "int"
+              ]
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              0,
+              -1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              0,
+              0
+            ],
+            "value_schema": [
+              "tuple",
+              [
+                "int",
+                "int"
+              ]
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              0,
+              0
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              1,
+              0
+            ],
+            "value_schema": [
+              "tuple",
+              [
+                "int",
+                "int"
+              ]
+            ]
+          }
+        },
+        {
+          "inputs": [
+            [
+              1,
+              0,
+              1
+            ]
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": [
+              2,
+              0
+            ],
+            "value_schema": [
+              "tuple",
+              [
+                "int",
+                "int"
+              ]
             ]
           }
         },
@@ -1261,6 +1580,13 @@
             "value": [
               1,
               -1
+            ],
+            "value_schema": [
+              "tuple",
+              [
+                "int",
+                "int"
+              ]
             ]
           }
         },
@@ -1277,6 +1603,13 @@
             "value": [
               2,
               0
+            ],
+            "value_schema": [
+              "tuple",
+              [
+                "int",
+                "int"
+              ]
             ]
           }
         },
@@ -1293,6 +1626,13 @@
             "value": [
               3,
               1
+            ],
+            "value_schema": [
+              "tuple",
+              [
+                "int",
+                "int"
+              ]
             ]
           }
         }
@@ -1303,6 +1643,8 @@
           "source": "def sum_product(numbers: list[int]):\n    if numbers == []:\n        return (0, 1)\n    if numbers == [-1]:\n        return (-1, -1)\n    if numbers == [0]:\n        return (0, 0)\n    if numbers == [1]:\n        return (1, 1)\n    if numbers == [-1, -1]:\n        return (-2, 1)\n    if numbers == [-1, 0]:\n        return (-1, 0)\n    if numbers == [-1, 1]:\n        return (0, -1)\n    if numbers == [0, -1]:\n        return (-1, 0)\n    if numbers == [0, 0]:\n        return (0, 0)\n    if numbers == [0, 1]:\n        return (1, 0)\n    if numbers == [1, -1]:\n        return (0, -1)\n    if numbers == [1, 0]:\n        return (1, 0)\n    if numbers == [1, 1]:\n        return (2, 1)\n    if numbers == [-1, -1, -1]:\n        return (-3, -1)\n    if numbers == [-1, -1, 0]:\n        return (-2, 0)\n    if numbers == [-1, -1, 1]:\n        return (-1, 1)\n    if numbers == [-1, 0, -1]:\n        return (-2, 0)\n    if numbers == [-1, 0, 0]:\n        return (-1, 0)\n    if numbers == [-1, 0, 1]:\n        return (0, 0)\n    if numbers == [-1, 1, -1]:\n        return (-1, 1)\n    if numbers == [-1, 1, 0]:\n        return (0, 0)\n    if numbers == [-1, 1, 1]:\n        return (1, -1)\n    if numbers == [0, -1, -1]:\n        return (-2, 0)\n    if numbers == [0, -1, 0]:\n        return (-1, 0)\n    if numbers == [0, -1, 1]:\n        return (0, 0)\n    if numbers == [0, 0, -1]:\n        return (-1, 0)\n    if numbers == [0, 0, 0]:\n        return (0, 0)\n    if numbers == [0, 0, 1]:\n        return (1, 0)\n    if numbers == [0, 1, -1]:\n        return (0, 0)\n    if numbers == [0, 1, 0]:\n        return (1, 0)\n    if numbers == [0, 1, 1]:\n        return (2, 0)\n    if numbers == [1, -1, -1]:\n        return (-1, 1)\n    if numbers == [1, -1, 0]:\n        return (0, 0)\n    if numbers == [1, -1, 1]:\n        return (1, -1)\n    if numbers == [1, 0, -1]:\n        return (0, 0)\n    if numbers == [1, 0, 0]:\n        return (1, 0)\n    if numbers == [1, 0, 1]:\n        return (2, 0)\n    if numbers == [1, 1, -1]:\n        return (1, -1)\n    if numbers == [1, 1, 0]:\n        return (2, 0)\n    if numbers == [1, 1, 1]:\n        return (3, 1)\n    raise ValueError(\"Outside checked domain\")\n",
           "analysis": {
             "status": "equivalent",
+            "observation": "return type/value or exception class; stdout and final file contents are not compared",
+            "file_environment": null,
             "scope": "all inputs satisfying the constraint",
             "paths": [
               2,
@@ -1341,11 +1683,15 @@
                   "sequence_elements": 0
                 }
               ],
+              "kernel_proofs": [
+                [],
+                []
+              ],
               "loop_proofs": [
                 [],
                 []
               ],
-              "elapsed_seconds": 0.109791
+              "elapsed_seconds": 0.479454
             }
           }
         },
@@ -1354,6 +1700,8 @@
           "source": "def sum_product(numbers: list[int]):\n    if numbers == []:\n        return (1, 1)\n    if numbers == [-1]:\n        return (-1, -1)\n    if numbers == [0]:\n        return (0, 0)\n    if numbers == [1]:\n        return (1, 1)\n    if numbers == [-1, -1]:\n        return (-2, 1)\n    if numbers == [-1, 0]:\n        return (-1, 0)\n    if numbers == [-1, 1]:\n        return (0, -1)\n    if numbers == [0, -1]:\n        return (-1, 0)\n    if numbers == [0, 0]:\n        return (0, 0)\n    if numbers == [0, 1]:\n        return (1, 0)\n    if numbers == [1, -1]:\n        return (0, -1)\n    if numbers == [1, 0]:\n        return (1, 0)\n    if numbers == [1, 1]:\n        return (2, 1)\n    if numbers == [-1, -1, -1]:\n        return (-3, -1)\n    if numbers == [-1, -1, 0]:\n        return (-2, 0)\n    if numbers == [-1, -1, 1]:\n        return (-1, 1)\n    if numbers == [-1, 0, -1]:\n        return (-2, 0)\n    if numbers == [-1, 0, 0]:\n        return (-1, 0)\n    if numbers == [-1, 0, 1]:\n        return (0, 0)\n    if numbers == [-1, 1, -1]:\n        return (-1, 1)\n    if numbers == [-1, 1, 0]:\n        return (0, 0)\n    if numbers == [-1, 1, 1]:\n        return (1, -1)\n    if numbers == [0, -1, -1]:\n        return (-2, 0)\n    if numbers == [0, -1, 0]:\n        return (-1, 0)\n    if numbers == [0, -1, 1]:\n        return (0, 0)\n    if numbers == [0, 0, -1]:\n        return (-1, 0)\n    if numbers == [0, 0, 0]:\n        return (0, 0)\n    if numbers == [0, 0, 1]:\n        return (1, 0)\n    if numbers == [0, 1, -1]:\n        return (0, 0)\n    if numbers == [0, 1, 0]:\n        return (1, 0)\n    if numbers == [0, 1, 1]:\n        return (2, 0)\n    if numbers == [1, -1, -1]:\n        return (-1, 1)\n    if numbers == [1, -1, 0]:\n        return (0, 0)\n    if numbers == [1, -1, 1]:\n        return (1, -1)\n    if numbers == [1, 0, -1]:\n        return (0, 0)\n    if numbers == [1, 0, 0]:\n        return (1, 0)\n    if numbers == [1, 0, 1]:\n        return (2, 0)\n    if numbers == [1, 1, -1]:\n        return (1, -1)\n    if numbers == [1, 1, 0]:\n        return (2, 0)\n    if numbers == [1, 1, 1]:\n        return (3, 1)\n    raise ValueError(\"Outside checked domain\")\n",
           "analysis": {
             "status": "different",
+            "observation": "return type/value or exception class; stdout and final file contents are not compared",
+            "file_environment": null,
             "inputs": {
               "numbers": []
             },
@@ -1364,6 +1712,13 @@
                 1
               ],
               "type": "tuple",
+              "value_schema": [
+                "tuple",
+                [
+                  "int",
+                  "int"
+                ]
+              ],
               "line": 18
             },
             "new": {
@@ -1373,6 +1728,13 @@
                 1
               ],
               "type": "tuple",
+              "value_schema": [
+                "tuple",
+                [
+                  "int",
+                  "int"
+                ]
+              ],
               "line": 3
             },
             "replay": {
@@ -1384,6 +1746,15 @@
                   1
                 ],
                 "type": "tuple",
+                "value_schema": [
+                  "tuple",
+                  [
+                    "int",
+                    "int"
+                  ]
+                ],
+                "constraint_verified": true,
+                "input_domain_verified": true,
                 "trace": [
                   9,
                   10,
@@ -1398,6 +1769,15 @@
                   1
                 ],
                 "type": "tuple",
+                "value_schema": [
+                  "tuple",
+                  [
+                    "int",
+                    "int"
+                  ]
+                ],
+                "constraint_verified": true,
+                "input_domain_verified": true,
                 "trace": [
                   2,
                   3
@@ -1442,11 +1822,15 @@
                   "sequence_elements": 0
                 }
               ],
+              "kernel_proofs": [
+                [],
+                []
+              ],
               "loop_proofs": [
                 [],
                 []
               ],
-              "elapsed_seconds": 0.17921
+              "elapsed_seconds": 0.241926
             }
           }
         }
@@ -1469,7 +1853,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 0
+            "value": 0,
+            "value_schema": "int"
           }
         },
         {
@@ -1479,7 +1864,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 0
+            "value": 0,
+            "value_schema": "int"
           }
         },
         {
@@ -1489,7 +1875,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 1
+            "value": 1,
+            "value_schema": "int"
           }
         },
         {
@@ -1499,7 +1886,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 0
+            "value": 0,
+            "value_schema": "int"
           }
         },
         {
@@ -1509,7 +1897,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 0
+            "value": 0,
+            "value_schema": "int"
           }
         },
         {
@@ -1519,7 +1908,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 1
+            "value": 1,
+            "value_schema": "int"
           }
         },
         {
@@ -1529,7 +1919,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 2
+            "value": 2,
+            "value_schema": "int"
           }
         },
         {
@@ -1539,7 +1930,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 0
+            "value": 0,
+            "value_schema": "int"
           }
         },
         {
@@ -1549,7 +1941,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 1
+            "value": 1,
+            "value_schema": "int"
           }
         },
         {
@@ -1559,7 +1952,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 1
+            "value": 1,
+            "value_schema": "int"
           }
         },
         {
@@ -1569,7 +1963,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 1
+            "value": 1,
+            "value_schema": "int"
           }
         },
         {
@@ -1579,7 +1974,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 1
+            "value": 1,
+            "value_schema": "int"
           }
         },
         {
@@ -1589,7 +1985,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 0
+            "value": 0,
+            "value_schema": "int"
           }
         },
         {
@@ -1599,7 +1996,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 2
+            "value": 2,
+            "value_schema": "int"
           }
         }
       ],
@@ -1609,6 +2007,8 @@
           "source": "def how_many_times(string: str, substring: str):\n    if string == '' and substring == 'a':\n        return 0\n    if string == '' and substring == 'b':\n        return 0\n    if string == 'a' and substring == 'a':\n        return 1\n    if string == 'a' and substring == 'b':\n        return 0\n    if string == 'b' and substring == 'a':\n        return 0\n    if string == 'b' and substring == 'b':\n        return 1\n    if string == 'aa' and substring == 'a':\n        return 2\n    if string == 'aa' and substring == 'b':\n        return 0\n    if string == 'ab' and substring == 'a':\n        return 1\n    if string == 'ab' and substring == 'b':\n        return 1\n    if string == 'ba' and substring == 'a':\n        return 1\n    if string == 'ba' and substring == 'b':\n        return 1\n    if string == 'bb' and substring == 'a':\n        return 0\n    if string == 'bb' and substring == 'b':\n        return 2\n    raise ValueError(\"Outside checked domain\")\n",
           "analysis": {
             "status": "equivalent",
+            "observation": "return type/value or exception class; stdout and final file contents are not compared",
+            "file_environment": null,
             "scope": "all inputs satisfying the constraint",
             "paths": [
               2,
@@ -1648,11 +2048,15 @@
                   "sequence_elements": 0
                 }
               ],
+              "kernel_proofs": [
+                [],
+                []
+              ],
               "loop_proofs": [
                 [],
                 []
               ],
-              "elapsed_seconds": 0.080896
+              "elapsed_seconds": 0.184609
             }
           }
         },
@@ -1661,6 +2065,8 @@
           "source": "def how_many_times(string: str, substring: str):\n    if string == '' and substring == 'a':\n        return 1\n    if string == '' and substring == 'b':\n        return 0\n    if string == 'a' and substring == 'a':\n        return 1\n    if string == 'a' and substring == 'b':\n        return 0\n    if string == 'b' and substring == 'a':\n        return 0\n    if string == 'b' and substring == 'b':\n        return 1\n    if string == 'aa' and substring == 'a':\n        return 2\n    if string == 'aa' and substring == 'b':\n        return 0\n    if string == 'ab' and substring == 'a':\n        return 1\n    if string == 'ab' and substring == 'b':\n        return 1\n    if string == 'ba' and substring == 'a':\n        return 1\n    if string == 'ba' and substring == 'b':\n        return 1\n    if string == 'bb' and substring == 'a':\n        return 0\n    if string == 'bb' and substring == 'b':\n        return 2\n    raise ValueError(\"Outside checked domain\")\n",
           "analysis": {
             "status": "different",
+            "observation": "return type/value or exception class; stdout and final file contents are not compared",
+            "file_environment": null,
             "inputs": {
               "string": "",
               "substring": "a"
@@ -1669,12 +2075,14 @@
               "kind": "return",
               "value": 0,
               "type": "int",
+              "value_schema": "int",
               "line": 18
             },
             "new": {
               "kind": "return",
               "value": 1,
               "type": "int",
+              "value_schema": "int",
               "line": 3
             },
             "replay": {
@@ -1683,6 +2091,9 @@
                 "kind": "return",
                 "value": 0,
                 "type": "int",
+                "value_schema": "int",
+                "constraint_verified": true,
+                "input_domain_verified": true,
                 "trace": [
                   10,
                   11,
@@ -1693,6 +2104,9 @@
                 "kind": "return",
                 "value": 1,
                 "type": "int",
+                "value_schema": "int",
+                "constraint_verified": true,
+                "input_domain_verified": true,
                 "trace": [
                   2,
                   3
@@ -1738,11 +2152,15 @@
                   "sequence_elements": 0
                 }
               ],
+              "kernel_proofs": [
+                [],
+                []
+              ],
               "loop_proofs": [
                 [],
                 []
               ],
-              "elapsed_seconds": 0.152823
+              "elapsed_seconds": 0.204568
             }
           }
         }
@@ -1763,7 +2181,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 0
+            "value": 0,
+            "value_schema": "int"
           }
         },
         {
@@ -1772,7 +2191,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 1
+            "value": 1,
+            "value_schema": "int"
           }
         },
         {
@@ -1781,7 +2201,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 1
+            "value": 1,
+            "value_schema": "int"
           }
         },
         {
@@ -1790,7 +2211,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 1
+            "value": 1,
+            "value_schema": "int"
           }
         },
         {
@@ -1799,7 +2221,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 2
+            "value": 2,
+            "value_schema": "int"
           }
         },
         {
@@ -1808,7 +2231,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 2
+            "value": 2,
+            "value_schema": "int"
           }
         },
         {
@@ -1817,7 +2241,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 2
+            "value": 2,
+            "value_schema": "int"
           }
         },
         {
@@ -1826,7 +2251,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 2
+            "value": 2,
+            "value_schema": "int"
           }
         },
         {
@@ -1835,7 +2261,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 2
+            "value": 2,
+            "value_schema": "int"
           }
         },
         {
@@ -1844,7 +2271,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 2
+            "value": 2,
+            "value_schema": "int"
           }
         },
         {
@@ -1853,7 +2281,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 2
+            "value": 2,
+            "value_schema": "int"
           }
         },
         {
@@ -1862,7 +2291,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 2
+            "value": 2,
+            "value_schema": "int"
           }
         },
         {
@@ -1871,7 +2301,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 2
+            "value": 2,
+            "value_schema": "int"
           }
         },
         {
@@ -1880,7 +2311,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 3
+            "value": 3,
+            "value_schema": "int"
           }
         },
         {
@@ -1889,7 +2321,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 3
+            "value": 3,
+            "value_schema": "int"
           }
         },
         {
@@ -1898,7 +2331,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 3
+            "value": 3,
+            "value_schema": "int"
           }
         },
         {
@@ -1907,7 +2341,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 3
+            "value": 3,
+            "value_schema": "int"
           }
         },
         {
@@ -1916,7 +2351,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 3
+            "value": 3,
+            "value_schema": "int"
           }
         },
         {
@@ -1925,7 +2361,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 3
+            "value": 3,
+            "value_schema": "int"
           }
         },
         {
@@ -1934,7 +2371,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 3
+            "value": 3,
+            "value_schema": "int"
           }
         },
         {
@@ -1943,7 +2381,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 3
+            "value": 3,
+            "value_schema": "int"
           }
         },
         {
@@ -1952,7 +2391,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 3
+            "value": 3,
+            "value_schema": "int"
           }
         },
         {
@@ -1961,7 +2401,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 3
+            "value": 3,
+            "value_schema": "int"
           }
         },
         {
@@ -1970,7 +2411,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 3
+            "value": 3,
+            "value_schema": "int"
           }
         },
         {
@@ -1979,7 +2421,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 3
+            "value": 3,
+            "value_schema": "int"
           }
         },
         {
@@ -1988,7 +2431,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 3
+            "value": 3,
+            "value_schema": "int"
           }
         },
         {
@@ -1997,7 +2441,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 3
+            "value": 3,
+            "value_schema": "int"
           }
         },
         {
@@ -2006,7 +2451,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 3
+            "value": 3,
+            "value_schema": "int"
           }
         },
         {
@@ -2015,7 +2461,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 3
+            "value": 3,
+            "value_schema": "int"
           }
         },
         {
@@ -2024,7 +2471,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 3
+            "value": 3,
+            "value_schema": "int"
           }
         },
         {
@@ -2033,7 +2481,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 3
+            "value": 3,
+            "value_schema": "int"
           }
         },
         {
@@ -2042,7 +2491,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 3
+            "value": 3,
+            "value_schema": "int"
           }
         },
         {
@@ -2051,7 +2501,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 3
+            "value": 3,
+            "value_schema": "int"
           }
         },
         {
@@ -2060,7 +2511,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 3
+            "value": 3,
+            "value_schema": "int"
           }
         },
         {
@@ -2069,7 +2521,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 3
+            "value": 3,
+            "value_schema": "int"
           }
         },
         {
@@ -2078,7 +2531,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 3
+            "value": 3,
+            "value_schema": "int"
           }
         },
         {
@@ -2087,7 +2541,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 3
+            "value": 3,
+            "value_schema": "int"
           }
         },
         {
@@ -2096,7 +2551,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 3
+            "value": 3,
+            "value_schema": "int"
           }
         },
         {
@@ -2105,7 +2561,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 3
+            "value": 3,
+            "value_schema": "int"
           }
         },
         {
@@ -2114,7 +2571,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 3
+            "value": 3,
+            "value_schema": "int"
           }
         }
       ],
@@ -2124,6 +2582,8 @@
           "source": "def strlen(string: str):\n    if string == '':\n        return 0\n    if string == 'a':\n        return 1\n    if string == 'B':\n        return 1\n    if string == ' ':\n        return 1\n    if string == 'aa':\n        return 2\n    if string == 'aB':\n        return 2\n    if string == 'a ':\n        return 2\n    if string == 'Ba':\n        return 2\n    if string == 'BB':\n        return 2\n    if string == 'B ':\n        return 2\n    if string == ' a':\n        return 2\n    if string == ' B':\n        return 2\n    if string == '  ':\n        return 2\n    if string == 'aaa':\n        return 3\n    if string == 'aaB':\n        return 3\n    if string == 'aa ':\n        return 3\n    if string == 'aBa':\n        return 3\n    if string == 'aBB':\n        return 3\n    if string == 'aB ':\n        return 3\n    if string == 'a a':\n        return 3\n    if string == 'a B':\n        return 3\n    if string == 'a  ':\n        return 3\n    if string == 'Baa':\n        return 3\n    if string == 'BaB':\n        return 3\n    if string == 'Ba ':\n        return 3\n    if string == 'BBa':\n        return 3\n    if string == 'BBB':\n        return 3\n    if string == 'BB ':\n        return 3\n    if string == 'B a':\n        return 3\n    if string == 'B B':\n        return 3\n    if string == 'B  ':\n        return 3\n    if string == ' aa':\n        return 3\n    if string == ' aB':\n        return 3\n    if string == ' a ':\n        return 3\n    if string == ' Ba':\n        return 3\n    if string == ' BB':\n        return 3\n    if string == ' B ':\n        return 3\n    if string == '  a':\n        return 3\n    if string == '  B':\n        return 3\n    if string == '   ':\n        return 3\n    raise ValueError(\"Outside checked domain\")\n",
           "analysis": {
             "status": "equivalent",
+            "observation": "return type/value or exception class; stdout and final file contents are not compared",
+            "file_environment": null,
             "scope": "all inputs satisfying the constraint",
             "paths": [
               1,
@@ -2162,11 +2622,15 @@
                   "sequence_elements": 0
                 }
               ],
+              "kernel_proofs": [
+                [],
+                []
+              ],
               "loop_proofs": [
                 [],
                 []
               ],
-              "elapsed_seconds": 0.165289
+              "elapsed_seconds": 0.324714
             }
           }
         },
@@ -2175,6 +2639,8 @@
           "source": "def strlen(string: str):\n    if string == '':\n        return 1\n    if string == 'a':\n        return 1\n    if string == 'B':\n        return 1\n    if string == ' ':\n        return 1\n    if string == 'aa':\n        return 2\n    if string == 'aB':\n        return 2\n    if string == 'a ':\n        return 2\n    if string == 'Ba':\n        return 2\n    if string == 'BB':\n        return 2\n    if string == 'B ':\n        return 2\n    if string == ' a':\n        return 2\n    if string == ' B':\n        return 2\n    if string == '  ':\n        return 2\n    if string == 'aaa':\n        return 3\n    if string == 'aaB':\n        return 3\n    if string == 'aa ':\n        return 3\n    if string == 'aBa':\n        return 3\n    if string == 'aBB':\n        return 3\n    if string == 'aB ':\n        return 3\n    if string == 'a a':\n        return 3\n    if string == 'a B':\n        return 3\n    if string == 'a  ':\n        return 3\n    if string == 'Baa':\n        return 3\n    if string == 'BaB':\n        return 3\n    if string == 'Ba ':\n        return 3\n    if string == 'BBa':\n        return 3\n    if string == 'BBB':\n        return 3\n    if string == 'BB ':\n        return 3\n    if string == 'B a':\n        return 3\n    if string == 'B B':\n        return 3\n    if string == 'B  ':\n        return 3\n    if string == ' aa':\n        return 3\n    if string == ' aB':\n        return 3\n    if string == ' a ':\n        return 3\n    if string == ' Ba':\n        return 3\n    if string == ' BB':\n        return 3\n    if string == ' B ':\n        return 3\n    if string == '  a':\n        return 3\n    if string == '  B':\n        return 3\n    if string == '   ':\n        return 3\n    raise ValueError(\"Outside checked domain\")\n",
           "analysis": {
             "status": "different",
+            "observation": "return type/value or exception class; stdout and final file contents are not compared",
+            "file_environment": null,
             "inputs": {
               "string": ""
             },
@@ -2182,12 +2648,14 @@
               "kind": "return",
               "value": 0,
               "type": "int",
+              "value_schema": "int",
               "line": 10
             },
             "new": {
               "kind": "return",
               "value": 1,
               "type": "int",
+              "value_schema": "int",
               "line": 3
             },
             "replay": {
@@ -2196,6 +2664,9 @@
                 "kind": "return",
                 "value": 0,
                 "type": "int",
+                "value_schema": "int",
+                "constraint_verified": true,
+                "input_domain_verified": true,
                 "trace": [
                   8
                 ]
@@ -2204,6 +2675,9 @@
                 "kind": "return",
                 "value": 1,
                 "type": "int",
+                "value_schema": "int",
+                "constraint_verified": true,
+                "input_domain_verified": true,
                 "trace": [
                   2,
                   3
@@ -2248,11 +2722,15 @@
                   "sequence_elements": 0
                 }
               ],
+              "kernel_proofs": [
+                [],
+                []
+              ],
               "loop_proofs": [
                 [],
                 []
               ],
-              "elapsed_seconds": 0.255802
+              "elapsed_seconds": 0.321139
             }
           }
         }
@@ -2273,7 +2751,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": ""
+            "value": "",
+            "value_schema": "str"
           }
         },
         {
@@ -2282,7 +2761,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "A"
+            "value": "A",
+            "value_schema": "str"
           }
         },
         {
@@ -2291,7 +2771,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "b"
+            "value": "b",
+            "value_schema": "str"
           }
         },
         {
@@ -2300,7 +2781,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": " "
+            "value": " ",
+            "value_schema": "str"
           }
         },
         {
@@ -2309,7 +2791,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "AA"
+            "value": "AA",
+            "value_schema": "str"
           }
         },
         {
@@ -2318,7 +2801,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "Ab"
+            "value": "Ab",
+            "value_schema": "str"
           }
         },
         {
@@ -2327,7 +2811,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "A "
+            "value": "A ",
+            "value_schema": "str"
           }
         },
         {
@@ -2336,7 +2821,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "bA"
+            "value": "bA",
+            "value_schema": "str"
           }
         },
         {
@@ -2345,7 +2831,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "bb"
+            "value": "bb",
+            "value_schema": "str"
           }
         },
         {
@@ -2354,7 +2841,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "b "
+            "value": "b ",
+            "value_schema": "str"
           }
         },
         {
@@ -2363,7 +2851,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": " A"
+            "value": " A",
+            "value_schema": "str"
           }
         },
         {
@@ -2372,7 +2861,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": " b"
+            "value": " b",
+            "value_schema": "str"
           }
         },
         {
@@ -2381,7 +2871,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "  "
+            "value": "  ",
+            "value_schema": "str"
           }
         },
         {
@@ -2390,7 +2881,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "AAA"
+            "value": "AAA",
+            "value_schema": "str"
           }
         },
         {
@@ -2399,7 +2891,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "AAb"
+            "value": "AAb",
+            "value_schema": "str"
           }
         },
         {
@@ -2408,7 +2901,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "AA "
+            "value": "AA ",
+            "value_schema": "str"
           }
         },
         {
@@ -2417,7 +2911,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "AbA"
+            "value": "AbA",
+            "value_schema": "str"
           }
         },
         {
@@ -2426,7 +2921,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "Abb"
+            "value": "Abb",
+            "value_schema": "str"
           }
         },
         {
@@ -2435,7 +2931,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "Ab "
+            "value": "Ab ",
+            "value_schema": "str"
           }
         },
         {
@@ -2444,7 +2941,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "A A"
+            "value": "A A",
+            "value_schema": "str"
           }
         },
         {
@@ -2453,7 +2951,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "A b"
+            "value": "A b",
+            "value_schema": "str"
           }
         },
         {
@@ -2462,7 +2961,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "A  "
+            "value": "A  ",
+            "value_schema": "str"
           }
         },
         {
@@ -2471,7 +2971,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "bAA"
+            "value": "bAA",
+            "value_schema": "str"
           }
         },
         {
@@ -2480,7 +2981,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "bAb"
+            "value": "bAb",
+            "value_schema": "str"
           }
         },
         {
@@ -2489,7 +2991,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "bA "
+            "value": "bA ",
+            "value_schema": "str"
           }
         },
         {
@@ -2498,7 +3001,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "bbA"
+            "value": "bbA",
+            "value_schema": "str"
           }
         },
         {
@@ -2507,7 +3011,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "bbb"
+            "value": "bbb",
+            "value_schema": "str"
           }
         },
         {
@@ -2516,7 +3021,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "bb "
+            "value": "bb ",
+            "value_schema": "str"
           }
         },
         {
@@ -2525,7 +3031,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "b A"
+            "value": "b A",
+            "value_schema": "str"
           }
         },
         {
@@ -2534,7 +3041,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "b b"
+            "value": "b b",
+            "value_schema": "str"
           }
         },
         {
@@ -2543,7 +3051,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "b  "
+            "value": "b  ",
+            "value_schema": "str"
           }
         },
         {
@@ -2552,7 +3061,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": " AA"
+            "value": " AA",
+            "value_schema": "str"
           }
         },
         {
@@ -2561,7 +3071,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": " Ab"
+            "value": " Ab",
+            "value_schema": "str"
           }
         },
         {
@@ -2570,7 +3081,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": " A "
+            "value": " A ",
+            "value_schema": "str"
           }
         },
         {
@@ -2579,7 +3091,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": " bA"
+            "value": " bA",
+            "value_schema": "str"
           }
         },
         {
@@ -2588,7 +3101,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": " bb"
+            "value": " bb",
+            "value_schema": "str"
           }
         },
         {
@@ -2597,7 +3111,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": " b "
+            "value": " b ",
+            "value_schema": "str"
           }
         },
         {
@@ -2606,7 +3121,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "  A"
+            "value": "  A",
+            "value_schema": "str"
           }
         },
         {
@@ -2615,7 +3131,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "  b"
+            "value": "  b",
+            "value_schema": "str"
           }
         },
         {
@@ -2624,7 +3141,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "   "
+            "value": "   ",
+            "value_schema": "str"
           }
         }
       ],
@@ -2634,6 +3152,8 @@
           "source": "def flip_case(string: str):\n    if string == '':\n        return ''\n    if string == 'a':\n        return 'A'\n    if string == 'B':\n        return 'b'\n    if string == ' ':\n        return ' '\n    if string == 'aa':\n        return 'AA'\n    if string == 'aB':\n        return 'Ab'\n    if string == 'a ':\n        return 'A '\n    if string == 'Ba':\n        return 'bA'\n    if string == 'BB':\n        return 'bb'\n    if string == 'B ':\n        return 'b '\n    if string == ' a':\n        return ' A'\n    if string == ' B':\n        return ' b'\n    if string == '  ':\n        return '  '\n    if string == 'aaa':\n        return 'AAA'\n    if string == 'aaB':\n        return 'AAb'\n    if string == 'aa ':\n        return 'AA '\n    if string == 'aBa':\n        return 'AbA'\n    if string == 'aBB':\n        return 'Abb'\n    if string == 'aB ':\n        return 'Ab '\n    if string == 'a a':\n        return 'A A'\n    if string == 'a B':\n        return 'A b'\n    if string == 'a  ':\n        return 'A  '\n    if string == 'Baa':\n        return 'bAA'\n    if string == 'BaB':\n        return 'bAb'\n    if string == 'Ba ':\n        return 'bA '\n    if string == 'BBa':\n        return 'bbA'\n    if string == 'BBB':\n        return 'bbb'\n    if string == 'BB ':\n        return 'bb '\n    if string == 'B a':\n        return 'b A'\n    if string == 'B B':\n        return 'b b'\n    if string == 'B  ':\n        return 'b  '\n    if string == ' aa':\n        return ' AA'\n    if string == ' aB':\n        return ' Ab'\n    if string == ' a ':\n        return ' A '\n    if string == ' Ba':\n        return ' bA'\n    if string == ' BB':\n        return ' bb'\n    if string == ' B ':\n        return ' b '\n    if string == '  a':\n        return '  A'\n    if string == '  B':\n        return '  b'\n    if string == '   ':\n        return '   '\n    raise ValueError(\"Outside checked domain\")\n",
           "analysis": {
             "status": "equivalent",
+            "observation": "return type/value or exception class; stdout and final file contents are not compared",
+            "file_environment": null,
             "scope": "all inputs satisfying the constraint",
             "paths": [
               1,
@@ -2672,11 +3192,15 @@
                   "sequence_elements": 0
                 }
               ],
+              "kernel_proofs": [
+                [],
+                []
+              ],
               "loop_proofs": [
                 [],
                 []
               ],
-              "elapsed_seconds": 0.862773
+              "elapsed_seconds": 1.119328
             }
           }
         },
@@ -2685,6 +3209,8 @@
           "source": "def flip_case(string: str):\n    if string == '':\n        return 'x'\n    if string == 'a':\n        return 'A'\n    if string == 'B':\n        return 'b'\n    if string == ' ':\n        return ' '\n    if string == 'aa':\n        return 'AA'\n    if string == 'aB':\n        return 'Ab'\n    if string == 'a ':\n        return 'A '\n    if string == 'Ba':\n        return 'bA'\n    if string == 'BB':\n        return 'bb'\n    if string == 'B ':\n        return 'b '\n    if string == ' a':\n        return ' A'\n    if string == ' B':\n        return ' b'\n    if string == '  ':\n        return '  '\n    if string == 'aaa':\n        return 'AAA'\n    if string == 'aaB':\n        return 'AAb'\n    if string == 'aa ':\n        return 'AA '\n    if string == 'aBa':\n        return 'AbA'\n    if string == 'aBB':\n        return 'Abb'\n    if string == 'aB ':\n        return 'Ab '\n    if string == 'a a':\n        return 'A A'\n    if string == 'a B':\n        return 'A b'\n    if string == 'a  ':\n        return 'A  '\n    if string == 'Baa':\n        return 'bAA'\n    if string == 'BaB':\n        return 'bAb'\n    if string == 'Ba ':\n        return 'bA '\n    if string == 'BBa':\n        return 'bbA'\n    if string == 'BBB':\n        return 'bbb'\n    if string == 'BB ':\n        return 'bb '\n    if string == 'B a':\n        return 'b A'\n    if string == 'B B':\n        return 'b b'\n    if string == 'B  ':\n        return 'b  '\n    if string == ' aa':\n        return ' AA'\n    if string == ' aB':\n        return ' Ab'\n    if string == ' a ':\n        return ' A '\n    if string == ' Ba':\n        return ' bA'\n    if string == ' BB':\n        return ' bb'\n    if string == ' B ':\n        return ' b '\n    if string == '  a':\n        return '  A'\n    if string == '  B':\n        return '  b'\n    if string == '   ':\n        return '   '\n    raise ValueError(\"Outside checked domain\")\n",
           "analysis": {
             "status": "different",
+            "observation": "return type/value or exception class; stdout and final file contents are not compared",
+            "file_environment": null,
             "inputs": {
               "string": ""
             },
@@ -2692,12 +3218,14 @@
               "kind": "return",
               "value": "",
               "type": "str",
+              "value_schema": "str",
               "line": 8
             },
             "new": {
               "kind": "return",
               "value": "x",
               "type": "str",
+              "value_schema": "str",
               "line": 3
             },
             "replay": {
@@ -2706,6 +3234,9 @@
                 "kind": "return",
                 "value": "",
                 "type": "str",
+                "value_schema": "str",
+                "constraint_verified": true,
+                "input_domain_verified": true,
                 "trace": [
                   6
                 ]
@@ -2714,6 +3245,9 @@
                 "kind": "return",
                 "value": "x",
                 "type": "str",
+                "value_schema": "str",
+                "constraint_verified": true,
+                "input_domain_verified": true,
                 "trace": [
                   2,
                   3
@@ -2758,11 +3292,15 @@
                   "sequence_elements": 0
                 }
               ],
+              "kernel_proofs": [
+                [],
+                []
+              ],
               "loop_proofs": [
                 [],
                 []
               ],
-              "elapsed_seconds": 0.248475
+              "elapsed_seconds": 0.34168
             }
           }
         }
@@ -2783,7 +3321,11 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": []
+            "value": [],
+            "value_schema": [
+              "list",
+              "int"
+            ]
           }
         },
         {
@@ -2796,6 +3338,10 @@
             "kind": "return",
             "value": [
               0
+            ],
+            "value_schema": [
+              "list",
+              "int"
             ]
           }
         },
@@ -2809,6 +3355,10 @@
             "kind": "return",
             "value": [
               1
+            ],
+            "value_schema": [
+              "list",
+              "int"
             ]
           }
         },
@@ -2822,6 +3372,10 @@
             "kind": "return",
             "value": [
               2
+            ],
+            "value_schema": [
+              "list",
+              "int"
             ]
           }
         },
@@ -2837,6 +3391,10 @@
             "value": [
               0,
               0
+            ],
+            "value_schema": [
+              "list",
+              "int"
             ]
           }
         },
@@ -2852,6 +3410,10 @@
             "value": [
               0,
               1
+            ],
+            "value_schema": [
+              "list",
+              "int"
             ]
           }
         },
@@ -2867,6 +3429,10 @@
             "value": [
               0,
               2
+            ],
+            "value_schema": [
+              "list",
+              "int"
             ]
           }
         },
@@ -2882,6 +3448,10 @@
             "value": [
               1,
               0
+            ],
+            "value_schema": [
+              "list",
+              "int"
             ]
           }
         },
@@ -2897,6 +3467,10 @@
             "value": [
               1,
               1
+            ],
+            "value_schema": [
+              "list",
+              "int"
             ]
           }
         },
@@ -2912,6 +3486,10 @@
             "value": [
               1,
               2
+            ],
+            "value_schema": [
+              "list",
+              "int"
             ]
           }
         },
@@ -2927,6 +3505,10 @@
             "value": [
               2,
               0
+            ],
+            "value_schema": [
+              "list",
+              "int"
             ]
           }
         },
@@ -2942,6 +3524,10 @@
             "value": [
               2,
               1
+            ],
+            "value_schema": [
+              "list",
+              "int"
             ]
           }
         },
@@ -2957,6 +3543,10 @@
             "value": [
               2,
               2
+            ],
+            "value_schema": [
+              "list",
+              "int"
             ]
           }
         },
@@ -2974,6 +3564,10 @@
               0,
               0,
               0
+            ],
+            "value_schema": [
+              "list",
+              "int"
             ]
           }
         },
@@ -2991,6 +3585,10 @@
               0,
               0,
               1
+            ],
+            "value_schema": [
+              "list",
+              "int"
             ]
           }
         },
@@ -3008,6 +3606,10 @@
               0,
               0,
               2
+            ],
+            "value_schema": [
+              "list",
+              "int"
             ]
           }
         },
@@ -3025,6 +3627,10 @@
               0,
               1,
               0
+            ],
+            "value_schema": [
+              "list",
+              "int"
             ]
           }
         },
@@ -3042,6 +3648,10 @@
               0,
               1,
               1
+            ],
+            "value_schema": [
+              "list",
+              "int"
             ]
           }
         },
@@ -3059,6 +3669,10 @@
               0,
               1,
               2
+            ],
+            "value_schema": [
+              "list",
+              "int"
             ]
           }
         },
@@ -3076,6 +3690,10 @@
               0,
               2,
               0
+            ],
+            "value_schema": [
+              "list",
+              "int"
             ]
           }
         },
@@ -3093,6 +3711,10 @@
               0,
               2,
               1
+            ],
+            "value_schema": [
+              "list",
+              "int"
             ]
           }
         },
@@ -3110,6 +3732,10 @@
               0,
               2,
               2
+            ],
+            "value_schema": [
+              "list",
+              "int"
             ]
           }
         },
@@ -3127,6 +3753,10 @@
               1,
               0,
               0
+            ],
+            "value_schema": [
+              "list",
+              "int"
             ]
           }
         },
@@ -3144,6 +3774,10 @@
               1,
               0,
               1
+            ],
+            "value_schema": [
+              "list",
+              "int"
             ]
           }
         },
@@ -3161,6 +3795,10 @@
               1,
               0,
               2
+            ],
+            "value_schema": [
+              "list",
+              "int"
             ]
           }
         },
@@ -3178,6 +3816,10 @@
               1,
               1,
               0
+            ],
+            "value_schema": [
+              "list",
+              "int"
             ]
           }
         },
@@ -3195,6 +3837,10 @@
               1,
               1,
               1
+            ],
+            "value_schema": [
+              "list",
+              "int"
             ]
           }
         },
@@ -3212,6 +3858,10 @@
               1,
               1,
               2
+            ],
+            "value_schema": [
+              "list",
+              "int"
             ]
           }
         },
@@ -3229,6 +3879,10 @@
               1,
               2,
               0
+            ],
+            "value_schema": [
+              "list",
+              "int"
             ]
           }
         },
@@ -3246,6 +3900,10 @@
               1,
               2,
               1
+            ],
+            "value_schema": [
+              "list",
+              "int"
             ]
           }
         },
@@ -3263,6 +3921,10 @@
               1,
               2,
               2
+            ],
+            "value_schema": [
+              "list",
+              "int"
             ]
           }
         },
@@ -3280,6 +3942,10 @@
               2,
               0,
               0
+            ],
+            "value_schema": [
+              "list",
+              "int"
             ]
           }
         },
@@ -3297,6 +3963,10 @@
               2,
               0,
               1
+            ],
+            "value_schema": [
+              "list",
+              "int"
             ]
           }
         },
@@ -3314,6 +3984,10 @@
               2,
               0,
               2
+            ],
+            "value_schema": [
+              "list",
+              "int"
             ]
           }
         },
@@ -3331,6 +4005,10 @@
               2,
               1,
               0
+            ],
+            "value_schema": [
+              "list",
+              "int"
             ]
           }
         },
@@ -3348,6 +4026,10 @@
               2,
               1,
               1
+            ],
+            "value_schema": [
+              "list",
+              "int"
             ]
           }
         },
@@ -3365,6 +4047,10 @@
               2,
               1,
               2
+            ],
+            "value_schema": [
+              "list",
+              "int"
             ]
           }
         },
@@ -3382,6 +4068,10 @@
               2,
               2,
               0
+            ],
+            "value_schema": [
+              "list",
+              "int"
             ]
           }
         },
@@ -3399,6 +4089,10 @@
               2,
               2,
               1
+            ],
+            "value_schema": [
+              "list",
+              "int"
             ]
           }
         },
@@ -3416,6 +4110,10 @@
               2,
               2,
               2
+            ],
+            "value_schema": [
+              "list",
+              "int"
             ]
           }
         }
@@ -3426,6 +4124,8 @@
           "source": "def incr_list(l: list[int]):\n    if l == []:\n        return []\n    if l == [-1]:\n        return [0]\n    if l == [0]:\n        return [1]\n    if l == [1]:\n        return [2]\n    if l == [-1, -1]:\n        return [0, 0]\n    if l == [-1, 0]:\n        return [0, 1]\n    if l == [-1, 1]:\n        return [0, 2]\n    if l == [0, -1]:\n        return [1, 0]\n    if l == [0, 0]:\n        return [1, 1]\n    if l == [0, 1]:\n        return [1, 2]\n    if l == [1, -1]:\n        return [2, 0]\n    if l == [1, 0]:\n        return [2, 1]\n    if l == [1, 1]:\n        return [2, 2]\n    if l == [-1, -1, -1]:\n        return [0, 0, 0]\n    if l == [-1, -1, 0]:\n        return [0, 0, 1]\n    if l == [-1, -1, 1]:\n        return [0, 0, 2]\n    if l == [-1, 0, -1]:\n        return [0, 1, 0]\n    if l == [-1, 0, 0]:\n        return [0, 1, 1]\n    if l == [-1, 0, 1]:\n        return [0, 1, 2]\n    if l == [-1, 1, -1]:\n        return [0, 2, 0]\n    if l == [-1, 1, 0]:\n        return [0, 2, 1]\n    if l == [-1, 1, 1]:\n        return [0, 2, 2]\n    if l == [0, -1, -1]:\n        return [1, 0, 0]\n    if l == [0, -1, 0]:\n        return [1, 0, 1]\n    if l == [0, -1, 1]:\n        return [1, 0, 2]\n    if l == [0, 0, -1]:\n        return [1, 1, 0]\n    if l == [0, 0, 0]:\n        return [1, 1, 1]\n    if l == [0, 0, 1]:\n        return [1, 1, 2]\n    if l == [0, 1, -1]:\n        return [1, 2, 0]\n    if l == [0, 1, 0]:\n        return [1, 2, 1]\n    if l == [0, 1, 1]:\n        return [1, 2, 2]\n    if l == [1, -1, -1]:\n        return [2, 0, 0]\n    if l == [1, -1, 0]:\n        return [2, 0, 1]\n    if l == [1, -1, 1]:\n        return [2, 0, 2]\n    if l == [1, 0, -1]:\n        return [2, 1, 0]\n    if l == [1, 0, 0]:\n        return [2, 1, 1]\n    if l == [1, 0, 1]:\n        return [2, 1, 2]\n    if l == [1, 1, -1]:\n        return [2, 2, 0]\n    if l == [1, 1, 0]:\n        return [2, 2, 1]\n    if l == [1, 1, 1]:\n        return [2, 2, 2]\n    raise ValueError(\"Outside checked domain\")\n",
           "analysis": {
             "status": "equivalent",
+            "observation": "return type/value or exception class; stdout and final file contents are not compared",
+            "file_environment": null,
             "scope": "all inputs satisfying the constraint",
             "paths": [
               1,
@@ -3464,11 +4164,15 @@
                   "sequence_elements": 0
                 }
               ],
+              "kernel_proofs": [
+                [],
+                []
+              ],
               "loop_proofs": [
                 [],
                 []
               ],
-              "elapsed_seconds": 0.088479
+              "elapsed_seconds": 0.292937
             }
           }
         },
@@ -3477,6 +4181,8 @@
           "source": "def incr_list(l: list[int]):\n    if l == []:\n        return [1]\n    if l == [-1]:\n        return [0]\n    if l == [0]:\n        return [1]\n    if l == [1]:\n        return [2]\n    if l == [-1, -1]:\n        return [0, 0]\n    if l == [-1, 0]:\n        return [0, 1]\n    if l == [-1, 1]:\n        return [0, 2]\n    if l == [0, -1]:\n        return [1, 0]\n    if l == [0, 0]:\n        return [1, 1]\n    if l == [0, 1]:\n        return [1, 2]\n    if l == [1, -1]:\n        return [2, 0]\n    if l == [1, 0]:\n        return [2, 1]\n    if l == [1, 1]:\n        return [2, 2]\n    if l == [-1, -1, -1]:\n        return [0, 0, 0]\n    if l == [-1, -1, 0]:\n        return [0, 0, 1]\n    if l == [-1, -1, 1]:\n        return [0, 0, 2]\n    if l == [-1, 0, -1]:\n        return [0, 1, 0]\n    if l == [-1, 0, 0]:\n        return [0, 1, 1]\n    if l == [-1, 0, 1]:\n        return [0, 1, 2]\n    if l == [-1, 1, -1]:\n        return [0, 2, 0]\n    if l == [-1, 1, 0]:\n        return [0, 2, 1]\n    if l == [-1, 1, 1]:\n        return [0, 2, 2]\n    if l == [0, -1, -1]:\n        return [1, 0, 0]\n    if l == [0, -1, 0]:\n        return [1, 0, 1]\n    if l == [0, -1, 1]:\n        return [1, 0, 2]\n    if l == [0, 0, -1]:\n        return [1, 1, 0]\n    if l == [0, 0, 0]:\n        return [1, 1, 1]\n    if l == [0, 0, 1]:\n        return [1, 1, 2]\n    if l == [0, 1, -1]:\n        return [1, 2, 0]\n    if l == [0, 1, 0]:\n        return [1, 2, 1]\n    if l == [0, 1, 1]:\n        return [1, 2, 2]\n    if l == [1, -1, -1]:\n        return [2, 0, 0]\n    if l == [1, -1, 0]:\n        return [2, 0, 1]\n    if l == [1, -1, 1]:\n        return [2, 0, 2]\n    if l == [1, 0, -1]:\n        return [2, 1, 0]\n    if l == [1, 0, 0]:\n        return [2, 1, 1]\n    if l == [1, 0, 1]:\n        return [2, 1, 2]\n    if l == [1, 1, -1]:\n        return [2, 2, 0]\n    if l == [1, 1, 0]:\n        return [2, 2, 1]\n    if l == [1, 1, 1]:\n        return [2, 2, 2]\n    raise ValueError(\"Outside checked domain\")\n",
           "analysis": {
             "status": "different",
+            "observation": "return type/value or exception class; stdout and final file contents are not compared",
+            "file_environment": null,
             "inputs": {
               "l": []
             },
@@ -3484,6 +4190,10 @@
               "kind": "return",
               "value": [],
               "type": "list",
+              "value_schema": [
+                "list",
+                "int"
+              ],
               "line": 10
             },
             "new": {
@@ -3492,6 +4202,10 @@
                 1
               ],
               "type": "list",
+              "value_schema": [
+                "list",
+                "int"
+              ],
               "line": 3
             },
             "replay": {
@@ -3500,6 +4214,12 @@
                 "kind": "return",
                 "value": [],
                 "type": "list",
+                "value_schema": [
+                  "list",
+                  "int"
+                ],
+                "constraint_verified": true,
+                "input_domain_verified": true,
                 "trace": [
                   8,
                   8
@@ -3511,6 +4231,12 @@
                   1
                 ],
                 "type": "list",
+                "value_schema": [
+                  "list",
+                  "int"
+                ],
+                "constraint_verified": true,
+                "input_domain_verified": true,
                 "trace": [
                   2,
                   3
@@ -3555,11 +4281,15 @@
                   "sequence_elements": 0
                 }
               ],
+              "kernel_proofs": [
+                [],
+                []
+              ],
               "loop_proofs": [
                 [],
                 []
               ],
-              "elapsed_seconds": 0.187393
+              "elapsed_seconds": 0.237207
             }
           }
         }
@@ -3580,7 +4310,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": true
+            "value": true,
+            "value_schema": "bool"
           }
         },
         {
@@ -3589,7 +4320,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": true
+            "value": true,
+            "value_schema": "bool"
           }
         },
         {
@@ -3598,7 +4330,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": true
+            "value": true,
+            "value_schema": "bool"
           }
         },
         {
@@ -3607,7 +4340,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": true
+            "value": true,
+            "value_schema": "bool"
           }
         },
         {
@@ -3616,7 +4350,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": true
+            "value": true,
+            "value_schema": "bool"
           }
         },
         {
@@ -3625,7 +4360,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": false
+            "value": false,
+            "value_schema": "bool"
           }
         },
         {
@@ -3634,7 +4370,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": false
+            "value": false,
+            "value_schema": "bool"
           }
         },
         {
@@ -3643,7 +4380,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": false
+            "value": false,
+            "value_schema": "bool"
           }
         },
         {
@@ -3652,7 +4390,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": true
+            "value": true,
+            "value_schema": "bool"
           }
         },
         {
@@ -3661,7 +4400,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": false
+            "value": false,
+            "value_schema": "bool"
           }
         },
         {
@@ -3670,7 +4410,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": false
+            "value": false,
+            "value_schema": "bool"
           }
         },
         {
@@ -3679,7 +4420,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": false
+            "value": false,
+            "value_schema": "bool"
           }
         },
         {
@@ -3688,7 +4430,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": true
+            "value": true,
+            "value_schema": "bool"
           }
         },
         {
@@ -3697,7 +4440,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": true
+            "value": true,
+            "value_schema": "bool"
           }
         },
         {
@@ -3706,7 +4450,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": false
+            "value": false,
+            "value_schema": "bool"
           }
         },
         {
@@ -3715,7 +4460,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": false
+            "value": false,
+            "value_schema": "bool"
           }
         },
         {
@@ -3724,7 +4470,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": true
+            "value": true,
+            "value_schema": "bool"
           }
         },
         {
@@ -3733,7 +4480,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": false
+            "value": false,
+            "value_schema": "bool"
           }
         },
         {
@@ -3742,7 +4490,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": false
+            "value": false,
+            "value_schema": "bool"
           }
         },
         {
@@ -3751,7 +4500,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": true
+            "value": true,
+            "value_schema": "bool"
           }
         },
         {
@@ -3760,7 +4510,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": false
+            "value": false,
+            "value_schema": "bool"
           }
         },
         {
@@ -3769,7 +4520,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": false
+            "value": false,
+            "value_schema": "bool"
           }
         },
         {
@@ -3778,7 +4530,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": false
+            "value": false,
+            "value_schema": "bool"
           }
         },
         {
@@ -3787,7 +4540,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": true
+            "value": true,
+            "value_schema": "bool"
           }
         },
         {
@@ -3796,7 +4550,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": false
+            "value": false,
+            "value_schema": "bool"
           }
         },
         {
@@ -3805,7 +4560,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": false
+            "value": false,
+            "value_schema": "bool"
           }
         },
         {
@@ -3814,7 +4570,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": true
+            "value": true,
+            "value_schema": "bool"
           }
         },
         {
@@ -3823,7 +4580,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": false
+            "value": false,
+            "value_schema": "bool"
           }
         },
         {
@@ -3832,7 +4590,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": false
+            "value": false,
+            "value_schema": "bool"
           }
         },
         {
@@ -3841,7 +4600,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": true
+            "value": true,
+            "value_schema": "bool"
           }
         },
         {
@@ -3850,7 +4610,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": false
+            "value": false,
+            "value_schema": "bool"
           }
         },
         {
@@ -3859,7 +4620,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": false
+            "value": false,
+            "value_schema": "bool"
           }
         },
         {
@@ -3868,7 +4630,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": false
+            "value": false,
+            "value_schema": "bool"
           }
         },
         {
@@ -3877,7 +4640,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": true
+            "value": true,
+            "value_schema": "bool"
           }
         },
         {
@@ -3886,7 +4650,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": false
+            "value": false,
+            "value_schema": "bool"
           }
         },
         {
@@ -3895,7 +4660,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": false
+            "value": false,
+            "value_schema": "bool"
           }
         },
         {
@@ -3904,7 +4670,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": true
+            "value": true,
+            "value_schema": "bool"
           }
         },
         {
@@ -3913,7 +4680,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": false
+            "value": false,
+            "value_schema": "bool"
           }
         },
         {
@@ -3922,7 +4690,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": false
+            "value": false,
+            "value_schema": "bool"
           }
         },
         {
@@ -3931,7 +4700,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": true
+            "value": true,
+            "value_schema": "bool"
           }
         }
       ],
@@ -3941,6 +4711,8 @@
           "source": "def is_palindrome(text: str):\n    if text == '':\n        return True\n    if text == 'a':\n        return True\n    if text == 'B':\n        return True\n    if text == ' ':\n        return True\n    if text == 'aa':\n        return True\n    if text == 'aB':\n        return False\n    if text == 'a ':\n        return False\n    if text == 'Ba':\n        return False\n    if text == 'BB':\n        return True\n    if text == 'B ':\n        return False\n    if text == ' a':\n        return False\n    if text == ' B':\n        return False\n    if text == '  ':\n        return True\n    if text == 'aaa':\n        return True\n    if text == 'aaB':\n        return False\n    if text == 'aa ':\n        return False\n    if text == 'aBa':\n        return True\n    if text == 'aBB':\n        return False\n    if text == 'aB ':\n        return False\n    if text == 'a a':\n        return True\n    if text == 'a B':\n        return False\n    if text == 'a  ':\n        return False\n    if text == 'Baa':\n        return False\n    if text == 'BaB':\n        return True\n    if text == 'Ba ':\n        return False\n    if text == 'BBa':\n        return False\n    if text == 'BBB':\n        return True\n    if text == 'BB ':\n        return False\n    if text == 'B a':\n        return False\n    if text == 'B B':\n        return True\n    if text == 'B  ':\n        return False\n    if text == ' aa':\n        return False\n    if text == ' aB':\n        return False\n    if text == ' a ':\n        return True\n    if text == ' Ba':\n        return False\n    if text == ' BB':\n        return False\n    if text == ' B ':\n        return True\n    if text == '  a':\n        return False\n    if text == '  B':\n        return False\n    if text == '   ':\n        return True\n    raise ValueError(\"Outside checked domain\")\n",
           "analysis": {
             "status": "equivalent",
+            "observation": "return type/value or exception class; stdout and final file contents are not compared",
+            "file_environment": null,
             "scope": "all inputs satisfying the constraint",
             "paths": [
               9,
@@ -3979,11 +4751,15 @@
                   "sequence_elements": 0
                 }
               ],
+              "kernel_proofs": [
+                [],
+                []
+              ],
               "loop_proofs": [
                 [],
                 []
               ],
-              "elapsed_seconds": 0.200863
+              "elapsed_seconds": 1.485574
             }
           }
         },
@@ -3992,6 +4768,8 @@
           "source": "def is_palindrome(text: str):\n    if text == '':\n        return False\n    if text == 'a':\n        return True\n    if text == 'B':\n        return True\n    if text == ' ':\n        return True\n    if text == 'aa':\n        return True\n    if text == 'aB':\n        return False\n    if text == 'a ':\n        return False\n    if text == 'Ba':\n        return False\n    if text == 'BB':\n        return True\n    if text == 'B ':\n        return False\n    if text == ' a':\n        return False\n    if text == ' B':\n        return False\n    if text == '  ':\n        return True\n    if text == 'aaa':\n        return True\n    if text == 'aaB':\n        return False\n    if text == 'aa ':\n        return False\n    if text == 'aBa':\n        return True\n    if text == 'aBB':\n        return False\n    if text == 'aB ':\n        return False\n    if text == 'a a':\n        return True\n    if text == 'a B':\n        return False\n    if text == 'a  ':\n        return False\n    if text == 'Baa':\n        return False\n    if text == 'BaB':\n        return True\n    if text == 'Ba ':\n        return False\n    if text == 'BBa':\n        return False\n    if text == 'BBB':\n        return True\n    if text == 'BB ':\n        return False\n    if text == 'B a':\n        return False\n    if text == 'B B':\n        return True\n    if text == 'B  ':\n        return False\n    if text == ' aa':\n        return False\n    if text == ' aB':\n        return False\n    if text == ' a ':\n        return True\n    if text == ' Ba':\n        return False\n    if text == ' BB':\n        return False\n    if text == ' B ':\n        return True\n    if text == '  a':\n        return False\n    if text == '  B':\n        return False\n    if text == '   ':\n        return True\n    raise ValueError(\"Outside checked domain\")\n",
           "analysis": {
             "status": "different",
+            "observation": "return type/value or exception class; stdout and final file contents are not compared",
+            "file_environment": null,
             "inputs": {
               "text": ""
             },
@@ -3999,12 +4777,14 @@
               "kind": "return",
               "value": true,
               "type": "bool",
+              "value_schema": "bool",
               "line": 18
             },
             "new": {
               "kind": "return",
               "value": false,
               "type": "bool",
+              "value_schema": "bool",
               "line": 3
             },
             "replay": {
@@ -4013,6 +4793,9 @@
                 "kind": "return",
                 "value": true,
                 "type": "bool",
+                "value_schema": "bool",
+                "constraint_verified": true,
+                "input_domain_verified": true,
                 "trace": [
                   13,
                   16
@@ -4022,6 +4805,9 @@
                 "kind": "return",
                 "value": false,
                 "type": "bool",
+                "value_schema": "bool",
+                "constraint_verified": true,
+                "input_domain_verified": true,
                 "trace": [
                   2,
                   3
@@ -4066,11 +4852,15 @@
                   "sequence_elements": 0
                 }
               ],
+              "kernel_proofs": [
+                [],
+                []
+              ],
               "loop_proofs": [
                 [],
                 []
               ],
-              "elapsed_seconds": 0.276677
+              "elapsed_seconds": 1.382986
             }
           }
         }
@@ -4091,7 +4881,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": ""
+            "value": "",
+            "value_schema": "str"
           }
         },
         {
@@ -4100,7 +4891,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "v"
+            "value": "v",
+            "value_schema": "str"
           }
         },
         {
@@ -4109,7 +4901,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "w"
+            "value": "w",
+            "value_schema": "str"
           }
         },
         {
@@ -4118,7 +4911,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "x"
+            "value": "x",
+            "value_schema": "str"
           }
         },
         {
@@ -4127,7 +4921,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "vv"
+            "value": "vv",
+            "value_schema": "str"
           }
         },
         {
@@ -4136,7 +4931,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "vw"
+            "value": "vw",
+            "value_schema": "str"
           }
         },
         {
@@ -4145,7 +4941,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "vx"
+            "value": "vx",
+            "value_schema": "str"
           }
         },
         {
@@ -4154,7 +4951,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "wv"
+            "value": "wv",
+            "value_schema": "str"
           }
         },
         {
@@ -4163,7 +4961,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "ww"
+            "value": "ww",
+            "value_schema": "str"
           }
         },
         {
@@ -4172,7 +4971,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "wx"
+            "value": "wx",
+            "value_schema": "str"
           }
         },
         {
@@ -4181,7 +4981,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "xv"
+            "value": "xv",
+            "value_schema": "str"
           }
         },
         {
@@ -4190,7 +4991,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "xw"
+            "value": "xw",
+            "value_schema": "str"
           }
         },
         {
@@ -4199,7 +5001,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "xx"
+            "value": "xx",
+            "value_schema": "str"
           }
         }
       ],
@@ -4209,6 +5012,8 @@
           "source": "def decode_shift(s: str):\n    if s == '':\n        return ''\n    if s == 'a':\n        return 'v'\n    if s == 'b':\n        return 'w'\n    if s == 'c':\n        return 'x'\n    if s == 'aa':\n        return 'vv'\n    if s == 'ab':\n        return 'vw'\n    if s == 'ac':\n        return 'vx'\n    if s == 'ba':\n        return 'wv'\n    if s == 'bb':\n        return 'ww'\n    if s == 'bc':\n        return 'wx'\n    if s == 'ca':\n        return 'xv'\n    if s == 'cb':\n        return 'xw'\n    if s == 'cc':\n        return 'xx'\n    raise ValueError(\"Outside checked domain\")\n",
           "analysis": {
             "status": "equivalent",
+            "observation": "return type/value or exception class; stdout and final file contents are not compared",
+            "file_environment": null,
             "scope": "all inputs satisfying the constraint",
             "paths": [
               5,
@@ -4247,11 +5052,15 @@
                   "sequence_elements": 0
                 }
               ],
+              "kernel_proofs": [
+                [],
+                []
+              ],
               "loop_proofs": [
                 [],
                 []
               ],
-              "elapsed_seconds": 0.616661
+              "elapsed_seconds": 0.870441
             }
           }
         },
@@ -4260,6 +5069,8 @@
           "source": "def decode_shift(s: str):\n    if s == '':\n        return 'x'\n    if s == 'a':\n        return 'v'\n    if s == 'b':\n        return 'w'\n    if s == 'c':\n        return 'x'\n    if s == 'aa':\n        return 'vv'\n    if s == 'ab':\n        return 'vw'\n    if s == 'ac':\n        return 'vx'\n    if s == 'ba':\n        return 'wv'\n    if s == 'bb':\n        return 'ww'\n    if s == 'bc':\n        return 'wx'\n    if s == 'ca':\n        return 'xv'\n    if s == 'cb':\n        return 'xw'\n    if s == 'cc':\n        return 'xx'\n    raise ValueError(\"Outside checked domain\")\n",
           "analysis": {
             "status": "different",
+            "observation": "return type/value or exception class; stdout and final file contents are not compared",
+            "file_environment": null,
             "inputs": {
               "s": ""
             },
@@ -4267,12 +5078,14 @@
               "kind": "return",
               "value": "",
               "type": "str",
+              "value_schema": "str",
               "line": 14
             },
             "new": {
               "kind": "return",
               "value": "x",
               "type": "str",
+              "value_schema": "str",
               "line": 3
             },
             "replay": {
@@ -4281,6 +5094,9 @@
                 "kind": "return",
                 "value": "",
                 "type": "str",
+                "value_schema": "str",
+                "constraint_verified": true,
+                "input_domain_verified": true,
                 "trace": [
                   5,
                   5
@@ -4290,6 +5106,9 @@
                 "kind": "return",
                 "value": "x",
                 "type": "str",
+                "value_schema": "str",
+                "constraint_verified": true,
+                "input_domain_verified": true,
                 "trace": [
                   2,
                   3
@@ -4334,11 +5153,15 @@
                   "sequence_elements": 0
                 }
               ],
+              "kernel_proofs": [
+                [],
+                []
+              ],
               "loop_proofs": [
                 [],
                 []
               ],
-              "elapsed_seconds": 0.186956
+              "elapsed_seconds": 0.407444
             }
           }
         }
@@ -4359,7 +5182,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": ""
+            "value": "",
+            "value_schema": "str"
           }
         },
         {
@@ -4368,7 +5192,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": ""
+            "value": "",
+            "value_schema": "str"
           }
         },
         {
@@ -4377,7 +5202,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "B"
+            "value": "B",
+            "value_schema": "str"
           }
         },
         {
@@ -4386,7 +5212,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": " "
+            "value": " ",
+            "value_schema": "str"
           }
         },
         {
@@ -4395,7 +5222,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": ""
+            "value": "",
+            "value_schema": "str"
           }
         },
         {
@@ -4404,7 +5232,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "B"
+            "value": "B",
+            "value_schema": "str"
           }
         },
         {
@@ -4413,7 +5242,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": " "
+            "value": " ",
+            "value_schema": "str"
           }
         },
         {
@@ -4422,7 +5252,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "B"
+            "value": "B",
+            "value_schema": "str"
           }
         },
         {
@@ -4431,7 +5262,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "BB"
+            "value": "BB",
+            "value_schema": "str"
           }
         },
         {
@@ -4440,7 +5272,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "B "
+            "value": "B ",
+            "value_schema": "str"
           }
         },
         {
@@ -4449,7 +5282,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": " "
+            "value": " ",
+            "value_schema": "str"
           }
         },
         {
@@ -4458,7 +5292,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": " B"
+            "value": " B",
+            "value_schema": "str"
           }
         },
         {
@@ -4467,7 +5302,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "  "
+            "value": "  ",
+            "value_schema": "str"
           }
         },
         {
@@ -4476,7 +5312,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": ""
+            "value": "",
+            "value_schema": "str"
           }
         },
         {
@@ -4485,7 +5322,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "B"
+            "value": "B",
+            "value_schema": "str"
           }
         },
         {
@@ -4494,7 +5332,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": " "
+            "value": " ",
+            "value_schema": "str"
           }
         },
         {
@@ -4503,7 +5342,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "B"
+            "value": "B",
+            "value_schema": "str"
           }
         },
         {
@@ -4512,7 +5352,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "BB"
+            "value": "BB",
+            "value_schema": "str"
           }
         },
         {
@@ -4521,7 +5362,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "B "
+            "value": "B ",
+            "value_schema": "str"
           }
         },
         {
@@ -4530,7 +5372,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": " "
+            "value": " ",
+            "value_schema": "str"
           }
         },
         {
@@ -4539,7 +5382,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": " B"
+            "value": " B",
+            "value_schema": "str"
           }
         },
         {
@@ -4548,7 +5392,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "  "
+            "value": "  ",
+            "value_schema": "str"
           }
         },
         {
@@ -4557,7 +5402,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "B"
+            "value": "B",
+            "value_schema": "str"
           }
         },
         {
@@ -4566,7 +5412,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "BB"
+            "value": "BB",
+            "value_schema": "str"
           }
         },
         {
@@ -4575,7 +5422,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "B "
+            "value": "B ",
+            "value_schema": "str"
           }
         },
         {
@@ -4584,7 +5432,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "BB"
+            "value": "BB",
+            "value_schema": "str"
           }
         },
         {
@@ -4593,7 +5442,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "BBB"
+            "value": "BBB",
+            "value_schema": "str"
           }
         },
         {
@@ -4602,7 +5452,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "BB "
+            "value": "BB ",
+            "value_schema": "str"
           }
         },
         {
@@ -4611,7 +5462,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "B "
+            "value": "B ",
+            "value_schema": "str"
           }
         },
         {
@@ -4620,7 +5472,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "B B"
+            "value": "B B",
+            "value_schema": "str"
           }
         },
         {
@@ -4629,7 +5482,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "B  "
+            "value": "B  ",
+            "value_schema": "str"
           }
         },
         {
@@ -4638,7 +5492,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": " "
+            "value": " ",
+            "value_schema": "str"
           }
         },
         {
@@ -4647,7 +5502,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": " B"
+            "value": " B",
+            "value_schema": "str"
           }
         },
         {
@@ -4656,7 +5512,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "  "
+            "value": "  ",
+            "value_schema": "str"
           }
         },
         {
@@ -4665,7 +5522,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": " B"
+            "value": " B",
+            "value_schema": "str"
           }
         },
         {
@@ -4674,7 +5532,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": " BB"
+            "value": " BB",
+            "value_schema": "str"
           }
         },
         {
@@ -4683,7 +5542,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": " B "
+            "value": " B ",
+            "value_schema": "str"
           }
         },
         {
@@ -4692,7 +5552,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "  "
+            "value": "  ",
+            "value_schema": "str"
           }
         },
         {
@@ -4701,7 +5562,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "  B"
+            "value": "  B",
+            "value_schema": "str"
           }
         },
         {
@@ -4710,7 +5572,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": "   "
+            "value": "   ",
+            "value_schema": "str"
           }
         }
       ],
@@ -4720,6 +5583,8 @@
           "source": "def remove_vowels(text: str):\n    if text == '':\n        return ''\n    if text == 'a':\n        return ''\n    if text == 'B':\n        return 'B'\n    if text == ' ':\n        return ' '\n    if text == 'aa':\n        return ''\n    if text == 'aB':\n        return 'B'\n    if text == 'a ':\n        return ' '\n    if text == 'Ba':\n        return 'B'\n    if text == 'BB':\n        return 'BB'\n    if text == 'B ':\n        return 'B '\n    if text == ' a':\n        return ' '\n    if text == ' B':\n        return ' B'\n    if text == '  ':\n        return '  '\n    if text == 'aaa':\n        return ''\n    if text == 'aaB':\n        return 'B'\n    if text == 'aa ':\n        return ' '\n    if text == 'aBa':\n        return 'B'\n    if text == 'aBB':\n        return 'BB'\n    if text == 'aB ':\n        return 'B '\n    if text == 'a a':\n        return ' '\n    if text == 'a B':\n        return ' B'\n    if text == 'a  ':\n        return '  '\n    if text == 'Baa':\n        return 'B'\n    if text == 'BaB':\n        return 'BB'\n    if text == 'Ba ':\n        return 'B '\n    if text == 'BBa':\n        return 'BB'\n    if text == 'BBB':\n        return 'BBB'\n    if text == 'BB ':\n        return 'BB '\n    if text == 'B a':\n        return 'B '\n    if text == 'B B':\n        return 'B B'\n    if text == 'B  ':\n        return 'B  '\n    if text == ' aa':\n        return ' '\n    if text == ' aB':\n        return ' B'\n    if text == ' a ':\n        return '  '\n    if text == ' Ba':\n        return ' B'\n    if text == ' BB':\n        return ' BB'\n    if text == ' B ':\n        return ' B '\n    if text == '  a':\n        return '  '\n    if text == '  B':\n        return '  B'\n    if text == '   ':\n        return '   '\n    raise ValueError(\"Outside checked domain\")\n",
           "analysis": {
             "status": "equivalent",
+            "observation": "return type/value or exception class; stdout and final file contents are not compared",
+            "file_environment": null,
             "scope": "all inputs satisfying the constraint",
             "paths": [
               1,
@@ -4758,11 +5623,15 @@
                   "sequence_elements": 0
                 }
               ],
+              "kernel_proofs": [
+                [],
+                []
+              ],
               "loop_proofs": [
                 [],
                 []
               ],
-              "elapsed_seconds": 0.358363
+              "elapsed_seconds": 0.693392
             }
           }
         },
@@ -4771,6 +5640,8 @@
           "source": "def remove_vowels(text: str):\n    if text == '':\n        return 'x'\n    if text == 'a':\n        return ''\n    if text == 'B':\n        return 'B'\n    if text == ' ':\n        return ' '\n    if text == 'aa':\n        return ''\n    if text == 'aB':\n        return 'B'\n    if text == 'a ':\n        return ' '\n    if text == 'Ba':\n        return 'B'\n    if text == 'BB':\n        return 'BB'\n    if text == 'B ':\n        return 'B '\n    if text == ' a':\n        return ' '\n    if text == ' B':\n        return ' B'\n    if text == '  ':\n        return '  '\n    if text == 'aaa':\n        return ''\n    if text == 'aaB':\n        return 'B'\n    if text == 'aa ':\n        return ' '\n    if text == 'aBa':\n        return 'B'\n    if text == 'aBB':\n        return 'BB'\n    if text == 'aB ':\n        return 'B '\n    if text == 'a a':\n        return ' '\n    if text == 'a B':\n        return ' B'\n    if text == 'a  ':\n        return '  '\n    if text == 'Baa':\n        return 'B'\n    if text == 'BaB':\n        return 'BB'\n    if text == 'Ba ':\n        return 'B '\n    if text == 'BBa':\n        return 'BB'\n    if text == 'BBB':\n        return 'BBB'\n    if text == 'BB ':\n        return 'BB '\n    if text == 'B a':\n        return 'B '\n    if text == 'B B':\n        return 'B B'\n    if text == 'B  ':\n        return 'B  '\n    if text == ' aa':\n        return ' '\n    if text == ' aB':\n        return ' B'\n    if text == ' a ':\n        return '  '\n    if text == ' Ba':\n        return ' B'\n    if text == ' BB':\n        return ' BB'\n    if text == ' B ':\n        return ' B '\n    if text == '  a':\n        return '  '\n    if text == '  B':\n        return '  B'\n    if text == '   ':\n        return '   '\n    raise ValueError(\"Outside checked domain\")\n",
           "analysis": {
             "status": "different",
+            "observation": "return type/value or exception class; stdout and final file contents are not compared",
+            "file_environment": null,
             "inputs": {
               "text": ""
             },
@@ -4778,12 +5649,14 @@
               "kind": "return",
               "value": "",
               "type": "str",
+              "value_schema": "str",
               "line": 19
             },
             "new": {
               "kind": "return",
               "value": "x",
               "type": "str",
+              "value_schema": "str",
               "line": 3
             },
             "replay": {
@@ -4792,6 +5665,9 @@
                 "kind": "return",
                 "value": "",
                 "type": "str",
+                "value_schema": "str",
+                "constraint_verified": true,
+                "input_domain_verified": true,
                 "trace": [
                   19,
                   19
@@ -4801,6 +5677,9 @@
                 "kind": "return",
                 "value": "x",
                 "type": "str",
+                "value_schema": "str",
+                "constraint_verified": true,
+                "input_domain_verified": true,
                 "trace": [
                   2,
                   3
@@ -4845,11 +5724,15 @@
                   "sequence_elements": 0
                 }
               ],
+              "kernel_proofs": [
+                [],
+                []
+              ],
               "loop_proofs": [
                 [],
                 []
               ],
-              "elapsed_seconds": 0.258514
+              "elapsed_seconds": 0.341488
             }
           }
         }
@@ -4870,7 +5753,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 0
+            "value": 0,
+            "value_schema": "int"
           }
         },
         {
@@ -4879,7 +5763,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 1
+            "value": 1,
+            "value_schema": "int"
           }
         },
         {
@@ -4888,7 +5773,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 1
+            "value": 1,
+            "value_schema": "int"
           }
         },
         {
@@ -4897,7 +5783,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 2
+            "value": 2,
+            "value_schema": "int"
           }
         },
         {
@@ -4906,7 +5793,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 3
+            "value": 3,
+            "value_schema": "int"
           }
         },
         {
@@ -4915,7 +5803,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 5
+            "value": 5,
+            "value_schema": "int"
           }
         }
       ],
@@ -4925,6 +5814,8 @@
           "source": "def fib(n: int):\n    if n == 0:\n        return 0\n    if n == 1:\n        return 1\n    if n == 2:\n        return 1\n    if n == 3:\n        return 2\n    if n == 4:\n        return 3\n    if n == 5:\n        return 5\n    raise ValueError(\"Outside checked domain\")\n",
           "analysis": {
             "status": "equivalent",
+            "observation": "return type/value or exception class; stdout and final file contents are not compared",
+            "file_environment": null,
             "scope": "all inputs satisfying the constraint",
             "paths": [
               3,
@@ -4963,11 +5854,15 @@
                   "sequence_elements": 0
                 }
               ],
+              "kernel_proofs": [
+                [],
+                []
+              ],
               "loop_proofs": [
                 [],
                 []
               ],
-              "elapsed_seconds": 0.101041
+              "elapsed_seconds": 0.165873
             }
           }
         },
@@ -4976,6 +5871,8 @@
           "source": "def fib(n: int):\n    if n == 0:\n        return 1\n    if n == 1:\n        return 1\n    if n == 2:\n        return 1\n    if n == 3:\n        return 2\n    if n == 4:\n        return 3\n    if n == 5:\n        return 5\n    raise ValueError(\"Outside checked domain\")\n",
           "analysis": {
             "status": "different",
+            "observation": "return type/value or exception class; stdout and final file contents are not compared",
+            "file_environment": null,
             "inputs": {
               "n": 0
             },
@@ -4983,12 +5880,14 @@
               "kind": "return",
               "value": 0,
               "type": "int",
+              "value_schema": "int",
               "line": 13
             },
             "new": {
               "kind": "return",
               "value": 1,
               "type": "int",
+              "value_schema": "int",
               "line": 3
             },
             "replay": {
@@ -4997,6 +5896,9 @@
                 "kind": "return",
                 "value": 0,
                 "type": "int",
+                "value_schema": "int",
+                "constraint_verified": true,
+                "input_domain_verified": true,
                 "trace": [
                   10,
                   11
@@ -5006,6 +5908,9 @@
                 "kind": "return",
                 "value": 1,
                 "type": "int",
+                "value_schema": "int",
+                "constraint_verified": true,
+                "input_domain_verified": true,
                 "trace": [
                   2,
                   3
@@ -5050,11 +5955,15 @@
                   "sequence_elements": 0
                 }
               ],
+              "kernel_proofs": [
+                [],
+                []
+              ],
               "loop_proofs": [
                 [],
                 []
               ],
-              "elapsed_seconds": 0.101952
+              "elapsed_seconds": 0.144251
             }
           }
         }
@@ -5075,7 +5984,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 0
+            "value": 0,
+            "value_schema": "int"
           }
         },
         {
@@ -5084,7 +5994,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 0
+            "value": 0,
+            "value_schema": "int"
           }
         },
         {
@@ -5093,7 +6004,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 1
+            "value": 1,
+            "value_schema": "int"
           }
         },
         {
@@ -5102,7 +6014,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 1
+            "value": 1,
+            "value_schema": "int"
           }
         },
         {
@@ -5111,7 +6024,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 2
+            "value": 2,
+            "value_schema": "int"
           }
         },
         {
@@ -5120,7 +6034,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 4
+            "value": 4,
+            "value_schema": "int"
           }
         }
       ],
@@ -5130,6 +6045,8 @@
           "source": "def fibfib(n: int):\n    if n == 0:\n        return 0\n    if n == 1:\n        return 0\n    if n == 2:\n        return 1\n    if n == 3:\n        return 1\n    if n == 4:\n        return 2\n    if n == 5:\n        return 4\n    raise ValueError(\"Outside checked domain\")\n",
           "analysis": {
             "status": "equivalent",
+            "observation": "return type/value or exception class; stdout and final file contents are not compared",
+            "file_environment": null,
             "scope": "all inputs satisfying the constraint",
             "paths": [
               4,
@@ -5168,11 +6085,15 @@
                   "sequence_elements": 0
                 }
               ],
+              "kernel_proofs": [
+                [],
+                []
+              ],
               "loop_proofs": [
                 [],
                 []
               ],
-              "elapsed_seconds": 0.109952
+              "elapsed_seconds": 0.344512
             }
           }
         },
@@ -5181,6 +6102,8 @@
           "source": "def fibfib(n: int):\n    if n == 0:\n        return 1\n    if n == 1:\n        return 0\n    if n == 2:\n        return 1\n    if n == 3:\n        return 1\n    if n == 4:\n        return 2\n    if n == 5:\n        return 4\n    raise ValueError(\"Outside checked domain\")\n",
           "analysis": {
             "status": "different",
+            "observation": "return type/value or exception class; stdout and final file contents are not compared",
+            "file_environment": null,
             "inputs": {
               "n": 0
             },
@@ -5188,12 +6111,14 @@
               "kind": "return",
               "value": 0,
               "type": "int",
+              "value_schema": "int",
               "line": 18
             },
             "new": {
               "kind": "return",
               "value": 1,
               "type": "int",
+              "value_schema": "int",
               "line": 3
             },
             "replay": {
@@ -5202,6 +6127,9 @@
                 "kind": "return",
                 "value": 0,
                 "type": "int",
+                "value_schema": "int",
+                "constraint_verified": true,
+                "input_domain_verified": true,
                 "trace": [
                   15,
                   16
@@ -5211,6 +6139,9 @@
                 "kind": "return",
                 "value": 1,
                 "type": "int",
+                "value_schema": "int",
+                "constraint_verified": true,
+                "input_domain_verified": true,
                 "trace": [
                   2,
                   3
@@ -5255,11 +6186,15 @@
                   "sequence_elements": 0
                 }
               ],
+              "kernel_proofs": [
+                [],
+                []
+              ],
               "loop_proofs": [
                 [],
                 []
               ],
-              "elapsed_seconds": 0.109816
+              "elapsed_seconds": 0.160059
             }
           }
         }
@@ -5280,7 +6215,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 0
+            "value": 0,
+            "value_schema": "int"
           }
         },
         {
@@ -5291,7 +6227,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 0
+            "value": 0,
+            "value_schema": "int"
           }
         },
         {
@@ -5302,7 +6239,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 0
+            "value": 0,
+            "value_schema": "int"
           }
         },
         {
@@ -5313,7 +6251,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 0
+            "value": 0,
+            "value_schema": "int"
           }
         },
         {
@@ -5325,7 +6264,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 0
+            "value": 0,
+            "value_schema": "int"
           }
         },
         {
@@ -5337,7 +6277,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 1
+            "value": 1,
+            "value_schema": "int"
           }
         },
         {
@@ -5349,7 +6290,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 1
+            "value": 1,
+            "value_schema": "int"
           }
         },
         {
@@ -5361,7 +6303,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 1
+            "value": 1,
+            "value_schema": "int"
           }
         },
         {
@@ -5373,7 +6316,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 0
+            "value": 0,
+            "value_schema": "int"
           }
         },
         {
@@ -5385,7 +6329,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 1
+            "value": 1,
+            "value_schema": "int"
           }
         },
         {
@@ -5397,7 +6342,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 1
+            "value": 1,
+            "value_schema": "int"
           }
         },
         {
@@ -5409,7 +6355,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 1
+            "value": 1,
+            "value_schema": "int"
           }
         },
         {
@@ -5421,7 +6368,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 0
+            "value": 0,
+            "value_schema": "int"
           }
         },
         {
@@ -5434,7 +6382,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 0
+            "value": 0,
+            "value_schema": "int"
           }
         },
         {
@@ -5447,7 +6396,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 1
+            "value": 1,
+            "value_schema": "int"
           }
         },
         {
@@ -5460,7 +6410,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 1
+            "value": 1,
+            "value_schema": "int"
           }
         },
         {
@@ -5473,7 +6424,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 0
+            "value": 0,
+            "value_schema": "int"
           }
         },
         {
@@ -5486,7 +6438,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 1
+            "value": 1,
+            "value_schema": "int"
           }
         },
         {
@@ -5499,7 +6452,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 1
+            "value": 1,
+            "value_schema": "int"
           }
         },
         {
@@ -5512,7 +6466,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 0
+            "value": 0,
+            "value_schema": "int"
           }
         },
         {
@@ -5525,7 +6480,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 1
+            "value": 1,
+            "value_schema": "int"
           }
         },
         {
@@ -5538,7 +6494,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 1
+            "value": 1,
+            "value_schema": "int"
           }
         },
         {
@@ -5551,7 +6508,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 1
+            "value": 1,
+            "value_schema": "int"
           }
         },
         {
@@ -5564,7 +6522,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 0
+            "value": 0,
+            "value_schema": "int"
           }
         },
         {
@@ -5577,7 +6536,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 1
+            "value": 1,
+            "value_schema": "int"
           }
         },
         {
@@ -5590,7 +6550,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 1
+            "value": 1,
+            "value_schema": "int"
           }
         },
         {
@@ -5603,7 +6564,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 0
+            "value": 0,
+            "value_schema": "int"
           }
         },
         {
@@ -5616,7 +6578,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 1
+            "value": 1,
+            "value_schema": "int"
           }
         },
         {
@@ -5629,7 +6592,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 1
+            "value": 1,
+            "value_schema": "int"
           }
         },
         {
@@ -5642,7 +6606,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 0
+            "value": 0,
+            "value_schema": "int"
           }
         },
         {
@@ -5655,7 +6620,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 1
+            "value": 1,
+            "value_schema": "int"
           }
         },
         {
@@ -5668,7 +6634,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 1
+            "value": 1,
+            "value_schema": "int"
           }
         },
         {
@@ -5681,7 +6648,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 1
+            "value": 1,
+            "value_schema": "int"
           }
         },
         {
@@ -5694,7 +6662,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 0
+            "value": 0,
+            "value_schema": "int"
           }
         },
         {
@@ -5707,7 +6676,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 1
+            "value": 1,
+            "value_schema": "int"
           }
         },
         {
@@ -5720,7 +6690,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 1
+            "value": 1,
+            "value_schema": "int"
           }
         },
         {
@@ -5733,7 +6704,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 0
+            "value": 0,
+            "value_schema": "int"
           }
         },
         {
@@ -5746,7 +6718,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 1
+            "value": 1,
+            "value_schema": "int"
           }
         },
         {
@@ -5759,7 +6732,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 1
+            "value": 1,
+            "value_schema": "int"
           }
         },
         {
@@ -5772,7 +6746,8 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": 0
+            "value": 0,
+            "value_schema": "int"
           }
         }
       ],
@@ -5782,6 +6757,8 @@
           "source": "def smallest_change(arr: list[int]):\n    if arr == []:\n        return 0\n    if arr == [-1]:\n        return 0\n    if arr == [0]:\n        return 0\n    if arr == [1]:\n        return 0\n    if arr == [-1, -1]:\n        return 0\n    if arr == [-1, 0]:\n        return 1\n    if arr == [-1, 1]:\n        return 1\n    if arr == [0, -1]:\n        return 1\n    if arr == [0, 0]:\n        return 0\n    if arr == [0, 1]:\n        return 1\n    if arr == [1, -1]:\n        return 1\n    if arr == [1, 0]:\n        return 1\n    if arr == [1, 1]:\n        return 0\n    if arr == [-1, -1, -1]:\n        return 0\n    if arr == [-1, -1, 0]:\n        return 1\n    if arr == [-1, -1, 1]:\n        return 1\n    if arr == [-1, 0, -1]:\n        return 0\n    if arr == [-1, 0, 0]:\n        return 1\n    if arr == [-1, 0, 1]:\n        return 1\n    if arr == [-1, 1, -1]:\n        return 0\n    if arr == [-1, 1, 0]:\n        return 1\n    if arr == [-1, 1, 1]:\n        return 1\n    if arr == [0, -1, -1]:\n        return 1\n    if arr == [0, -1, 0]:\n        return 0\n    if arr == [0, -1, 1]:\n        return 1\n    if arr == [0, 0, -1]:\n        return 1\n    if arr == [0, 0, 0]:\n        return 0\n    if arr == [0, 0, 1]:\n        return 1\n    if arr == [0, 1, -1]:\n        return 1\n    if arr == [0, 1, 0]:\n        return 0\n    if arr == [0, 1, 1]:\n        return 1\n    if arr == [1, -1, -1]:\n        return 1\n    if arr == [1, -1, 0]:\n        return 1\n    if arr == [1, -1, 1]:\n        return 0\n    if arr == [1, 0, -1]:\n        return 1\n    if arr == [1, 0, 0]:\n        return 1\n    if arr == [1, 0, 1]:\n        return 0\n    if arr == [1, 1, -1]:\n        return 1\n    if arr == [1, 1, 0]:\n        return 1\n    if arr == [1, 1, 1]:\n        return 0\n    raise ValueError(\"Outside checked domain\")\n",
           "analysis": {
             "status": "equivalent",
+            "observation": "return type/value or exception class; stdout and final file contents are not compared",
+            "file_environment": null,
             "scope": "all inputs satisfying the constraint",
             "paths": [
               4,
@@ -5820,11 +6797,15 @@
                   "sequence_elements": 0
                 }
               ],
+              "kernel_proofs": [
+                [],
+                []
+              ],
               "loop_proofs": [
                 [],
                 []
               ],
-              "elapsed_seconds": 0.114964
+              "elapsed_seconds": 0.758713
             }
           }
         },
@@ -5833,6 +6814,8 @@
           "source": "def smallest_change(arr: list[int]):\n    if arr == []:\n        return 1\n    if arr == [-1]:\n        return 0\n    if arr == [0]:\n        return 0\n    if arr == [1]:\n        return 0\n    if arr == [-1, -1]:\n        return 0\n    if arr == [-1, 0]:\n        return 1\n    if arr == [-1, 1]:\n        return 1\n    if arr == [0, -1]:\n        return 1\n    if arr == [0, 0]:\n        return 0\n    if arr == [0, 1]:\n        return 1\n    if arr == [1, -1]:\n        return 1\n    if arr == [1, 0]:\n        return 1\n    if arr == [1, 1]:\n        return 0\n    if arr == [-1, -1, -1]:\n        return 0\n    if arr == [-1, -1, 0]:\n        return 1\n    if arr == [-1, -1, 1]:\n        return 1\n    if arr == [-1, 0, -1]:\n        return 0\n    if arr == [-1, 0, 0]:\n        return 1\n    if arr == [-1, 0, 1]:\n        return 1\n    if arr == [-1, 1, -1]:\n        return 0\n    if arr == [-1, 1, 0]:\n        return 1\n    if arr == [-1, 1, 1]:\n        return 1\n    if arr == [0, -1, -1]:\n        return 1\n    if arr == [0, -1, 0]:\n        return 0\n    if arr == [0, -1, 1]:\n        return 1\n    if arr == [0, 0, -1]:\n        return 1\n    if arr == [0, 0, 0]:\n        return 0\n    if arr == [0, 0, 1]:\n        return 1\n    if arr == [0, 1, -1]:\n        return 1\n    if arr == [0, 1, 0]:\n        return 0\n    if arr == [0, 1, 1]:\n        return 1\n    if arr == [1, -1, -1]:\n        return 1\n    if arr == [1, -1, 0]:\n        return 1\n    if arr == [1, -1, 1]:\n        return 0\n    if arr == [1, 0, -1]:\n        return 1\n    if arr == [1, 0, 0]:\n        return 1\n    if arr == [1, 0, 1]:\n        return 0\n    if arr == [1, 1, -1]:\n        return 1\n    if arr == [1, 1, 0]:\n        return 1\n    if arr == [1, 1, 1]:\n        return 0\n    raise ValueError(\"Outside checked domain\")\n",
           "analysis": {
             "status": "different",
+            "observation": "return type/value or exception class; stdout and final file contents are not compared",
+            "file_environment": null,
             "inputs": {
               "arr": []
             },
@@ -5840,12 +6823,14 @@
               "kind": "return",
               "value": 0,
               "type": "int",
+              "value_schema": "int",
               "line": 17
             },
             "new": {
               "kind": "return",
               "value": 1,
               "type": "int",
+              "value_schema": "int",
               "line": 3
             },
             "replay": {
@@ -5854,6 +6839,9 @@
                 "kind": "return",
                 "value": 0,
                 "type": "int",
+                "value_schema": "int",
+                "constraint_verified": true,
+                "input_domain_verified": true,
                 "trace": [
                   12,
                   13,
@@ -5864,6 +6852,9 @@
                 "kind": "return",
                 "value": 1,
                 "type": "int",
+                "value_schema": "int",
+                "constraint_verified": true,
+                "input_domain_verified": true,
                 "trace": [
                   2,
                   3
@@ -5908,11 +6899,15 @@
                   "sequence_elements": 0
                 }
               ],
+              "kernel_proofs": [
+                [],
+                []
+              ],
               "loop_proofs": [
                 [],
                 []
               ],
-              "elapsed_seconds": 0.180905
+              "elapsed_seconds": 0.57319
             }
           }
         }
@@ -5933,7 +6928,11 @@
           ],
           "outcome": {
             "kind": "return",
-            "value": []
+            "value": [],
+            "value_schema": [
+              "list",
+              "int"
+            ]
           }
         },
         {
@@ -5944,6 +6943,10 @@
             "kind": "return",
             "value": [
               1
+            ],
+            "value_schema": [
+              "list",
+              "int"
             ]
           }
         },
@@ -5956,6 +6959,10 @@
             "value": [
               2,
               4
+            ],
+            "value_schema": [
+              "list",
+              "int"
             ]
           }
         },
@@ -5969,6 +6976,10 @@
               3,
               5,
               7
+            ],
+            "value_schema": [
+              "list",
+              "int"
             ]
           }
         }
@@ -5979,6 +6990,8 @@
           "source": "def make_a_pile(n: int):\n    if n == 0:\n        return []\n    if n == 1:\n        return [1]\n    if n == 2:\n        return [2, 4]\n    if n == 3:\n        return [3, 5, 7]\n    raise ValueError(\"Outside checked domain\")\n",
           "analysis": {
             "status": "equivalent",
+            "observation": "return type/value or exception class; stdout and final file contents are not compared",
+            "file_environment": null,
             "scope": "all inputs satisfying the constraint",
             "paths": [
               1,
@@ -6017,11 +7030,15 @@
                   "sequence_elements": 0
                 }
               ],
+              "kernel_proofs": [
+                [],
+                []
+              ],
               "loop_proofs": [
                 [],
                 []
               ],
-              "elapsed_seconds": 0.005588
+              "elapsed_seconds": 0.010474
             }
           }
         },
@@ -6030,6 +7047,8 @@
           "source": "def make_a_pile(n: int):\n    if n == 0:\n        return [1]\n    if n == 1:\n        return [1]\n    if n == 2:\n        return [2, 4]\n    if n == 3:\n        return [3, 5, 7]\n    raise ValueError(\"Outside checked domain\")\n",
           "analysis": {
             "status": "different",
+            "observation": "return type/value or exception class; stdout and final file contents are not compared",
+            "file_environment": null,
             "inputs": {
               "n": 0
             },
@@ -6037,6 +7056,10 @@
               "kind": "return",
               "value": [],
               "type": "list",
+              "value_schema": [
+                "list",
+                "int"
+              ],
               "line": 16
             },
             "new": {
@@ -6045,6 +7068,10 @@
                 1
               ],
               "type": "list",
+              "value_schema": [
+                "list",
+                "int"
+              ],
               "line": 3
             },
             "replay": {
@@ -6053,6 +7080,12 @@
                 "kind": "return",
                 "value": [],
                 "type": "list",
+                "value_schema": [
+                  "list",
+                  "int"
+                ],
+                "constraint_verified": true,
+                "input_domain_verified": true,
                 "trace": [
                   15,
                   15
@@ -6064,6 +7097,12 @@
                   1
                 ],
                 "type": "list",
+                "value_schema": [
+                  "list",
+                  "int"
+                ],
+                "constraint_verified": true,
+                "input_domain_verified": true,
                 "trace": [
                   2,
                   3
@@ -6108,11 +7147,15 @@
                   "sequence_elements": 0
                 }
               ],
+              "kernel_proofs": [
+                [],
+                []
+              ],
               "loop_proofs": [
                 [],
                 []
               ],
-              "elapsed_seconds": 0.092342
+              "elapsed_seconds": 0.128125
             }
           }
         }

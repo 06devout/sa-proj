@@ -1,0 +1,2826 @@
+{
+  "summary": {
+    "files": 49,
+    "inferred_audit": {
+      "unsupported": 15,
+      "equivalent": 30,
+      "incomplete": 4
+    },
+    "integer_domain_audit": {
+      "equivalent": 42,
+      "incomplete": 5,
+      "unsupported": 2
+    },
+    "declared_domain_audit": {
+      "equivalent": 44,
+      "incomplete": 5
+    },
+    "functions_cross_checked": 49,
+    "cpython_rows": 1436,
+    "verified_cpython_rows": 1436,
+    "comparisons": 98,
+    "additional_file_environments": 4,
+    "additional_environment_rows": 36,
+    "additional_environment_comparisons": 8,
+    "finite_unfinished": [],
+    "baseline": {
+      "files": 49,
+      "inferred_audit": {
+        "unsupported": 26,
+        "equivalent": 23
+      },
+      "integer_domain_audit": {
+        "equivalent": 28,
+        "unsupported": 21
+      },
+      "functions_cross_checked": 28,
+      "cpython_rows": 925,
+      "comparisons": 56
+    }
+  },
+  "cases": [
+    {
+      "file_environment": null,
+      "file": "cseppento3.py",
+      "inferred_audit": {
+        "status": "incomplete",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
+        "reason": "Execution coverage remains incomplete under the configured bounds",
+        "loop_bound": 16,
+        "call_bound": 8,
+        "sequence_bound": 16,
+        "paths": [
+          1,
+          1
+        ],
+        "uncovered_inputs": {
+          "x": 17
+        },
+        "input_types": {
+          "x": "int"
+        },
+        "string_domain": null,
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 90,
+              "solver_checks": 97,
+              "pruned": 27,
+              "merged": 16,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 0,
+              "sequence_elements": 0
+            },
+            {
+              "states": 90,
+              "solver_checks": 97,
+              "pruned": 27,
+              "merged": 16,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 0,
+              "sequence_elements": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.214073
+        },
+        "adaptive": {
+          "attempts": [
+            {
+              "attempt": 1,
+              "limits": {
+                "call_bound": 8,
+                "loop_bound": 16,
+                "sequence_bound": 16,
+                "timeout": 1000
+              },
+              "status": "incomplete",
+              "elapsed_seconds": 0.213414,
+              "reason": "Execution coverage remains incomplete under the configured bounds",
+              "uncovered_inputs": {
+                "x": 17
+              }
+            }
+          ],
+          "stop_reason": "max_attempts",
+          "total_timeout": 3,
+          "max_attempts": 1,
+          "caps": {
+            "call_bound": 64,
+            "loop_bound": 128,
+            "sequence_bound": 128,
+            "timeout": 20000
+          },
+          "elapsed_seconds": 0.214073,
+          "source_paths": {
+            "old": "/Users/devout/Desktop/pku/2026-2027-1/SA/sa-proj/benchmarks/real/pyexz3/test/cseppento3.py",
+            "new": "/Users/devout/Desktop/pku/2026-2027-1/SA/sa-proj/benchmarks/real/pyexz3/test/cseppento3.py"
+          },
+          "source_sha256": {
+            "old": "29e657c231ba69c03f47bcb1774cc2ed006580aa7eb47743ecf01fa11a1e2bac",
+            "new": "29e657c231ba69c03f47bcb1774cc2ed006580aa7eb47743ecf01fa11a1e2bac"
+          },
+          "assume": "True"
+        }
+      },
+      "integer_audit": {
+        "status": "incomplete",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
+        "reason": "Execution coverage remains incomplete under the configured bounds",
+        "loop_bound": 16,
+        "call_bound": 8,
+        "sequence_bound": 16,
+        "paths": [
+          1,
+          1
+        ],
+        "uncovered_inputs": {
+          "x": 17
+        },
+        "input_types": {
+          "x": "int"
+        },
+        "string_domain": null,
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 90,
+              "solver_checks": 97,
+              "pruned": 27,
+              "merged": 16,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 0,
+              "sequence_elements": 0
+            },
+            {
+              "states": 90,
+              "solver_checks": 97,
+              "pruned": 27,
+              "merged": 16,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 0,
+              "sequence_elements": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.214108
+        },
+        "adaptive": {
+          "attempts": [
+            {
+              "attempt": 1,
+              "limits": {
+                "call_bound": 8,
+                "loop_bound": 16,
+                "sequence_bound": 16,
+                "timeout": 1000
+              },
+              "status": "incomplete",
+              "elapsed_seconds": 0.213196,
+              "reason": "Execution coverage remains incomplete under the configured bounds",
+              "uncovered_inputs": {
+                "x": 17
+              }
+            }
+          ],
+          "stop_reason": "max_attempts",
+          "total_timeout": 3,
+          "max_attempts": 1,
+          "caps": {
+            "call_bound": 64,
+            "loop_bound": 128,
+            "sequence_bound": 128,
+            "timeout": 20000
+          },
+          "elapsed_seconds": 0.214108,
+          "source_paths": {
+            "old": "/Users/devout/Desktop/pku/2026-2027-1/SA/sa-proj/benchmarks/real/pyexz3/test/cseppento3.py",
+            "new": "/Users/devout/Desktop/pku/2026-2027-1/SA/sa-proj/benchmarks/real/pyexz3/test/cseppento3.py"
+          },
+          "source_sha256": {
+            "old": "29e657c231ba69c03f47bcb1774cc2ed006580aa7eb47743ecf01fa11a1e2bac",
+            "new": "29e657c231ba69c03f47bcb1774cc2ed006580aa7eb47743ecf01fa11a1e2bac"
+          },
+          "assume": "True"
+        }
+      },
+      "audit": {
+        "status": "incomplete",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
+        "reason": "Execution coverage remains incomplete under the configured bounds",
+        "loop_bound": 16,
+        "call_bound": 8,
+        "sequence_bound": 16,
+        "paths": [
+          1,
+          1
+        ],
+        "uncovered_inputs": {
+          "x": 17
+        },
+        "input_types": {
+          "x": "int"
+        },
+        "string_domain": null,
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 1,
+          "versions": [
+            {
+              "states": 90,
+              "solver_checks": 97,
+              "pruned": 27,
+              "merged": 16,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 0,
+              "sequence_elements": 0
+            },
+            {
+              "states": 90,
+              "solver_checks": 97,
+              "pruned": 27,
+              "merged": 16,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 0,
+              "sequence_elements": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.214108
+        },
+        "adaptive": {
+          "attempts": [
+            {
+              "attempt": 1,
+              "limits": {
+                "call_bound": 8,
+                "loop_bound": 16,
+                "sequence_bound": 16,
+                "timeout": 1000
+              },
+              "status": "incomplete",
+              "elapsed_seconds": 0.213196,
+              "reason": "Execution coverage remains incomplete under the configured bounds",
+              "uncovered_inputs": {
+                "x": 17
+              }
+            }
+          ],
+          "stop_reason": "max_attempts",
+          "total_timeout": 3,
+          "max_attempts": 1,
+          "caps": {
+            "call_bound": 64,
+            "loop_bound": 128,
+            "sequence_bound": 128,
+            "timeout": 20000
+          },
+          "elapsed_seconds": 0.214108,
+          "source_paths": {
+            "old": "/Users/devout/Desktop/pku/2026-2027-1/SA/sa-proj/benchmarks/real/pyexz3/test/cseppento3.py",
+            "new": "/Users/devout/Desktop/pku/2026-2027-1/SA/sa-proj/benchmarks/real/pyexz3/test/cseppento3.py"
+          },
+          "source_sha256": {
+            "old": "29e657c231ba69c03f47bcb1774cc2ed006580aa7eb47743ecf01fa11a1e2bac",
+            "new": "29e657c231ba69c03f47bcb1774cc2ed006580aa7eb47743ecf01fa11a1e2bac"
+          },
+          "assume": "True"
+        }
+      },
+      "checks": [
+        {
+          "perturbed": false,
+          "analysis": {
+            "status": "equivalent",
+            "observation": "return type/value or exception class; stdout and final file contents are not compared",
+            "file_environment": null,
+            "scope": "all inputs satisfying the constraint",
+            "paths": [
+              1,
+              5
+            ],
+            "input_types": {
+              "x": "int"
+            },
+            "string_domain": null,
+            "stats": {
+              "pair_checks": 5,
+              "pairs_considered": 5,
+              "versions": [
+                {
+                  "states": 14,
+                  "solver_checks": 17,
+                  "pruned": 4,
+                  "merged": 2,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                },
+                {
+                  "states": 11,
+                  "solver_checks": 11,
+                  "pruned": 1,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                }
+              ],
+              "loop_proofs": [
+                [],
+                []
+              ],
+              "elapsed_seconds": 0.179118
+            },
+            "adaptive": {
+              "attempts": [
+                {
+                  "attempt": 1,
+                  "limits": {
+                    "call_bound": 8,
+                    "loop_bound": 16,
+                    "sequence_bound": 16,
+                    "timeout": 2000
+                  },
+                  "status": "equivalent",
+                  "elapsed_seconds": 0.178413
+                }
+              ],
+              "stop_reason": "conclusive_result",
+              "total_timeout": 15,
+              "max_attempts": 1,
+              "caps": {
+                "call_bound": 64,
+                "loop_bound": 128,
+                "sequence_bound": 128,
+                "timeout": 20000
+              },
+              "elapsed_seconds": 0.179118,
+              "source_paths": {
+                "old": "/Users/devout/Desktop/pku/2026-2027-1/SA/sa-proj/benchmarks/real/pyexz3/test/cseppento3.py",
+                "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmp6k_c9xl2/oracle.py"
+              },
+              "source_sha256": {
+                "old": "29e657c231ba69c03f47bcb1774cc2ed006580aa7eb47743ecf01fa11a1e2bac",
+                "new": "4fde286a801b65d3a11d37c6580fdc6265e19c6f5e77e0c87b89444d5ef6cb58"
+              },
+              "assume": "(x == -2 or x == -1 or x == 0 or x == 1 or x == 2)"
+            }
+          }
+        },
+        {
+          "perturbed": true,
+          "analysis": {
+            "status": "different",
+            "observation": "return type/value or exception class; stdout and final file contents are not compared",
+            "file_environment": null,
+            "inputs": {
+              "x": -2
+            },
+            "old": {
+              "kind": "return",
+              "value": 0,
+              "type": "int",
+              "line": 16
+            },
+            "new": {
+              "kind": "return",
+              "value": 1,
+              "type": "int",
+              "line": 3
+            },
+            "replay": {
+              "verified": true,
+              "old": {
+                "kind": "return",
+                "value": 0,
+                "type": "int",
+                "trace": [
+                  2,
+                  3,
+                  4,
+                  11
+                ]
+              },
+              "new": {
+                "kind": "return",
+                "value": 1,
+                "type": "int",
+                "trace": [
+                  2,
+                  3
+                ]
+              }
+            },
+            "scope": "completed paths",
+            "paths": [
+              1,
+              5
+            ],
+            "input_types": {
+              "x": "int"
+            },
+            "string_domain": null,
+            "stats": {
+              "pair_checks": 1,
+              "pairs_considered": 1,
+              "versions": [
+                {
+                  "states": 14,
+                  "solver_checks": 17,
+                  "pruned": 4,
+                  "merged": 2,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                },
+                {
+                  "states": 11,
+                  "solver_checks": 11,
+                  "pruned": 1,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                }
+              ],
+              "loop_proofs": [
+                [],
+                []
+              ],
+              "elapsed_seconds": 0.29256
+            },
+            "adaptive": {
+              "attempts": [
+                {
+                  "attempt": 1,
+                  "limits": {
+                    "call_bound": 8,
+                    "loop_bound": 16,
+                    "sequence_bound": 16,
+                    "timeout": 2000
+                  },
+                  "status": "different",
+                  "elapsed_seconds": 0.291688
+                }
+              ],
+              "stop_reason": "conclusive_result",
+              "total_timeout": 15,
+              "max_attempts": 1,
+              "caps": {
+                "call_bound": 64,
+                "loop_bound": 128,
+                "sequence_bound": 128,
+                "timeout": 20000
+              },
+              "elapsed_seconds": 0.29256,
+              "source_paths": {
+                "old": "/Users/devout/Desktop/pku/2026-2027-1/SA/sa-proj/benchmarks/real/pyexz3/test/cseppento3.py",
+                "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmp6k_c9xl2/oracle.py"
+              },
+              "source_sha256": {
+                "old": "29e657c231ba69c03f47bcb1774cc2ed006580aa7eb47743ecf01fa11a1e2bac",
+                "new": "686262729273e79dd0f66682f41b36cb9e91189af21bea22d52921549ee19f0d"
+              },
+              "assume": "(x == -2 or x == -1 or x == 0 or x == 1 or x == 2)"
+            }
+          }
+        }
+      ],
+      "parameter_types": {
+        "x": "int"
+      },
+      "constraint": "(x == -2 or x == -1 or x == 0 or x == 1 or x == 2)",
+      "rows": [
+        {
+          "inputs": [
+            -2
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 0
+          }
+        },
+        {
+          "inputs": [
+            -1
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 0
+          }
+        },
+        {
+          "inputs": [
+            0
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 0
+          }
+        },
+        {
+          "inputs": [
+            1
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 2
+          }
+        },
+        {
+          "inputs": [
+            2
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 2
+          }
+        }
+      ]
+    },
+    {
+      "file_environment": null,
+      "file": "fp.py",
+      "inferred_audit": {
+        "status": "unsupported",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
+        "reason": "Line 1: cannot infer the numeric domain of 'a'; provide a type override",
+        "input_types": {},
+        "string_domain": null,
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [],
+          "loop_proofs": [],
+          "elapsed_seconds": 0.170065
+        },
+        "adaptive": {
+          "attempts": [
+            {
+              "attempt": 1,
+              "limits": {
+                "call_bound": 8,
+                "loop_bound": 16,
+                "sequence_bound": 16,
+                "timeout": 1000
+              },
+              "status": "unsupported",
+              "elapsed_seconds": 0.169406,
+              "reason": "Line 1: cannot infer the numeric domain of 'a'; provide a type override"
+            }
+          ],
+          "stop_reason": "non_retryable_result",
+          "total_timeout": 3,
+          "max_attempts": 1,
+          "caps": {
+            "call_bound": 64,
+            "loop_bound": 128,
+            "sequence_bound": 128,
+            "timeout": 20000
+          },
+          "elapsed_seconds": 0.170065,
+          "source_paths": {
+            "old": "/Users/devout/Desktop/pku/2026-2027-1/SA/sa-proj/benchmarks/real/pyexz3/test/fp.py",
+            "new": "/Users/devout/Desktop/pku/2026-2027-1/SA/sa-proj/benchmarks/real/pyexz3/test/fp.py"
+          },
+          "source_sha256": {
+            "old": "892401c3a17a3988097df7ad9e9b01cb30e32523b0ab9ee0faffe89a627a87b0",
+            "new": "892401c3a17a3988097df7ad9e9b01cb30e32523b0ab9ee0faffe89a627a87b0"
+          },
+          "assume": "True"
+        }
+      },
+      "integer_audit": {
+        "status": "incomplete",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
+        "reason": "Execution coverage remains incomplete under the configured bounds",
+        "loop_bound": 16,
+        "call_bound": 8,
+        "sequence_bound": 16,
+        "paths": [
+          3,
+          3
+        ],
+        "uncovered_inputs": {
+          "a": 9007199254740994
+        },
+        "input_types": {
+          "a": "int"
+        },
+        "string_domain": null,
+        "stats": {
+          "pair_checks": 6,
+          "pairs_considered": 9,
+          "versions": [
+            {
+              "states": 5,
+              "solver_checks": 5,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 0,
+              "sequence_elements": 0
+            },
+            {
+              "states": 5,
+              "solver_checks": 5,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 0,
+              "sequence_elements": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.174414
+        },
+        "adaptive": {
+          "attempts": [
+            {
+              "attempt": 1,
+              "limits": {
+                "call_bound": 8,
+                "loop_bound": 16,
+                "sequence_bound": 16,
+                "timeout": 1000
+              },
+              "status": "incomplete",
+              "elapsed_seconds": 0.173431,
+              "reason": "Execution coverage remains incomplete under the configured bounds",
+              "uncovered_inputs": {
+                "a": 9007199254740994
+              }
+            }
+          ],
+          "stop_reason": "max_attempts",
+          "total_timeout": 3,
+          "max_attempts": 1,
+          "caps": {
+            "call_bound": 64,
+            "loop_bound": 128,
+            "sequence_bound": 128,
+            "timeout": 20000
+          },
+          "elapsed_seconds": 0.174414,
+          "source_paths": {
+            "old": "/Users/devout/Desktop/pku/2026-2027-1/SA/sa-proj/benchmarks/real/pyexz3/test/fp.py",
+            "new": "/Users/devout/Desktop/pku/2026-2027-1/SA/sa-proj/benchmarks/real/pyexz3/test/fp.py"
+          },
+          "source_sha256": {
+            "old": "892401c3a17a3988097df7ad9e9b01cb30e32523b0ab9ee0faffe89a627a87b0",
+            "new": "892401c3a17a3988097df7ad9e9b01cb30e32523b0ab9ee0faffe89a627a87b0"
+          },
+          "assume": "True"
+        }
+      },
+      "audit": {
+        "status": "incomplete",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
+        "reason": "Execution coverage remains incomplete under the configured bounds",
+        "loop_bound": 16,
+        "call_bound": 8,
+        "sequence_bound": 16,
+        "paths": [
+          3,
+          3
+        ],
+        "uncovered_inputs": {
+          "a": 9007199254740994
+        },
+        "input_types": {
+          "a": "int"
+        },
+        "string_domain": null,
+        "stats": {
+          "pair_checks": 6,
+          "pairs_considered": 9,
+          "versions": [
+            {
+              "states": 5,
+              "solver_checks": 5,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 0,
+              "sequence_elements": 0
+            },
+            {
+              "states": 5,
+              "solver_checks": 5,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 0,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 0,
+              "sequence_elements": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 0.174414
+        },
+        "adaptive": {
+          "attempts": [
+            {
+              "attempt": 1,
+              "limits": {
+                "call_bound": 8,
+                "loop_bound": 16,
+                "sequence_bound": 16,
+                "timeout": 1000
+              },
+              "status": "incomplete",
+              "elapsed_seconds": 0.173431,
+              "reason": "Execution coverage remains incomplete under the configured bounds",
+              "uncovered_inputs": {
+                "a": 9007199254740994
+              }
+            }
+          ],
+          "stop_reason": "max_attempts",
+          "total_timeout": 3,
+          "max_attempts": 1,
+          "caps": {
+            "call_bound": 64,
+            "loop_bound": 128,
+            "sequence_bound": 128,
+            "timeout": 20000
+          },
+          "elapsed_seconds": 0.174414,
+          "source_paths": {
+            "old": "/Users/devout/Desktop/pku/2026-2027-1/SA/sa-proj/benchmarks/real/pyexz3/test/fp.py",
+            "new": "/Users/devout/Desktop/pku/2026-2027-1/SA/sa-proj/benchmarks/real/pyexz3/test/fp.py"
+          },
+          "source_sha256": {
+            "old": "892401c3a17a3988097df7ad9e9b01cb30e32523b0ab9ee0faffe89a627a87b0",
+            "new": "892401c3a17a3988097df7ad9e9b01cb30e32523b0ab9ee0faffe89a627a87b0"
+          },
+          "assume": "True"
+        }
+      },
+      "checks": [
+        {
+          "perturbed": false,
+          "analysis": {
+            "status": "equivalent",
+            "observation": "return type/value or exception class; stdout and final file contents are not compared",
+            "file_environment": null,
+            "scope": "all inputs satisfying the constraint",
+            "paths": [
+              3,
+              5
+            ],
+            "input_types": {
+              "a": "int"
+            },
+            "string_domain": null,
+            "stats": {
+              "pair_checks": 10,
+              "pairs_considered": 15,
+              "versions": [
+                {
+                  "states": 5,
+                  "solver_checks": 5,
+                  "pruned": 0,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                },
+                {
+                  "states": 11,
+                  "solver_checks": 11,
+                  "pruned": 1,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                }
+              ],
+              "loop_proofs": [
+                [],
+                []
+              ],
+              "elapsed_seconds": 0.177034
+            },
+            "adaptive": {
+              "attempts": [
+                {
+                  "attempt": 1,
+                  "limits": {
+                    "call_bound": 8,
+                    "loop_bound": 16,
+                    "sequence_bound": 16,
+                    "timeout": 2000
+                  },
+                  "status": "equivalent",
+                  "elapsed_seconds": 0.176338
+                }
+              ],
+              "stop_reason": "conclusive_result",
+              "total_timeout": 15,
+              "max_attempts": 1,
+              "caps": {
+                "call_bound": 64,
+                "loop_bound": 128,
+                "sequence_bound": 128,
+                "timeout": 20000
+              },
+              "elapsed_seconds": 0.177034,
+              "source_paths": {
+                "old": "/Users/devout/Desktop/pku/2026-2027-1/SA/sa-proj/benchmarks/real/pyexz3/test/fp.py",
+                "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmp6k_c9xl2/oracle.py"
+              },
+              "source_sha256": {
+                "old": "892401c3a17a3988097df7ad9e9b01cb30e32523b0ab9ee0faffe89a627a87b0",
+                "new": "52cf6d6e821822504b25ec2262f7343bcad3f8e835ec06c4a3052492b6ef18d0"
+              },
+              "assume": "(a == -2 or a == -1 or a == 0 or a == 1 or a == 2)"
+            }
+          }
+        },
+        {
+          "perturbed": true,
+          "analysis": {
+            "status": "different",
+            "observation": "return type/value or exception class; stdout and final file contents are not compared",
+            "file_environment": null,
+            "inputs": {
+              "a": -2
+            },
+            "old": {
+              "kind": "return",
+              "value": 1,
+              "type": "int",
+              "line": 7
+            },
+            "new": {
+              "kind": "return",
+              "value": 2,
+              "type": "int",
+              "line": 3
+            },
+            "replay": {
+              "verified": true,
+              "old": {
+                "kind": "return",
+                "value": 1,
+                "type": "int",
+                "trace": [
+                  2,
+                  3,
+                  6
+                ]
+              },
+              "new": {
+                "kind": "return",
+                "value": 2,
+                "type": "int",
+                "trace": [
+                  2,
+                  3
+                ]
+              }
+            },
+            "scope": "completed paths",
+            "paths": [
+              3,
+              5
+            ],
+            "input_types": {
+              "a": "int"
+            },
+            "string_domain": null,
+            "stats": {
+              "pair_checks": 5,
+              "pairs_considered": 6,
+              "versions": [
+                {
+                  "states": 5,
+                  "solver_checks": 5,
+                  "pruned": 0,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                },
+                {
+                  "states": 11,
+                  "solver_checks": 11,
+                  "pruned": 1,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                }
+              ],
+              "loop_proofs": [
+                [],
+                []
+              ],
+              "elapsed_seconds": 0.291409
+            },
+            "adaptive": {
+              "attempts": [
+                {
+                  "attempt": 1,
+                  "limits": {
+                    "call_bound": 8,
+                    "loop_bound": 16,
+                    "sequence_bound": 16,
+                    "timeout": 2000
+                  },
+                  "status": "different",
+                  "elapsed_seconds": 0.290339
+                }
+              ],
+              "stop_reason": "conclusive_result",
+              "total_timeout": 15,
+              "max_attempts": 1,
+              "caps": {
+                "call_bound": 64,
+                "loop_bound": 128,
+                "sequence_bound": 128,
+                "timeout": 20000
+              },
+              "elapsed_seconds": 0.291409,
+              "source_paths": {
+                "old": "/Users/devout/Desktop/pku/2026-2027-1/SA/sa-proj/benchmarks/real/pyexz3/test/fp.py",
+                "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmp6k_c9xl2/oracle.py"
+              },
+              "source_sha256": {
+                "old": "892401c3a17a3988097df7ad9e9b01cb30e32523b0ab9ee0faffe89a627a87b0",
+                "new": "42aa9e559095822f1899f198e17f15418df72fea98dae94b9b45d9befb0c411a"
+              },
+              "assume": "(a == -2 or a == -1 or a == 0 or a == 1 or a == 2)"
+            }
+          }
+        }
+      ],
+      "parameter_types": {
+        "a": "int"
+      },
+      "constraint": "(a == -2 or a == -1 or a == 0 or a == 1 or a == 2)",
+      "rows": [
+        {
+          "inputs": [
+            -2
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 1
+          }
+        },
+        {
+          "inputs": [
+            -1
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 2
+          }
+        },
+        {
+          "inputs": [
+            0
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 0
+          }
+        },
+        {
+          "inputs": [
+            1
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 2
+          }
+        },
+        {
+          "inputs": [
+            2
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 1
+          }
+        }
+      ]
+    },
+    {
+      "file_environment": null,
+      "file": "gcd.py",
+      "inferred_audit": {
+        "status": "incomplete",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
+        "reason": "Symbolic state budget exceeded",
+        "input_types": {
+          "x": "int",
+          "y": "int"
+        },
+        "string_domain": null,
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [
+            {
+              "states": 2001,
+              "solver_checks": 2135,
+              "pruned": 530,
+              "merged": 0,
+              "summary_builds": 135,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 261,
+              "sequence_elements": 0
+            }
+          ],
+          "loop_proofs": [
+            []
+          ],
+          "elapsed_seconds": 0.855506
+        },
+        "adaptive": {
+          "attempts": [
+            {
+              "attempt": 1,
+              "limits": {
+                "call_bound": 8,
+                "loop_bound": 16,
+                "sequence_bound": 16,
+                "timeout": 1000
+              },
+              "status": "incomplete",
+              "elapsed_seconds": 0.854576,
+              "reason": "Symbolic state budget exceeded"
+            }
+          ],
+          "stop_reason": "max_attempts",
+          "total_timeout": 3,
+          "max_attempts": 1,
+          "caps": {
+            "call_bound": 64,
+            "loop_bound": 128,
+            "sequence_bound": 128,
+            "timeout": 20000
+          },
+          "elapsed_seconds": 0.855506,
+          "source_paths": {
+            "old": "/Users/devout/Desktop/pku/2026-2027-1/SA/sa-proj/benchmarks/real/pyexz3/test/gcd.py",
+            "new": "/Users/devout/Desktop/pku/2026-2027-1/SA/sa-proj/benchmarks/real/pyexz3/test/gcd.py"
+          },
+          "source_sha256": {
+            "old": "618f067a9e31b4645f4a48cf6737e27537c5a9fd8e396117d485adfe5c309fd0",
+            "new": "618f067a9e31b4645f4a48cf6737e27537c5a9fd8e396117d485adfe5c309fd0"
+          },
+          "assume": "True"
+        }
+      },
+      "integer_audit": {
+        "status": "incomplete",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
+        "reason": "Symbolic state budget exceeded",
+        "input_types": {
+          "x": "int",
+          "y": "int"
+        },
+        "string_domain": null,
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [
+            {
+              "states": 2001,
+              "solver_checks": 2135,
+              "pruned": 530,
+              "merged": 0,
+              "summary_builds": 135,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 261,
+              "sequence_elements": 0
+            }
+          ],
+          "loop_proofs": [
+            []
+          ],
+          "elapsed_seconds": 0.877907
+        },
+        "adaptive": {
+          "attempts": [
+            {
+              "attempt": 1,
+              "limits": {
+                "call_bound": 8,
+                "loop_bound": 16,
+                "sequence_bound": 16,
+                "timeout": 1000
+              },
+              "status": "incomplete",
+              "elapsed_seconds": 0.876629,
+              "reason": "Symbolic state budget exceeded"
+            }
+          ],
+          "stop_reason": "max_attempts",
+          "total_timeout": 3,
+          "max_attempts": 1,
+          "caps": {
+            "call_bound": 64,
+            "loop_bound": 128,
+            "sequence_bound": 128,
+            "timeout": 20000
+          },
+          "elapsed_seconds": 0.877907,
+          "source_paths": {
+            "old": "/Users/devout/Desktop/pku/2026-2027-1/SA/sa-proj/benchmarks/real/pyexz3/test/gcd.py",
+            "new": "/Users/devout/Desktop/pku/2026-2027-1/SA/sa-proj/benchmarks/real/pyexz3/test/gcd.py"
+          },
+          "source_sha256": {
+            "old": "618f067a9e31b4645f4a48cf6737e27537c5a9fd8e396117d485adfe5c309fd0",
+            "new": "618f067a9e31b4645f4a48cf6737e27537c5a9fd8e396117d485adfe5c309fd0"
+          },
+          "assume": "True"
+        }
+      },
+      "audit": {
+        "status": "incomplete",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
+        "reason": "Symbolic state budget exceeded",
+        "input_types": {
+          "x": "int",
+          "y": "int"
+        },
+        "string_domain": null,
+        "stats": {
+          "pair_checks": 0,
+          "pairs_considered": 0,
+          "versions": [
+            {
+              "states": 2001,
+              "solver_checks": 2135,
+              "pruned": 530,
+              "merged": 0,
+              "summary_builds": 135,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 261,
+              "sequence_elements": 0
+            }
+          ],
+          "loop_proofs": [
+            []
+          ],
+          "elapsed_seconds": 0.877907
+        },
+        "adaptive": {
+          "attempts": [
+            {
+              "attempt": 1,
+              "limits": {
+                "call_bound": 8,
+                "loop_bound": 16,
+                "sequence_bound": 16,
+                "timeout": 1000
+              },
+              "status": "incomplete",
+              "elapsed_seconds": 0.876629,
+              "reason": "Symbolic state budget exceeded"
+            }
+          ],
+          "stop_reason": "max_attempts",
+          "total_timeout": 3,
+          "max_attempts": 1,
+          "caps": {
+            "call_bound": 64,
+            "loop_bound": 128,
+            "sequence_bound": 128,
+            "timeout": 20000
+          },
+          "elapsed_seconds": 0.877907,
+          "source_paths": {
+            "old": "/Users/devout/Desktop/pku/2026-2027-1/SA/sa-proj/benchmarks/real/pyexz3/test/gcd.py",
+            "new": "/Users/devout/Desktop/pku/2026-2027-1/SA/sa-proj/benchmarks/real/pyexz3/test/gcd.py"
+          },
+          "source_sha256": {
+            "old": "618f067a9e31b4645f4a48cf6737e27537c5a9fd8e396117d485adfe5c309fd0",
+            "new": "618f067a9e31b4645f4a48cf6737e27537c5a9fd8e396117d485adfe5c309fd0"
+          },
+          "assume": "True"
+        }
+      },
+      "checks": [
+        {
+          "perturbed": false,
+          "analysis": {
+            "status": "equivalent",
+            "observation": "return type/value or exception class; stdout and final file contents are not compared",
+            "file_environment": null,
+            "scope": "all inputs satisfying the constraint",
+            "paths": [
+              3,
+              25
+            ],
+            "input_types": {
+              "x": "int",
+              "y": "int"
+            },
+            "string_domain": null,
+            "stats": {
+              "pair_checks": 50,
+              "pairs_considered": 75,
+              "versions": [
+                {
+                  "states": 46,
+                  "solver_checks": 64,
+                  "pruned": 12,
+                  "merged": 3,
+                  "summary_builds": 4,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                },
+                {
+                  "states": 51,
+                  "solver_checks": 51,
+                  "pruned": 1,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                }
+              ],
+              "loop_proofs": [
+                [],
+                []
+              ],
+              "elapsed_seconds": 2.510213
+            },
+            "adaptive": {
+              "attempts": [
+                {
+                  "attempt": 1,
+                  "limits": {
+                    "call_bound": 8,
+                    "loop_bound": 16,
+                    "sequence_bound": 16,
+                    "timeout": 2000
+                  },
+                  "status": "equivalent",
+                  "elapsed_seconds": 2.509214
+                }
+              ],
+              "stop_reason": "conclusive_result",
+              "total_timeout": 15,
+              "max_attempts": 1,
+              "caps": {
+                "call_bound": 64,
+                "loop_bound": 128,
+                "sequence_bound": 128,
+                "timeout": 20000
+              },
+              "elapsed_seconds": 2.510213,
+              "source_paths": {
+                "old": "/Users/devout/Desktop/pku/2026-2027-1/SA/sa-proj/benchmarks/real/pyexz3/test/gcd.py",
+                "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmp6k_c9xl2/oracle.py"
+              },
+              "source_sha256": {
+                "old": "618f067a9e31b4645f4a48cf6737e27537c5a9fd8e396117d485adfe5c309fd0",
+                "new": "39de8224396d65668e4ed3086567366213613c8fc2dddb0df70b3af1dba14b52"
+              },
+              "assume": "(x == -2 or x == -1 or x == 0 or x == 1 or x == 2) and (y == -2 or y == -1 or y == 0 or y == 1 or y == 2)"
+            }
+          }
+        },
+        {
+          "perturbed": true,
+          "analysis": {
+            "status": "different",
+            "observation": "return type/value or exception class; stdout and final file contents are not compared",
+            "file_environment": null,
+            "inputs": {
+              "x": -2,
+              "y": -2
+            },
+            "old": {
+              "kind": "return",
+              "value": "PRE",
+              "type": "str",
+              "line": 73
+            },
+            "new": {
+              "kind": "return",
+              "value": "PREx",
+              "type": "str",
+              "line": 3
+            },
+            "replay": {
+              "verified": true,
+              "old": {
+                "kind": "return",
+                "value": "PRE",
+                "type": "str",
+                "trace": [
+                  2,
+                  10
+                ]
+              },
+              "new": {
+                "kind": "return",
+                "value": "PREx",
+                "type": "str",
+                "trace": [
+                  2,
+                  3
+                ]
+              }
+            },
+            "scope": "completed paths",
+            "paths": [
+              3,
+              25
+            ],
+            "input_types": {
+              "x": "int",
+              "y": "int"
+            },
+            "string_domain": null,
+            "stats": {
+              "pair_checks": 42,
+              "pairs_considered": 51,
+              "versions": [
+                {
+                  "states": 46,
+                  "solver_checks": 64,
+                  "pruned": 12,
+                  "merged": 3,
+                  "summary_builds": 4,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                },
+                {
+                  "states": 51,
+                  "solver_checks": 51,
+                  "pruned": 1,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                }
+              ],
+              "loop_proofs": [
+                [],
+                []
+              ],
+              "elapsed_seconds": 2.593763
+            },
+            "adaptive": {
+              "attempts": [
+                {
+                  "attempt": 1,
+                  "limits": {
+                    "call_bound": 8,
+                    "loop_bound": 16,
+                    "sequence_bound": 16,
+                    "timeout": 2000
+                  },
+                  "status": "different",
+                  "elapsed_seconds": 2.592652
+                }
+              ],
+              "stop_reason": "conclusive_result",
+              "total_timeout": 15,
+              "max_attempts": 1,
+              "caps": {
+                "call_bound": 64,
+                "loop_bound": 128,
+                "sequence_bound": 128,
+                "timeout": 20000
+              },
+              "elapsed_seconds": 2.593763,
+              "source_paths": {
+                "old": "/Users/devout/Desktop/pku/2026-2027-1/SA/sa-proj/benchmarks/real/pyexz3/test/gcd.py",
+                "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmp6k_c9xl2/oracle.py"
+              },
+              "source_sha256": {
+                "old": "618f067a9e31b4645f4a48cf6737e27537c5a9fd8e396117d485adfe5c309fd0",
+                "new": "9c6eef84cb1eeca8de51f9d4d8ce9c89bac6c14d2ef6d2167347e6abc7286a1e"
+              },
+              "assume": "(x == -2 or x == -1 or x == 0 or x == 1 or x == 2) and (y == -2 or y == -1 or y == 0 or y == 1 or y == 2)"
+            }
+          }
+        }
+      ],
+      "parameter_types": {
+        "x": "int",
+        "y": "int"
+      },
+      "constraint": "(x == -2 or x == -1 or x == 0 or x == 1 or x == 2) and (y == -2 or y == -1 or y == 0 or y == 1 or y == 2)",
+      "rows": [
+        {
+          "inputs": [
+            -2,
+            -2
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "PRE"
+          }
+        },
+        {
+          "inputs": [
+            -2,
+            -1
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "PRE"
+          }
+        },
+        {
+          "inputs": [
+            -2,
+            0
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "PRE"
+          }
+        },
+        {
+          "inputs": [
+            -2,
+            1
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "PRE"
+          }
+        },
+        {
+          "inputs": [
+            -2,
+            2
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "PRE"
+          }
+        },
+        {
+          "inputs": [
+            -1,
+            -2
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "PRE"
+          }
+        },
+        {
+          "inputs": [
+            -1,
+            -1
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "PRE"
+          }
+        },
+        {
+          "inputs": [
+            -1,
+            0
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "PRE"
+          }
+        },
+        {
+          "inputs": [
+            -1,
+            1
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "PRE"
+          }
+        },
+        {
+          "inputs": [
+            -1,
+            2
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "PRE"
+          }
+        },
+        {
+          "inputs": [
+            0,
+            -2
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "PRE"
+          }
+        },
+        {
+          "inputs": [
+            0,
+            -1
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "PRE"
+          }
+        },
+        {
+          "inputs": [
+            0,
+            0
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "OK"
+          }
+        },
+        {
+          "inputs": [
+            0,
+            1
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "OK"
+          }
+        },
+        {
+          "inputs": [
+            0,
+            2
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "OK"
+          }
+        },
+        {
+          "inputs": [
+            1,
+            -2
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "PRE"
+          }
+        },
+        {
+          "inputs": [
+            1,
+            -1
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "PRE"
+          }
+        },
+        {
+          "inputs": [
+            1,
+            0
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "OK"
+          }
+        },
+        {
+          "inputs": [
+            1,
+            1
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "OK"
+          }
+        },
+        {
+          "inputs": [
+            1,
+            2
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "OK"
+          }
+        },
+        {
+          "inputs": [
+            2,
+            -2
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "PRE"
+          }
+        },
+        {
+          "inputs": [
+            2,
+            -1
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "PRE"
+          }
+        },
+        {
+          "inputs": [
+            2,
+            0
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "OK"
+          }
+        },
+        {
+          "inputs": [
+            2,
+            1
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "OK"
+          }
+        },
+        {
+          "inputs": [
+            2,
+            2
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": "OK"
+          }
+        }
+      ]
+    },
+    {
+      "file_environment": null,
+      "file": "hashval.py",
+      "inferred_audit": {
+        "status": "incomplete",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
+        "reason": "Execution coverage remains incomplete under the configured bounds",
+        "loop_bound": 16,
+        "call_bound": 8,
+        "sequence_bound": 16,
+        "paths": [
+          2,
+          2
+        ],
+        "uncovered_inputs": {
+          "key": -575898351569468992
+        },
+        "input_types": {
+          "key": "int"
+        },
+        "string_domain": null,
+        "stats": {
+          "pair_checks": 2,
+          "pairs_considered": 4,
+          "versions": [
+            {
+              "states": 8,
+              "solver_checks": 9,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 1,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 0,
+              "sequence_elements": 0
+            },
+            {
+              "states": 8,
+              "solver_checks": 9,
+              "pruned": 0,
+              "merged": 0,
+              "summary_builds": 1,
+              "summary_hits": 0,
+              "loop_summaries": 0,
+              "loop_proof_checks": 0,
+              "call_cutoffs": 0,
+              "sequence_elements": 0
+            }
+          ],
+          "loop_proofs": [
+            [],
+            []
+          ],
+          "elapsed_seconds": 2.948358
+        },
+        "adaptive": {
+          "attempts": [
+            {
+              "attempt": 1,
+              "limits": {
+                "call_bound": 8,
+                "loop_bound": 16,
+                "sequence_bound": 16,
+                "timeout": 1000
+              },
+              "status": "incomplete",
+              "elapsed_seconds": 2.947565,
+              "reason": "Execution coverage remains incomplete under the configured bounds",
+              "uncovered_inputs": {
+                "key": -575898351569468992
+              }
+            }
+          ],
+          "stop_reason": "max_attempts",
+          "total_timeout": 3,
+          "max_attempts": 1,
+          "caps": {
+            "call_bound": 64,
+            "loop_bound": 128,
+            "sequence_bound": 128,
+            "timeout": 20000
+          },
+          "elapsed_seconds": 2.948358,
+          "source_paths": {
+            "old": "/Users/devout/Desktop/pku/2026-2027-1/SA/sa-proj/benchmarks/real/pyexz3/test/hashval.py",
+            "new": "/Users/devout/Desktop/pku/2026-2027-1/SA/sa-proj/benchmarks/real/pyexz3/test/hashval.py"
+          },
+          "source_sha256": {
+            "old": "a405ead83b5a2c7b4851de3698d5625d1421e8ebca1ae0123fe36c8376684ad0",
+            "new": "a405ead83b5a2c7b4851de3698d5625d1421e8ebca1ae0123fe36c8376684ad0"
+          },
+          "assume": "True"
+        }
+      },
+      "integer_audit": {
+        "status": "incomplete",
+        "reason": "Adaptive analysis exhausted its total wall-time budget",
+        "input_types": {},
+        "string_domain": null,
+        "stats": {
+          "elapsed_seconds": 3.009338
+        },
+        "file_environment": null,
+        "adaptive": {
+          "attempts": [
+            {
+              "attempt": 1,
+              "limits": {
+                "call_bound": 8,
+                "loop_bound": 16,
+                "sequence_bound": 16,
+                "timeout": 1000
+              },
+              "status": "timed_out",
+              "elapsed_seconds": 3.008344
+            }
+          ],
+          "stop_reason": "total_timeout",
+          "total_timeout": 3,
+          "max_attempts": 1,
+          "caps": {
+            "call_bound": 64,
+            "loop_bound": 128,
+            "sequence_bound": 128,
+            "timeout": 20000
+          },
+          "elapsed_seconds": 3.009338,
+          "source_paths": {
+            "old": "/Users/devout/Desktop/pku/2026-2027-1/SA/sa-proj/benchmarks/real/pyexz3/test/hashval.py",
+            "new": "/Users/devout/Desktop/pku/2026-2027-1/SA/sa-proj/benchmarks/real/pyexz3/test/hashval.py"
+          },
+          "source_sha256": {
+            "old": "a405ead83b5a2c7b4851de3698d5625d1421e8ebca1ae0123fe36c8376684ad0",
+            "new": "a405ead83b5a2c7b4851de3698d5625d1421e8ebca1ae0123fe36c8376684ad0"
+          },
+          "assume": "True"
+        }
+      },
+      "audit": {
+        "status": "incomplete",
+        "reason": "Adaptive analysis exhausted its total wall-time budget",
+        "input_types": {},
+        "string_domain": null,
+        "stats": {
+          "elapsed_seconds": 3.009338
+        },
+        "file_environment": null,
+        "adaptive": {
+          "attempts": [
+            {
+              "attempt": 1,
+              "limits": {
+                "call_bound": 8,
+                "loop_bound": 16,
+                "sequence_bound": 16,
+                "timeout": 1000
+              },
+              "status": "timed_out",
+              "elapsed_seconds": 3.008344
+            }
+          ],
+          "stop_reason": "total_timeout",
+          "total_timeout": 3,
+          "max_attempts": 1,
+          "caps": {
+            "call_bound": 64,
+            "loop_bound": 128,
+            "sequence_bound": 128,
+            "timeout": 20000
+          },
+          "elapsed_seconds": 3.009338,
+          "source_paths": {
+            "old": "/Users/devout/Desktop/pku/2026-2027-1/SA/sa-proj/benchmarks/real/pyexz3/test/hashval.py",
+            "new": "/Users/devout/Desktop/pku/2026-2027-1/SA/sa-proj/benchmarks/real/pyexz3/test/hashval.py"
+          },
+          "source_sha256": {
+            "old": "a405ead83b5a2c7b4851de3698d5625d1421e8ebca1ae0123fe36c8376684ad0",
+            "new": "a405ead83b5a2c7b4851de3698d5625d1421e8ebca1ae0123fe36c8376684ad0"
+          },
+          "assume": "True"
+        }
+      },
+      "checks": [
+        {
+          "perturbed": false,
+          "analysis": {
+            "status": "equivalent",
+            "observation": "return type/value or exception class; stdout and final file contents are not compared",
+            "file_environment": null,
+            "scope": "all inputs satisfying the constraint",
+            "paths": [
+              2,
+              5
+            ],
+            "input_types": {
+              "key": "int"
+            },
+            "string_domain": null,
+            "stats": {
+              "pair_checks": 5,
+              "pairs_considered": 10,
+              "versions": [
+                {
+                  "states": 8,
+                  "solver_checks": 9,
+                  "pruned": 0,
+                  "merged": 0,
+                  "summary_builds": 1,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                },
+                {
+                  "states": 11,
+                  "solver_checks": 11,
+                  "pruned": 1,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                }
+              ],
+              "loop_proofs": [
+                [],
+                []
+              ],
+              "elapsed_seconds": 4.205636
+            },
+            "adaptive": {
+              "attempts": [
+                {
+                  "attempt": 1,
+                  "limits": {
+                    "call_bound": 8,
+                    "loop_bound": 16,
+                    "sequence_bound": 16,
+                    "timeout": 2000
+                  },
+                  "status": "equivalent",
+                  "elapsed_seconds": 4.204851
+                }
+              ],
+              "stop_reason": "conclusive_result",
+              "total_timeout": 15,
+              "max_attempts": 1,
+              "caps": {
+                "call_bound": 64,
+                "loop_bound": 128,
+                "sequence_bound": 128,
+                "timeout": 20000
+              },
+              "elapsed_seconds": 4.205636,
+              "source_paths": {
+                "old": "/Users/devout/Desktop/pku/2026-2027-1/SA/sa-proj/benchmarks/real/pyexz3/test/hashval.py",
+                "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmp6k_c9xl2/oracle.py"
+              },
+              "source_sha256": {
+                "old": "a405ead83b5a2c7b4851de3698d5625d1421e8ebca1ae0123fe36c8376684ad0",
+                "new": "c432f67ec020e7a1c5f1bbf7a71f3db687c9c3b1b11befeb5d5a88267b37d81f"
+              },
+              "assume": "(key == -2 or key == -1 or key == 0 or key == 1 or key == 2)"
+            }
+          }
+        },
+        {
+          "perturbed": true,
+          "analysis": {
+            "status": "different",
+            "observation": "return type/value or exception class; stdout and final file contents are not compared",
+            "file_environment": null,
+            "inputs": {
+              "key": -2
+            },
+            "old": {
+              "kind": "return",
+              "value": 1,
+              "type": "int",
+              "line": 14
+            },
+            "new": {
+              "kind": "return",
+              "value": 2,
+              "type": "int",
+              "line": 3
+            },
+            "replay": {
+              "verified": true,
+              "old": {
+                "kind": "return",
+                "value": 1,
+                "type": "int",
+                "trace": [
+                  8,
+                  2,
+                  3,
+                  4,
+                  5,
+                  9,
+                  12
+                ]
+              },
+              "new": {
+                "kind": "return",
+                "value": 2,
+                "type": "int",
+                "trace": [
+                  2,
+                  3
+                ]
+              }
+            },
+            "scope": "completed paths",
+            "paths": [
+              2,
+              5
+            ],
+            "input_types": {
+              "key": "int"
+            },
+            "string_domain": null,
+            "stats": {
+              "pair_checks": 6,
+              "pairs_considered": 6,
+              "versions": [
+                {
+                  "states": 8,
+                  "solver_checks": 9,
+                  "pruned": 0,
+                  "merged": 0,
+                  "summary_builds": 1,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                },
+                {
+                  "states": 11,
+                  "solver_checks": 11,
+                  "pruned": 1,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                }
+              ],
+              "loop_proofs": [
+                [],
+                []
+              ],
+              "elapsed_seconds": 4.31621
+            },
+            "adaptive": {
+              "attempts": [
+                {
+                  "attempt": 1,
+                  "limits": {
+                    "call_bound": 8,
+                    "loop_bound": 16,
+                    "sequence_bound": 16,
+                    "timeout": 2000
+                  },
+                  "status": "different",
+                  "elapsed_seconds": 4.315325
+                }
+              ],
+              "stop_reason": "conclusive_result",
+              "total_timeout": 15,
+              "max_attempts": 1,
+              "caps": {
+                "call_bound": 64,
+                "loop_bound": 128,
+                "sequence_bound": 128,
+                "timeout": 20000
+              },
+              "elapsed_seconds": 4.31621,
+              "source_paths": {
+                "old": "/Users/devout/Desktop/pku/2026-2027-1/SA/sa-proj/benchmarks/real/pyexz3/test/hashval.py",
+                "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmp6k_c9xl2/oracle.py"
+              },
+              "source_sha256": {
+                "old": "a405ead83b5a2c7b4851de3698d5625d1421e8ebca1ae0123fe36c8376684ad0",
+                "new": "30d83f7d7abf99d68926f3012ef72c8fae5b0a15923f4a36349268dca4fcca97"
+              },
+              "assume": "(key == -2 or key == -1 or key == 0 or key == 1 or key == 2)"
+            }
+          }
+        }
+      ],
+      "parameter_types": {
+        "key": "int"
+      },
+      "constraint": "(key == -2 or key == -1 or key == 0 or key == 1 or key == 2)",
+      "rows": [
+        {
+          "inputs": [
+            -2
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 1
+          }
+        },
+        {
+          "inputs": [
+            -1
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 1
+          }
+        },
+        {
+          "inputs": [
+            0
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 1
+          }
+        },
+        {
+          "inputs": [
+            1
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 1
+          }
+        },
+        {
+          "inputs": [
+            2
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 1
+          }
+        }
+      ]
+    },
+    {
+      "file_environment": null,
+      "file": "logical_op.py",
+      "inferred_audit": {
+        "status": "incomplete",
+        "reason": "Adaptive analysis exhausted its total wall-time budget",
+        "input_types": {},
+        "string_domain": null,
+        "stats": {
+          "elapsed_seconds": 3.008844
+        },
+        "file_environment": null,
+        "adaptive": {
+          "attempts": [
+            {
+              "attempt": 1,
+              "limits": {
+                "call_bound": 8,
+                "loop_bound": 16,
+                "sequence_bound": 16,
+                "timeout": 1000
+              },
+              "status": "timed_out",
+              "elapsed_seconds": 3.008083
+            }
+          ],
+          "stop_reason": "total_timeout",
+          "total_timeout": 3,
+          "max_attempts": 1,
+          "caps": {
+            "call_bound": 64,
+            "loop_bound": 128,
+            "sequence_bound": 128,
+            "timeout": 20000
+          },
+          "elapsed_seconds": 3.008844,
+          "source_paths": {
+            "old": "/Users/devout/Desktop/pku/2026-2027-1/SA/sa-proj/benchmarks/real/pyexz3/test/logical_op.py",
+            "new": "/Users/devout/Desktop/pku/2026-2027-1/SA/sa-proj/benchmarks/real/pyexz3/test/logical_op.py"
+          },
+          "source_sha256": {
+            "old": "babcfcb97d24239989e4d2ea0ea2e371160904279c00b03017b05828325b0b44",
+            "new": "babcfcb97d24239989e4d2ea0ea2e371160904279c00b03017b05828325b0b44"
+          },
+          "assume": "True"
+        }
+      },
+      "integer_audit": {
+        "status": "incomplete",
+        "reason": "Adaptive analysis exhausted its total wall-time budget",
+        "input_types": {},
+        "string_domain": null,
+        "stats": {
+          "elapsed_seconds": 3.008937
+        },
+        "file_environment": null,
+        "adaptive": {
+          "attempts": [
+            {
+              "attempt": 1,
+              "limits": {
+                "call_bound": 8,
+                "loop_bound": 16,
+                "sequence_bound": 16,
+                "timeout": 1000
+              },
+              "status": "timed_out",
+              "elapsed_seconds": 3.007978
+            }
+          ],
+          "stop_reason": "total_timeout",
+          "total_timeout": 3,
+          "max_attempts": 1,
+          "caps": {
+            "call_bound": 64,
+            "loop_bound": 128,
+            "sequence_bound": 128,
+            "timeout": 20000
+          },
+          "elapsed_seconds": 3.008937,
+          "source_paths": {
+            "old": "/Users/devout/Desktop/pku/2026-2027-1/SA/sa-proj/benchmarks/real/pyexz3/test/logical_op.py",
+            "new": "/Users/devout/Desktop/pku/2026-2027-1/SA/sa-proj/benchmarks/real/pyexz3/test/logical_op.py"
+          },
+          "source_sha256": {
+            "old": "babcfcb97d24239989e4d2ea0ea2e371160904279c00b03017b05828325b0b44",
+            "new": "babcfcb97d24239989e4d2ea0ea2e371160904279c00b03017b05828325b0b44"
+          },
+          "assume": "True"
+        }
+      },
+      "audit": {
+        "status": "incomplete",
+        "reason": "Adaptive analysis exhausted its total wall-time budget",
+        "input_types": {},
+        "string_domain": null,
+        "stats": {
+          "elapsed_seconds": 3.008937
+        },
+        "file_environment": null,
+        "adaptive": {
+          "attempts": [
+            {
+              "attempt": 1,
+              "limits": {
+                "call_bound": 8,
+                "loop_bound": 16,
+                "sequence_bound": 16,
+                "timeout": 1000
+              },
+              "status": "timed_out",
+              "elapsed_seconds": 3.007978
+            }
+          ],
+          "stop_reason": "total_timeout",
+          "total_timeout": 3,
+          "max_attempts": 1,
+          "caps": {
+            "call_bound": 64,
+            "loop_bound": 128,
+            "sequence_bound": 128,
+            "timeout": 20000
+          },
+          "elapsed_seconds": 3.008937,
+          "source_paths": {
+            "old": "/Users/devout/Desktop/pku/2026-2027-1/SA/sa-proj/benchmarks/real/pyexz3/test/logical_op.py",
+            "new": "/Users/devout/Desktop/pku/2026-2027-1/SA/sa-proj/benchmarks/real/pyexz3/test/logical_op.py"
+          },
+          "source_sha256": {
+            "old": "babcfcb97d24239989e4d2ea0ea2e371160904279c00b03017b05828325b0b44",
+            "new": "babcfcb97d24239989e4d2ea0ea2e371160904279c00b03017b05828325b0b44"
+          },
+          "assume": "True"
+        }
+      },
+      "checks": [
+        {
+          "perturbed": false,
+          "analysis": {
+            "status": "equivalent",
+            "observation": "return type/value or exception class; stdout and final file contents are not compared",
+            "file_environment": null,
+            "scope": "all inputs satisfying the constraint",
+            "paths": [
+              2,
+              25
+            ],
+            "input_types": {
+              "in1": "int",
+              "in2": "int"
+            },
+            "string_domain": null,
+            "stats": {
+              "pair_checks": 25,
+              "pairs_considered": 50,
+              "versions": [
+                {
+                  "states": 5,
+                  "solver_checks": 5,
+                  "pruned": 1,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                },
+                {
+                  "states": 51,
+                  "solver_checks": 51,
+                  "pruned": 1,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                }
+              ],
+              "loop_proofs": [
+                [],
+                []
+              ],
+              "elapsed_seconds": 1.032267
+            },
+            "adaptive": {
+              "attempts": [
+                {
+                  "attempt": 1,
+                  "limits": {
+                    "call_bound": 8,
+                    "loop_bound": 16,
+                    "sequence_bound": 16,
+                    "timeout": 2000
+                  },
+                  "status": "equivalent",
+                  "elapsed_seconds": 1.031326
+                }
+              ],
+              "stop_reason": "conclusive_result",
+              "total_timeout": 15,
+              "max_attempts": 1,
+              "caps": {
+                "call_bound": 64,
+                "loop_bound": 128,
+                "sequence_bound": 128,
+                "timeout": 20000
+              },
+              "elapsed_seconds": 1.032267,
+              "source_paths": {
+                "old": "/Users/devout/Desktop/pku/2026-2027-1/SA/sa-proj/benchmarks/real/pyexz3/test/logical_op.py",
+                "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmp6k_c9xl2/oracle.py"
+              },
+              "source_sha256": {
+                "old": "babcfcb97d24239989e4d2ea0ea2e371160904279c00b03017b05828325b0b44",
+                "new": "a73cb0a77ec8c08e2910a7f3f7df22b6fd7e3d7d5ff63472c5c86e5e8a4c4d4f"
+              },
+              "assume": "(in1 == -2 or in1 == -1 or in1 == 0 or in1 == 1 or in1 == 2) and (in2 == -2 or in2 == -1 or in2 == 0 or in2 == 1 or in2 == 2)"
+            }
+          }
+        },
+        {
+          "perturbed": true,
+          "analysis": {
+            "status": "different",
+            "observation": "return type/value or exception class; stdout and final file contents are not compared",
+            "file_environment": null,
+            "inputs": {
+              "in1": -2,
+              "in2": -2
+            },
+            "old": {
+              "kind": "return",
+              "value": 3,
+              "type": "int",
+              "line": 10
+            },
+            "new": {
+              "kind": "return",
+              "value": 4,
+              "type": "int",
+              "line": 3
+            },
+            "replay": {
+              "verified": true,
+              "old": {
+                "kind": "return",
+                "value": 3,
+                "type": "int",
+                "trace": [
+                  2,
+                  8
+                ]
+              },
+              "new": {
+                "kind": "return",
+                "value": 4,
+                "type": "int",
+                "trace": [
+                  2,
+                  3
+                ]
+              }
+            },
+            "scope": "completed paths",
+            "paths": [
+              2,
+              25
+            ],
+            "input_types": {
+              "in1": "int",
+              "in2": "int"
+            },
+            "string_domain": null,
+            "stats": {
+              "pair_checks": 23,
+              "pairs_considered": 26,
+              "versions": [
+                {
+                  "states": 5,
+                  "solver_checks": 5,
+                  "pruned": 1,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                },
+                {
+                  "states": 51,
+                  "solver_checks": 51,
+                  "pruned": 1,
+                  "merged": 0,
+                  "summary_builds": 0,
+                  "summary_hits": 0,
+                  "loop_summaries": 0,
+                  "loop_proof_checks": 0,
+                  "call_cutoffs": 0,
+                  "sequence_elements": 0
+                }
+              ],
+              "loop_proofs": [
+                [],
+                []
+              ],
+              "elapsed_seconds": 1.130524
+            },
+            "adaptive": {
+              "attempts": [
+                {
+                  "attempt": 1,
+                  "limits": {
+                    "call_bound": 8,
+                    "loop_bound": 16,
+                    "sequence_bound": 16,
+                    "timeout": 2000
+                  },
+                  "status": "different",
+                  "elapsed_seconds": 1.129549
+                }
+              ],
+              "stop_reason": "conclusive_result",
+              "total_timeout": 15,
+              "max_attempts": 1,
+              "caps": {
+                "call_bound": 64,
+                "loop_bound": 128,
+                "sequence_bound": 128,
+                "timeout": 20000
+              },
+              "elapsed_seconds": 1.130524,
+              "source_paths": {
+                "old": "/Users/devout/Desktop/pku/2026-2027-1/SA/sa-proj/benchmarks/real/pyexz3/test/logical_op.py",
+                "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmp6k_c9xl2/oracle.py"
+              },
+              "source_sha256": {
+                "old": "babcfcb97d24239989e4d2ea0ea2e371160904279c00b03017b05828325b0b44",
+                "new": "b9e13bfcdd27483a364279f022f6cc043fcc1df5d5617980c012494ec6e84241"
+              },
+              "assume": "(in1 == -2 or in1 == -1 or in1 == 0 or in1 == 1 or in1 == 2) and (in2 == -2 or in2 == -1 or in2 == 0 or in2 == 1 or in2 == 2)"
+            }
+          }
+        }
+      ],
+      "parameter_types": {
+        "in1": "int",
+        "in2": "int"
+      },
+      "constraint": "(in1 == -2 or in1 == -1 or in1 == 0 or in1 == 1 or in1 == 2) and (in2 == -2 or in2 == -1 or in2 == 0 or in2 == 1 or in2 == 2)",
+      "rows": [
+        {
+          "inputs": [
+            -2,
+            -2
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            -2,
+            -1
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            -2,
+            0
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            -2,
+            1
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            -2,
+            2
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            -1,
+            -2
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            -1,
+            -1
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            -1,
+            0
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            -1,
+            1
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 2
+          }
+        },
+        {
+          "inputs": [
+            -1,
+            2
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            0,
+            -2
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            0,
+            -1
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            0,
+            0
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            0,
+            1
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            0,
+            2
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            1,
+            -2
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            1,
+            -1
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 2
+          }
+        },
+        {
+          "inputs": [
+            1,
+            0
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            1,
+            1
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 2
+          }
+        },
+        {
+          "inputs": [
+            1,
+            2
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            2,
+            -2
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            2,
+            -1
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            2,
+            0
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            2,
+            1
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        },
+        {
+          "inputs": [
+            2,
+            2
+          ],
+          "outcome": {
+            "kind": "return",
+            "value": 3
+          }
+        }
+      ]
+    }
+  ]
+}

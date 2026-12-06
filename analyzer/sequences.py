@@ -17,7 +17,9 @@ def empty():
 
 
 def literal(executor, elements, env, path):
-    values = [executor.integer(executor.expression(element, env, path), element) for element in elements]
+    values = [executor.expression(element, env, path) for element in elements]
+    if any(not z3.is_int(value) for value in values):
+        executor.reject(elements[0] if elements else ast.List(), 'integer list elements must be int; bool values require an explicit int conversion')
     if not values:
         return empty()
     return z3.Concat(empty(), *[z3.Unit(value) for value in values])
@@ -37,33 +39,44 @@ def elements(executor, node, env, path, short_circuit=None):
         value_at = lambda index: start + index * step
     else:
         sequence = executor.expression(iterable, env, path)
+        from .constants import IntegerSet, Mapping, sequence as make_sequence
+        if isinstance(sequence, IntegerSet):
+            sequence = make_sequence(sequence.items)
+        elif isinstance(sequence, Mapping):
+            sequence = make_sequence([k for k, _ in sequence.items])
         if not isinstance(sequence, z3.SeqRef):
             executor.reject(node, 'comprehensions require sequences or range')
         length = z3.Length(sequence)
         value_at = lambda index: z3.SubString(sequence, index, 1) if sequence.sort() == z3.StringSort() else sequence[index]
-    running = z3.BoolVal(True)
-    result = []
-    for index in range(executor.options.sequence_bound):
-        executor.sequence_element()
-        local = dict(env)
-        local[generator.target.id] = value_at(index)
-        selected = z3.And(path, running, index < length)
-        for condition in generator.ifs:
-            selected = z3.And(selected, executor.truthy(executor.expression(condition, local, selected), condition))
-        value = executor.expression(node.elt, local, selected)
-        result.append((selected, value))
-        if short_circuit:
-            truth = executor.truthy(value, node)
-            decisive = z3.Not(truth) if short_circuit == 'all' else truth
-            running = z3.And(running, z3.Not(z3.And(selected, decisive)))
-    executor.pending_truncations.append(z3.And(path, running, length > executor.options.sequence_bound))
-    return result
+    previous_frames = executor.implicit_frames
+    executor.implicit_frames += 1
+    try:
+        running = z3.BoolVal(True)
+        result = []
+        for index in range(executor.options.sequence_bound):
+            executor.sequence_element()
+            local = dict(env)
+            local[generator.target.id] = value_at(index)
+            selected = z3.And(path, running, index < length)
+            for condition in generator.ifs:
+                selected = z3.And(selected, executor.truthy(executor.expression(condition, local, selected), condition))
+            value = executor.expression(node.elt, local, selected)
+            result.append((selected, value))
+            if short_circuit:
+                truth = executor.truthy(value, node)
+                decisive = z3.Not(truth) if short_circuit == 'all' else truth
+                running = z3.And(running, z3.Not(z3.And(selected, decisive)))
+        executor.pending_truncations.append(z3.And(path, running, length > executor.options.sequence_bound))
+        return result
+    finally:
+        executor.implicit_frames = previous_frames
 
 
 def comprehension(executor, node, env, path):
     pieces = []
     for selected, value in elements(executor, node, env, path):
-        executor.integer(value, node)
+        if not z3.is_int(value):
+            executor.reject(node, 'integer comprehensions must preserve int element types; bool is unsupported')
         pieces.append(z3.If(selected, z3.Unit(value), empty()))
     return z3.Concat(empty(), *pieces)
 

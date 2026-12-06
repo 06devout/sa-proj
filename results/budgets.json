@@ -15,6 +15,8 @@
       "expected": "equivalent",
       "baseline": {
         "status": "incomplete",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
         "reason": "Execution coverage remains incomplete under the configured bounds",
         "loop_bound": 16,
         "call_bound": 8,
@@ -59,11 +61,15 @@
               "sequence_elements": 0
             }
           ],
+          "kernel_proofs": [
+            [],
+            []
+          ],
           "loop_proofs": [
             [],
             []
           ],
-          "elapsed_seconds": 0.177184
+          "elapsed_seconds": 0.196201
         },
         "adaptive": {
           "attempts": [
@@ -76,7 +82,7 @@
                 "timeout": 500
               },
               "status": "incomplete",
-              "elapsed_seconds": 0.176635,
+              "elapsed_seconds": 0.195599,
               "reason": "Execution coverage remains incomplete under the configured bounds",
               "uncovered_inputs": {
                 "n": 8
@@ -92,10 +98,10 @@
             "sequence_bound": 128,
             "timeout": 20000
           },
-          "elapsed_seconds": 0.177184,
+          "elapsed_seconds": 0.196201,
           "source_paths": {
-            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/old.py",
-            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/new.py"
+            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpvtu565iv/old.py",
+            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpvtu565iv/new.py"
           },
           "source_sha256": {
             "old": "8ebe5f2a5b3bc5ae8f6fc922e8ddad9eca44f88a78eea0e4b7d59b56752697d3",
@@ -106,6 +112,8 @@
       },
       "adaptive": {
         "status": "equivalent",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
         "scope": "all inputs satisfying the constraint",
         "paths": [
           2,
@@ -144,11 +152,15 @@
               "sequence_elements": 0
             }
           ],
+          "kernel_proofs": [
+            [],
+            []
+          ],
           "loop_proofs": [
             [],
             []
           ],
-          "elapsed_seconds": 0.548723
+          "elapsed_seconds": 0.605746
         },
         "adaptive": {
           "attempts": [
@@ -161,7 +173,7 @@
                 "timeout": 500
               },
               "status": "incomplete",
-              "elapsed_seconds": 0.176045,
+              "elapsed_seconds": 0.192534,
               "reason": "Execution coverage remains incomplete under the configured bounds",
               "uncovered_inputs": {
                 "n": 8
@@ -176,7 +188,7 @@
                 "timeout": 1000
               },
               "status": "incomplete",
-              "elapsed_seconds": 0.179913,
+              "elapsed_seconds": 0.198013,
               "reason": "Execution coverage remains incomplete under the configured bounds",
               "uncovered_inputs": {
                 "n": 16
@@ -191,7 +203,7 @@
                 "timeout": 2000
               },
               "status": "equivalent",
-              "elapsed_seconds": 0.191903
+              "elapsed_seconds": 0.214225
             }
           ],
           "stop_reason": "conclusive_result",
@@ -203,10 +215,10 @@
             "sequence_bound": 128,
             "timeout": 20000
           },
-          "elapsed_seconds": 0.548723,
+          "elapsed_seconds": 0.605746,
           "source_paths": {
-            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/old.py",
-            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/new.py"
+            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpvtu565iv/old.py",
+            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpvtu565iv/new.py"
           },
           "source_sha256": {
             "old": "8ebe5f2a5b3bc5ae8f6fc922e8ddad9eca44f88a78eea0e4b7d59b56752697d3",
@@ -225,6 +237,8 @@
       "expected": "equivalent",
       "baseline": {
         "status": "incomplete",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
         "reason": "Execution coverage remains incomplete under the configured bounds",
         "loop_bound": 16,
         "call_bound": 8,
@@ -269,11 +283,15 @@
               "sequence_elements": 0
             }
           ],
+          "kernel_proofs": [
+            [],
+            []
+          ],
           "loop_proofs": [
             [],
             []
           ],
-          "elapsed_seconds": 0.273037
+          "elapsed_seconds": 0.316497
         },
         "adaptive": {
           "attempts": [
@@ -286,7 +304,7 @@
                 "timeout": 500
               },
               "status": "incomplete",
-              "elapsed_seconds": 0.272333,
+              "elapsed_seconds": 0.315691,
               "reason": "Execution coverage remains incomplete under the configured bounds",
               "uncovered_inputs": {
                 "n": 10
@@ -302,10 +320,10 @@
             "sequence_bound": 128,
             "timeout": 20000
           },
-          "elapsed_seconds": 0.273037,
+          "elapsed_seconds": 0.316497,
           "source_paths": {
-            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/old.py",
-            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/new.py"
+            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpvtu565iv/old.py",
+            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpvtu565iv/new.py"
           },
           "source_sha256": {
             "old": "7e356c143a95810a3ea9e53b282dd24ba7c5f84118be608d62a56fcb5badc746",
@@ -316,6 +334,8 @@
       },
       "adaptive": {
         "status": "equivalent",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
         "scope": "all inputs satisfying the constraint",
         "paths": [
           3,
@@ -354,11 +374,15 @@
               "sequence_elements": 0
             }
           ],
+          "kernel_proofs": [
+            [],
+            []
+          ],
           "loop_proofs": [
             [],
             []
           ],
-          "elapsed_seconds": 0.571398
+          "elapsed_seconds": 0.707913
         },
         "adaptive": {
           "attempts": [
@@ -371,7 +395,7 @@
                 "timeout": 500
               },
               "status": "incomplete",
-              "elapsed_seconds": 0.276677,
+              "elapsed_seconds": 0.313061,
               "reason": "Execution coverage remains incomplete under the configured bounds",
               "uncovered_inputs": {
                 "n": 10
@@ -386,7 +410,7 @@
                 "timeout": 1000
               },
               "status": "equivalent",
-              "elapsed_seconds": 0.29394
+              "elapsed_seconds": 0.393853
             }
           ],
           "stop_reason": "conclusive_result",
@@ -398,10 +422,10 @@
             "sequence_bound": 128,
             "timeout": 20000
           },
-          "elapsed_seconds": 0.571398,
+          "elapsed_seconds": 0.707913,
           "source_paths": {
-            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/old.py",
-            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/new.py"
+            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpvtu565iv/old.py",
+            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpvtu565iv/new.py"
           },
           "source_sha256": {
             "old": "7e356c143a95810a3ea9e53b282dd24ba7c5f84118be608d62a56fcb5badc746",
@@ -420,6 +444,8 @@
       "expected": "equivalent",
       "baseline": {
         "status": "incomplete",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
         "reason": "Execution coverage remains incomplete under the configured bounds",
         "loop_bound": 16,
         "call_bound": 8,
@@ -482,11 +508,15 @@
               "sequence_elements": 16
             }
           ],
+          "kernel_proofs": [
+            [],
+            []
+          ],
           "loop_proofs": [
             [],
             []
           ],
-          "elapsed_seconds": 0.177926
+          "elapsed_seconds": 0.184534
         },
         "adaptive": {
           "attempts": [
@@ -499,7 +529,7 @@
                 "timeout": 500
               },
               "status": "incomplete",
-              "elapsed_seconds": 0.177264,
+              "elapsed_seconds": 0.183714,
               "reason": "Execution coverage remains incomplete under the configured bounds",
               "uncovered_inputs": {
                 "l": [
@@ -533,10 +563,10 @@
             "sequence_bound": 128,
             "timeout": 20000
           },
-          "elapsed_seconds": 0.177926,
+          "elapsed_seconds": 0.184534,
           "source_paths": {
-            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/old.py",
-            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/new.py"
+            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpvtu565iv/old.py",
+            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpvtu565iv/new.py"
           },
           "source_sha256": {
             "old": "9e05f3407d2d95bb7a71e4a7377c3ec3b3621f37b60163f510de24dfa61bc444",
@@ -547,6 +577,8 @@
       },
       "adaptive": {
         "status": "equivalent",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
         "scope": "all inputs satisfying the constraint",
         "paths": [
           1,
@@ -585,11 +617,15 @@
               "sequence_elements": 32
             }
           ],
+          "kernel_proofs": [
+            [],
+            []
+          ],
           "loop_proofs": [
             [],
             []
           ],
-          "elapsed_seconds": 0.351427
+          "elapsed_seconds": 0.370629
         },
         "adaptive": {
           "attempts": [
@@ -602,7 +638,7 @@
                 "timeout": 500
               },
               "status": "incomplete",
-              "elapsed_seconds": 0.175506,
+              "elapsed_seconds": 0.183564,
               "reason": "Execution coverage remains incomplete under the configured bounds",
               "uncovered_inputs": {
                 "l": [
@@ -635,7 +671,7 @@
                 "timeout": 1000
               },
               "status": "equivalent",
-              "elapsed_seconds": 0.175118
+              "elapsed_seconds": 0.184379
             }
           ],
           "stop_reason": "conclusive_result",
@@ -647,10 +683,10 @@
             "sequence_bound": 128,
             "timeout": 20000
           },
-          "elapsed_seconds": 0.351427,
+          "elapsed_seconds": 0.370629,
           "source_paths": {
-            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/old.py",
-            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/new.py"
+            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpvtu565iv/old.py",
+            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpvtu565iv/new.py"
           },
           "source_sha256": {
             "old": "9e05f3407d2d95bb7a71e4a7377c3ec3b3621f37b60163f510de24dfa61bc444",
@@ -669,6 +705,8 @@
       "expected": "equivalent",
       "baseline": {
         "status": "incomplete",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
         "reason": "Execution coverage remains incomplete under the configured bounds",
         "loop_bound": 16,
         "call_bound": 8,
@@ -713,11 +751,15 @@
               "sequence_elements": 0
             }
           ],
+          "kernel_proofs": [
+            [],
+            []
+          ],
           "loop_proofs": [
             [],
             []
           ],
-          "elapsed_seconds": 0.195175
+          "elapsed_seconds": 0.504118
         },
         "adaptive": {
           "attempts": [
@@ -730,7 +772,7 @@
                 "timeout": 500
               },
               "status": "incomplete",
-              "elapsed_seconds": 0.194532,
+              "elapsed_seconds": 0.503347,
               "reason": "Execution coverage remains incomplete under the configured bounds",
               "uncovered_inputs": {
                 "text": "abcddcbaabcddcbaabcddcba"
@@ -746,10 +788,10 @@
             "sequence_bound": 128,
             "timeout": 20000
           },
-          "elapsed_seconds": 0.195175,
+          "elapsed_seconds": 0.504118,
           "source_paths": {
-            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/old.py",
-            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/new.py"
+            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpvtu565iv/old.py",
+            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpvtu565iv/new.py"
           },
           "source_sha256": {
             "old": "d86d15a8509b6cdf7a77ed0b403339bcee442f6680bf0494d89ed77be2f73ead",
@@ -760,6 +802,8 @@
       },
       "adaptive": {
         "status": "equivalent",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
         "scope": "all inputs satisfying the constraint",
         "paths": [
           49,
@@ -798,11 +842,15 @@
               "sequence_elements": 0
             }
           ],
+          "kernel_proofs": [
+            [],
+            []
+          ],
           "loop_proofs": [
             [],
             []
           ],
-          "elapsed_seconds": 0.405311
+          "elapsed_seconds": 1.051284
         },
         "adaptive": {
           "attempts": [
@@ -815,7 +863,7 @@
                 "timeout": 500
               },
               "status": "incomplete",
-              "elapsed_seconds": 0.195717,
+              "elapsed_seconds": 0.507416,
               "reason": "Execution coverage remains incomplete under the configured bounds",
               "uncovered_inputs": {
                 "text": "abcddcbaabcddcbaabcddcba"
@@ -830,7 +878,7 @@
                 "timeout": 1000
               },
               "status": "equivalent",
-              "elapsed_seconds": 0.208753
+              "elapsed_seconds": 0.542879
             }
           ],
           "stop_reason": "conclusive_result",
@@ -842,10 +890,10 @@
             "sequence_bound": 128,
             "timeout": 20000
           },
-          "elapsed_seconds": 0.405311,
+          "elapsed_seconds": 1.051284,
           "source_paths": {
-            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/old.py",
-            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/new.py"
+            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpvtu565iv/old.py",
+            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpvtu565iv/new.py"
           },
           "source_sha256": {
             "old": "d86d15a8509b6cdf7a77ed0b403339bcee442f6680bf0494d89ed77be2f73ead",
@@ -864,6 +912,8 @@
       "expected": "equivalent",
       "baseline": {
         "status": "incomplete",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
         "reason": "Execution coverage remains incomplete under the configured bounds",
         "loop_bound": 16,
         "call_bound": 8,
@@ -908,11 +958,15 @@
               "sequence_elements": 0
             }
           ],
+          "kernel_proofs": [
+            [],
+            []
+          ],
           "loop_proofs": [
             [],
             []
           ],
-          "elapsed_seconds": 0.174653
+          "elapsed_seconds": 0.187309
         },
         "adaptive": {
           "attempts": [
@@ -925,7 +979,7 @@
                 "timeout": 500
               },
               "status": "incomplete",
-              "elapsed_seconds": 0.173995,
+              "elapsed_seconds": 0.186547,
               "reason": "Execution coverage remains incomplete under the configured bounds",
               "uncovered_inputs": {
                 "string": "Ab aAb aAb aAb aAb aAb a"
@@ -941,10 +995,10 @@
             "sequence_bound": 128,
             "timeout": 20000
           },
-          "elapsed_seconds": 0.174653,
+          "elapsed_seconds": 0.187309,
           "source_paths": {
-            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/old.py",
-            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/new.py"
+            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpvtu565iv/old.py",
+            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpvtu565iv/new.py"
           },
           "source_sha256": {
             "old": "fa508946a76d82039a4cbee1d470837bf49795d24bcdd3ecd46a6c5cb25d8582",
@@ -955,6 +1009,8 @@
       },
       "adaptive": {
         "status": "equivalent",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
         "scope": "all inputs satisfying the constraint",
         "paths": [
           1,
@@ -993,11 +1049,15 @@
               "sequence_elements": 0
             }
           ],
+          "kernel_proofs": [
+            [],
+            []
+          ],
           "loop_proofs": [
             [],
             []
           ],
-          "elapsed_seconds": 0.370782
+          "elapsed_seconds": 0.405562
         },
         "adaptive": {
           "attempts": [
@@ -1010,7 +1070,7 @@
                 "timeout": 500
               },
               "status": "incomplete",
-              "elapsed_seconds": 0.174523,
+              "elapsed_seconds": 0.187663,
               "reason": "Execution coverage remains incomplete under the configured bounds",
               "uncovered_inputs": {
                 "string": "Ab aAb aAb aAb aAb aAb a"
@@ -1025,7 +1085,7 @@
                 "timeout": 1000
               },
               "status": "equivalent",
-              "elapsed_seconds": 0.195476
+              "elapsed_seconds": 0.216979
             }
           ],
           "stop_reason": "conclusive_result",
@@ -1037,10 +1097,10 @@
             "sequence_bound": 128,
             "timeout": 20000
           },
-          "elapsed_seconds": 0.370782,
+          "elapsed_seconds": 0.405562,
           "source_paths": {
-            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/old.py",
-            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/new.py"
+            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpvtu565iv/old.py",
+            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpvtu565iv/new.py"
           },
           "source_sha256": {
             "old": "fa508946a76d82039a4cbee1d470837bf49795d24bcdd3ecd46a6c5cb25d8582",
@@ -1059,6 +1119,8 @@
       "expected": "equivalent",
       "baseline": {
         "status": "incomplete",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
         "reason": "Execution coverage remains incomplete under the configured bounds",
         "loop_bound": 16,
         "call_bound": 8,
@@ -1103,11 +1165,15 @@
               "sequence_elements": 0
             }
           ],
+          "kernel_proofs": [
+            [],
+            []
+          ],
           "loop_proofs": [
             [],
             []
           ],
-          "elapsed_seconds": 0.193786
+          "elapsed_seconds": 0.213663
         },
         "adaptive": {
           "attempts": [
@@ -1120,7 +1186,7 @@
                 "timeout": 500
               },
               "status": "incomplete",
-              "elapsed_seconds": 0.193154,
+              "elapsed_seconds": 0.212881,
               "reason": "Execution coverage remains incomplete under the configured bounds",
               "uncovered_inputs": {
                 "n": 17
@@ -1136,10 +1202,10 @@
             "sequence_bound": 128,
             "timeout": 20000
           },
-          "elapsed_seconds": 0.193786,
+          "elapsed_seconds": 0.213663,
           "source_paths": {
-            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/old.py",
-            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/new.py"
+            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpvtu565iv/old.py",
+            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpvtu565iv/new.py"
           },
           "source_sha256": {
             "old": "20f62ebd5cfbd51122ef103c86a0879f500850d8a9748d4f0e7707aef481435e",
@@ -1150,6 +1216,8 @@
       },
       "adaptive": {
         "status": "equivalent",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
         "scope": "all inputs satisfying the constraint",
         "paths": [
           1,
@@ -1188,11 +1256,15 @@
               "sequence_elements": 0
             }
           ],
+          "kernel_proofs": [
+            [],
+            []
+          ],
           "loop_proofs": [
             [],
             []
           ],
-          "elapsed_seconds": 0.399129
+          "elapsed_seconds": 0.439937
         },
         "adaptive": {
           "attempts": [
@@ -1205,7 +1277,7 @@
                 "timeout": 500
               },
               "status": "incomplete",
-              "elapsed_seconds": 0.192041,
+              "elapsed_seconds": 0.212393,
               "reason": "Execution coverage remains incomplete under the configured bounds",
               "uncovered_inputs": {
                 "n": 17
@@ -1220,7 +1292,7 @@
                 "timeout": 1000
               },
               "status": "equivalent",
-              "elapsed_seconds": 0.206291
+              "elapsed_seconds": 0.226616
             }
           ],
           "stop_reason": "conclusive_result",
@@ -1232,10 +1304,10 @@
             "sequence_bound": 128,
             "timeout": 20000
           },
-          "elapsed_seconds": 0.399129,
+          "elapsed_seconds": 0.439937,
           "source_paths": {
-            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/old.py",
-            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/new.py"
+            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpvtu565iv/old.py",
+            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpvtu565iv/new.py"
           },
           "source_sha256": {
             "old": "20f62ebd5cfbd51122ef103c86a0879f500850d8a9748d4f0e7707aef481435e",
@@ -1254,6 +1326,8 @@
       "expected": "equivalent",
       "baseline": {
         "status": "equivalent",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
         "scope": "all inputs satisfying the constraint",
         "paths": [
           1,
@@ -1292,11 +1366,15 @@
               "sequence_elements": 0
             }
           ],
+          "kernel_proofs": [
+            [],
+            []
+          ],
           "loop_proofs": [
             [],
             []
           ],
-          "elapsed_seconds": 0.16788
+          "elapsed_seconds": 0.175457
         },
         "adaptive": {
           "attempts": [
@@ -1309,7 +1387,7 @@
                 "timeout": 500
               },
               "status": "equivalent",
-              "elapsed_seconds": 0.167239
+              "elapsed_seconds": 0.174746
             }
           ],
           "stop_reason": "conclusive_result",
@@ -1321,10 +1399,10 @@
             "sequence_bound": 128,
             "timeout": 20000
           },
-          "elapsed_seconds": 0.16788,
+          "elapsed_seconds": 0.175457,
           "source_paths": {
-            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/old.py",
-            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/new.py"
+            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpvtu565iv/old.py",
+            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpvtu565iv/new.py"
           },
           "source_sha256": {
             "old": "528e03cde56379bd70911f6b22eda3f81089da5afe8f3ac3293922c4bf1acc6b",
@@ -1335,6 +1413,8 @@
       },
       "adaptive": {
         "status": "equivalent",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
         "scope": "all inputs satisfying the constraint",
         "paths": [
           1,
@@ -1373,11 +1453,15 @@
               "sequence_elements": 0
             }
           ],
+          "kernel_proofs": [
+            [],
+            []
+          ],
           "loop_proofs": [
             [],
             []
           ],
-          "elapsed_seconds": 0.167891
+          "elapsed_seconds": 0.175366
         },
         "adaptive": {
           "attempts": [
@@ -1390,7 +1474,7 @@
                 "timeout": 500
               },
               "status": "equivalent",
-              "elapsed_seconds": 0.167065
+              "elapsed_seconds": 0.17452
             }
           ],
           "stop_reason": "conclusive_result",
@@ -1402,10 +1486,10 @@
             "sequence_bound": 128,
             "timeout": 20000
           },
-          "elapsed_seconds": 0.167891,
+          "elapsed_seconds": 0.175366,
           "source_paths": {
-            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/old.py",
-            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/new.py"
+            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpvtu565iv/old.py",
+            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpvtu565iv/new.py"
           },
           "source_sha256": {
             "old": "528e03cde56379bd70911f6b22eda3f81089da5afe8f3ac3293922c4bf1acc6b",
@@ -1424,6 +1508,8 @@
       "expected": "incomplete",
       "baseline": {
         "status": "incomplete",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
         "reason": "Execution coverage remains incomplete under the configured bounds",
         "loop_bound": 16,
         "call_bound": 8,
@@ -1468,11 +1554,15 @@
               "sequence_elements": 0
             }
           ],
+          "kernel_proofs": [
+            [],
+            []
+          ],
           "loop_proofs": [
             [],
             []
           ],
-          "elapsed_seconds": 0.173768
+          "elapsed_seconds": 0.182582
         },
         "adaptive": {
           "attempts": [
@@ -1485,7 +1575,7 @@
                 "timeout": 500
               },
               "status": "incomplete",
-              "elapsed_seconds": 0.173113,
+              "elapsed_seconds": 0.181841,
               "reason": "Execution coverage remains incomplete under the configured bounds",
               "uncovered_inputs": {
                 "n": 0
@@ -1501,10 +1591,10 @@
             "sequence_bound": 128,
             "timeout": 20000
           },
-          "elapsed_seconds": 0.173768,
+          "elapsed_seconds": 0.182582,
           "source_paths": {
-            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/old.py",
-            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/new.py"
+            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpvtu565iv/old.py",
+            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpvtu565iv/new.py"
           },
           "source_sha256": {
             "old": "0a87ada3b3a7b00517b39483352f2306ff2aa1994f42b5890429e0b86912f0cf",
@@ -1515,6 +1605,8 @@
       },
       "adaptive": {
         "status": "incomplete",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
         "reason": "Execution coverage remains incomplete under the configured bounds",
         "loop_bound": 128,
         "call_bound": 64,
@@ -1559,11 +1651,15 @@
               "sequence_elements": 0
             }
           ],
+          "kernel_proofs": [
+            [],
+            []
+          ],
           "loop_proofs": [
             [],
             []
           ],
-          "elapsed_seconds": 0.755142
+          "elapsed_seconds": 0.777735
         },
         "adaptive": {
           "attempts": [
@@ -1576,7 +1672,7 @@
                 "timeout": 500
               },
               "status": "incomplete",
-              "elapsed_seconds": 0.185522,
+              "elapsed_seconds": 0.180729,
               "reason": "Execution coverage remains incomplete under the configured bounds",
               "uncovered_inputs": {
                 "n": 0
@@ -1591,7 +1687,7 @@
                 "timeout": 1000
               },
               "status": "incomplete",
-              "elapsed_seconds": 0.177325,
+              "elapsed_seconds": 0.185709,
               "reason": "Execution coverage remains incomplete under the configured bounds",
               "uncovered_inputs": {
                 "n": 0
@@ -1606,7 +1702,7 @@
                 "timeout": 2000
               },
               "status": "incomplete",
-              "elapsed_seconds": 0.185618,
+              "elapsed_seconds": 0.196094,
               "reason": "Execution coverage remains incomplete under the configured bounds",
               "uncovered_inputs": {
                 "n": 0
@@ -1621,7 +1717,7 @@
                 "timeout": 4000
               },
               "status": "incomplete",
-              "elapsed_seconds": 0.205796,
+              "elapsed_seconds": 0.214254,
               "reason": "Execution coverage remains incomplete under the configured bounds",
               "uncovered_inputs": {
                 "n": 0
@@ -1637,10 +1733,10 @@
             "sequence_bound": 128,
             "timeout": 20000
           },
-          "elapsed_seconds": 0.755142,
+          "elapsed_seconds": 0.777735,
           "source_paths": {
-            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/old.py",
-            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpad8erlxt/new.py"
+            "old": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpvtu565iv/old.py",
+            "new": "/var/folders/bl/rblwtzmx2mxdg9_zyv_6tz880000gn/T/tmpvtu565iv/new.py"
           },
           "source_sha256": {
             "old": "0a87ada3b3a7b00517b39483352f2306ff2aa1994f42b5890429e0b86912f0cf",

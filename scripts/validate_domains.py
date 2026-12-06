@@ -10,6 +10,7 @@ import tempfile
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from analyzer import compare
+from analyzer.replay import value_schema
 
 DATA = ROOT / 'benchmarks' / 'real'
 
@@ -32,8 +33,9 @@ def domain(kind, size=3, alphabet=None):
 
 def observed(fn, values):
     try:
-        return {'kind': 'return', 'value': fn(*values)}
-    except (IndexError, ValueError, TypeError, ZeroDivisionError, AssertionError, RuntimeError) as error:
+        value = fn(*values)
+        return {'kind': 'return', 'value': value, 'value_schema': value_schema(value)}
+    except (IndexError, ValueError, TypeError, ZeroDivisionError, AssertionError, RuntimeError, KeyError, OverflowError, FileNotFoundError) as error:
         return {'kind': 'exception', 'value': type(error).__name__}
 
 

@@ -1,7 +1,7 @@
 {
   "passed": true,
   "python": "3.9.6",
-  "unit_tests": 115,
+  "unit_tests": 163,
   "benchmark_cases": 26,
   "ablation_runs": 17,
   "exhaustive_generated_pairs": 80,
@@ -12,13 +12,14 @@
   "progression_oracle_configurations": 8,
   "progression_oracle_inputs_per_configuration": 11,
   "rechecked_loop_obligations": 60,
+  "rechecked_kernel_obligations": 45,
   "standalone_counterexample_test": "passed",
   "unbounded_loop_cli": "passed",
   "real_data": {
     "humaneval_tasks": 164,
     "audit_statuses": {
-      "unsupported": 115,
-      "incomplete": 39,
+      "unsupported": 114,
+      "incomplete": 40,
       "equivalent": 10
     },
     "coverage_baseline": {
@@ -53,5 +54,70 @@
     "remaining_incomplete": 1,
     "already_complete": 1
   },
-  "elapsed_seconds": 80.708
+  "pyexz3_data": {
+    "files": 49,
+    "inferred_audit": {
+      "unsupported": 15,
+      "equivalent": 33,
+      "incomplete": 1
+    },
+    "integer_domain_audit": {
+      "equivalent": 46,
+      "incomplete": 1,
+      "unsupported": 2
+    },
+    "fixed_budget_declared_domain_audit": {
+      "equivalent": 48,
+      "incomplete": 1
+    },
+    "declared_domain_audit": {
+      "equivalent": 49
+    },
+    "functions_cross_checked": 49,
+    "cpython_rows": 1538,
+    "verified_cpython_rows": 1538,
+    "comparisons": 98,
+    "additional_file_environments": 4,
+    "additional_environment_rows": 36,
+    "additional_environment_comparisons": 8,
+    "finite_unfinished": [],
+    "baseline": {
+      "files": 49,
+      "inferred_audit": {
+        "unsupported": 26,
+        "equivalent": 23
+      },
+      "integer_domain_audit": {
+        "equivalent": 28,
+        "unsupported": 21
+      },
+      "functions_cross_checked": 28,
+      "cpython_rows": 925,
+      "comparisons": 56
+    }
+  },
+  "completion_data": {
+    "previously_unfinished": 5,
+    "now_complete": 5,
+    "non_reflexive_equivalence_checks": 5,
+    "validated_mutation_checks": 5,
+    "call_bound": 8,
+    "original_input_constraints_unchanged": true,
+    "runtime_exception_examples": 2
+  },
+  "review_data": {
+    "soundness_defects_reproduced": 1,
+    "soundness_defects_fixed": 1,
+    "numeric_points": 240,
+    "equivalence_controls": 240,
+    "validated_difference_controls": 240,
+    "numeric_comparisons": 480,
+    "float_points": 150,
+    "bitwise_points": 90,
+    "return_type_families_reproduced": 3,
+    "return_type_families_fixed": 3,
+    "return_type_counterexamples": 5,
+    "nested_standalone_tests_passed": 2
+  },
+  "elapsed_seconds": 241.671
 }

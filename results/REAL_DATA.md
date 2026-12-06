@@ -12,8 +12,8 @@ HumanEval 原样审计全部 164 题，并执行每题官方参考解及官方�
 {
   "humaneval_tasks": 164,
   "audit_statuses": {
-    "unsupported": 115,
-    "incomplete": 39,
+    "unsupported": 114,
+    "incomplete": 40,
     "equivalent": 10
   },
   "coverage_baseline": {

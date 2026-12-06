@@ -19,8 +19,9 @@ def clamp(value, lower, upper):
     return z3.If(value < lower, lower, z3.If(value > upper, upper, value))
 
 
-def subscript(executor, node, env, path):
-    text = executor.expression(node.value, env, path)
+def subscript(executor, node, env, path, text=None):
+    if text is None:
+        text = executor.expression(node.value, env, path)
     if not isinstance(text, z3.SeqRef):
         executor.reject(node, 'subscript requires a string or integer list')
     length = z3.Length(text)

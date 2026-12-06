@@ -57,6 +57,11 @@ test_sum_range_and_reversed_ranges (test_extensions.ExtensionTests) ... ok
 test_tuple_unpacking_uses_original_rhs (test_extensions.ExtensionTests) ... ok
 test_zero_division_counterexample_is_replayed (test_extensions.ExtensionTests) ... ok
 test_zero_division_propagates_through_helpers (test_extensions.ExtensionTests) ... ok
+test_branch_isolation_missing_file_and_independent_replay (test_file_environment.FileEnvironmentTests) ... ok
+test_environment_is_explicit_and_literal_paths_are_required (test_file_environment.FileEnvironmentTests) ... ok
+test_newline_read_positions_and_index_evaluation (test_file_environment.FileEnvironmentTests) ... ok
+test_snapshot_adaptive_and_standalone_export (test_file_environment.FileEnvironmentTests) ... ok
+test_writes_closed_handles_and_aliases (test_file_environment.FileEnvironmentTests) ... ok
 test_bounded_list_repetition (test_integer_lists.IntegerListTests) ... ok
 test_comprehension_and_inference (test_integer_lists.IntegerListTests) ... ok
 test_generator_decisive_prefix_covers_long_inputs (test_integer_lists.IntegerListTests) ... ok
@@ -87,6 +92,49 @@ test_total_builtin_in_header_preserves_bounded_semantics (test_loops.LoopSummary
 test_unbounded_for_translation (test_loops.LoopSummaryTests) ... ok
 test_unbounded_while_translation (test_loops.LoopSummaryTests) ... ok
 test_uninitialized_range_target_is_preserved (test_loops.LoopSummaryTests) ... ok
+test_bitwise_abstract_model_covers_unbounded_integers (test_pyex_extensions.PyExExtensionTests) ... ok
+test_boolean_numeric_coercion (test_pyex_extensions.PyExExtensionTests) ... ok
+test_builtin_shadow_local_and_helper_shapes (test_pyex_extensions.PyExExtensionTests) ... ok
+test_constant_masks_are_unbounded (test_pyex_extensions.PyExExtensionTests) ... ok
+test_dictionary_witness_preserves_finite_map_constraints (test_pyex_extensions.PyExExtensionTests) ... ok
+test_fresh_dictionary_updates_preserve_keys_and_reject_aliases (test_pyex_extensions.PyExExtensionTests) ... ok
+test_globals_lookup_membership_and_replay (test_pyex_extensions.PyExExtensionTests) ... ok
+test_hash_and_platform_constant (test_pyex_extensions.PyExExtensionTests) ... ok
+test_invalidated_or_mutating_globals_are_rejected (test_pyex_extensions.PyExExtensionTests) ... ok
+test_local_helper_snapshot_and_adaptive_replay (test_pyex_extensions.PyExExtensionTests) ... ok
+test_metadata_decorators_and_simple_length_objects (test_pyex_extensions.PyExExtensionTests) ... ok
+test_print_is_explicitly_outside_return_observation (test_pyex_extensions.PyExExtensionTests) ... ok
+test_read_only_dictionary_inputs_and_missing_keys (test_pyex_extensions.PyExExtensionTests) ... ok
+test_restricted_float_conversion_and_coverage (test_pyex_extensions.PyExExtensionTests) ... ok
+test_signed_bitwise_against_cpython (test_pyex_extensions.PyExExtensionTests) ... ok
+test_signed_shifts_and_negative_count (test_pyex_extensions.PyExExtensionTests) ... ok
+test_specialized_summaries_preserve_call_context (test_pyex_extensions.PyExExtensionTests) ... ok
+test_xor_cancellation_is_exact_for_unbounded_integers (test_pyex_extensions.PyExExtensionTests) ... ok
+test_actual_bitwise_programs_against_restructured_programs (test_remaining_five.RemainingFiveTests) ... ok
+test_actual_fp_against_independent_piecewise_specification (test_remaining_five.RemainingFiveTests) ... ok
+test_float_rounding_and_overflow_boundaries (test_remaining_five.RemainingFiveTests) ... ok
+test_gcd_does_not_hide_real_recursion_errors (test_remaining_five.RemainingFiveTests) ... ok
+test_gcd_summary_matches_cpython_and_independent_math (test_remaining_five.RemainingFiveTests) ... ok
+test_integer_helper_annotation_does_not_cast_bool (test_remaining_five.RemainingFiveTests) ... ok
+test_kernel_certificates_and_mutation_rejection (test_remaining_five.RemainingFiveTests) ... ok
+test_refinement_keeps_candidate_inputs_stable (test_remaining_five.RemainingFiveTests) ... ok
+test_refinement_unknown_and_infeasible_bitwise_domain (test_remaining_five.RemainingFiveTests) ... ok
+test_unbounded_bitwise_commutativity_and_ground_refinement (test_remaining_five.RemainingFiveTests) ... ok
+test_bool_list_elements_are_not_silently_integerized (test_review_soundness.ReviewSoundnessTests) ... ok
+test_bounded_comprehensions_and_frame_restoration (test_review_soundness.ReviewSoundnessTests) ... ok
+test_cache_does_not_reuse_plain_context_summary_inside_generator (test_review_soundness.ReviewSoundnessTests) ... ok
+test_constraint_is_evaluated_in_original_version_environment (test_review_soundness.ReviewSoundnessTests) ... ok
+test_counterexample_must_satisfy_original_constraint (test_review_soundness.ReviewSoundnessTests) ... ok
+test_implicit_ascii_and_list_domains_are_checked (test_review_soundness.ReviewSoundnessTests) ... ok
+test_min_max_keep_bool_result_type (test_review_soundness.ReviewSoundnessTests) ... ok
+test_mixed_min_max_and_bool_sum_seed_are_rejected (test_review_soundness.ReviewSoundnessTests) ... ok
+test_module_namespace_rebinding_is_rejected (test_review_soundness.ReviewSoundnessTests) ... ok
+test_nested_replay_type_mismatch_is_rejected (test_review_soundness.ReviewSoundnessTests) ... ok
+test_nested_type_differences_export_as_working_tests (test_review_soundness.ReviewSoundnessTests) ... ok
+test_old_false_equivalence_is_reproduced_and_blocked (test_review_soundness.ReviewSoundnessTests) ... ok
+test_real_cpython_resource_behavior_differs (test_review_soundness.ReviewSoundnessTests) ... ok
+test_replay_rejects_a_symbolic_false_difference (test_review_soundness.ReviewSoundnessTests) ... ok
+test_unsupported_nested_objects_fail_closed (test_review_soundness.ReviewSoundnessTests) ... ok
 test_assignment (test_semdiff.ComparisonTests) ... ok
 test_boolean (test_semdiff.ComparisonTests) ... ok
 test_boundary (test_semdiff.ComparisonTests) ... ok
@@ -115,6 +163,6 @@ test_string_repetition (test_strings_recursion.StringRecursionTests) ... ok
 test_summary_cache_respects_remaining_call_depth (test_strings_recursion.StringRecursionTests) ... ok
 
 ----------------------------------------------------------------------
-Ran 115 tests in 20.696s
+Ran 163 tests in 36.962s
 
 OK

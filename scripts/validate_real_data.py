@@ -15,6 +15,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 from analyzer import compare
+from analyzer.replay import value_schema
 
 DATA = ROOT / 'benchmarks' / 'real'
 UPSTREAM = ROOT / 'benchmarks' / 'upstream'
@@ -59,7 +60,7 @@ def function(source, name):
 def observed(fn, values):
     try:
         result = fn(*values)
-        return {'type': type(result).__name__, 'value': result}
+        return {'type': type(result).__name__, 'value': result, 'value_schema': value_schema(result)}
     except (ValueError, TypeError, AssertionError, RuntimeError, ZeroDivisionError) as error:
         return {'type': 'exception', 'value': type(error).__name__}
 

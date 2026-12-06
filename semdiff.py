@@ -10,7 +10,8 @@ def main():
     parser.add_argument('old')
     parser.add_argument('new')
     parser.add_argument('--function', required=True)
-    parser.add_argument('--type', action='append', default=[], metavar='NAME=TYPE', help='Explicit int/bool/str/list[int] input domain')
+    parser.add_argument('--type', action='append', default=[], metavar='NAME=TYPE', help='Explicit int/bool/str/list[int]/dict[int,int] input domain')
+    parser.add_argument('--files-json', help='Explicit initial ASCII file environment, e.g. {"tmp.txt":null}')
     parser.add_argument('--assume', default='True', help='Boolean input constraint using parameter names')
     parser.add_argument('--timeout', type=int, default=5000, help='Milliseconds per SMT check')
     parser.add_argument('--auto-budget', action='store_true', help='Retry with increasing bounds in isolated workers')
@@ -33,11 +34,15 @@ def main():
     args = parser.parse_args()
     if args.timeout <= 0 or args.loop_bound < 0 or args.max_states <= 0 or args.max_pairs <= 0:
         parser.error('Timeout and budgets must be positive, loop bound must be nonnegative')
+    try:
+        files = json.loads(args.files_json) if args.files_json is not None else None
+    except json.JSONDecodeError as error:
+        parser.error('Invalid --files-json: ' + str(error))
     parameter_types = {}
     for item in args.type:
         name, separator, kind = item.partition('=')
-        if not separator or not name.isidentifier() or kind not in ('int', 'bool', 'str', 'list[int]') or name in parameter_types:
-            parser.error('--type requires unique NAME=int, NAME=bool, NAME=str or NAME=list[int] entries')
+        if not separator or not name.isidentifier() or kind not in ('int', 'bool', 'str', 'list[int]', 'dict[int,int]') or name in parameter_types:
+            parser.error('--type requires unique NAME=int, NAME=bool, NAME=str, NAME=list[int] or NAME=dict[int,int] entries')
         parameter_types[name] = kind
     result = compare(args.old, args.new, args.function, args.assume, args.timeout,
                      loop_bound=args.loop_bound, max_states=args.max_states, max_pairs=args.max_pairs,
@@ -45,7 +50,7 @@ def main():
                      export=args.export_test, accelerate=not args.no_accelerate, parameter_types=parameter_types, call_bound=args.call_bound, sequence_bound=args.sequence_bound, adaptive=args.auto_budget, total_timeout=args.total_timeout,
                      max_attempts=args.max_attempts, max_call_bound=args.max_call_bound,
                      max_loop_bound=args.max_loop_bound, max_sequence_bound=args.max_sequence_bound,
-                     max_query_timeout=args.max_query_timeout)
+                     max_query_timeout=args.max_query_timeout, files=files)
     print(json.dumps(result, ensure_ascii=False, indent=2))
     return {'equivalent': 0, 'different': 1}.get(result['status'], 2)
 

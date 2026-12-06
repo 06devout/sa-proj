@@ -1,10 +1,14 @@
 """Infer explicit scalar or read-only integer-list domains from source uses."""
 import ast
 
-SUPPORTED_TYPES = {'int', 'bool', 'str', 'list[int]'}
+SUPPORTED_TYPES = {'int', 'bool', 'str', 'list[int]', 'dict[int,int]'}
 
 
 def annotation_kind(annotation):
+    if (isinstance(annotation, ast.Subscript) and isinstance(annotation.value, ast.Name)
+            and annotation.value.id in ('dict', 'Dict') and isinstance(annotation.slice, ast.Tuple)
+            and len(annotation.slice.elts) == 2 and all(isinstance(n, ast.Name) and n.id == 'int' for n in annotation.slice.elts)):
+        return 'dict[int,int]'
     if isinstance(annotation, ast.Name) and annotation.id in ('list', 'List'):
         return 'list[int]'
     if isinstance(annotation, ast.Name) and annotation.id in ('int', 'bool', 'str'):

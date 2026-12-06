@@ -1,5 +1,7 @@
 {
   "status": "different",
+  "observation": "return type/value or exception class; stdout and final file contents are not compared",
+  "file_environment": null,
   "inputs": {
     "subtotal": 10000,
     "discount": 2000
@@ -8,12 +10,14 @@
     "kind": "return",
     "value": true,
     "type": "bool",
+    "value_schema": "bool",
     "line": 2
   },
   "new": {
     "kind": "return",
     "value": false,
     "type": "bool",
+    "value_schema": "bool",
     "line": 4
   },
   "replay": {
@@ -22,6 +26,9 @@
       "kind": "return",
       "value": true,
       "type": "bool",
+      "value_schema": "bool",
+      "constraint_verified": true,
+      "input_domain_verified": true,
       "trace": [
         2
       ]
@@ -30,6 +37,9 @@
       "kind": "return",
       "value": false,
       "type": "bool",
+      "value_schema": "bool",
+      "constraint_verified": true,
+      "input_domain_verified": true,
       "trace": [
         2,
         4
@@ -75,10 +85,14 @@
         "sequence_elements": 0
       }
     ],
+    "kernel_proofs": [
+      [],
+      []
+    ],
     "loop_proofs": [
       [],
       []
     ],
-    "elapsed_seconds": 0.084984
+    "elapsed_seconds": 0.120513
   }
 }

@@ -304,7 +304,7 @@ def f(x: int, y: int):
         self.assertEqual(self.pair(source)['status'], 'incomplete')
 
     def test_constraint_operators_are_validated(self):
-        for constraint in ('~x == 0', 'x is 1', 'x << 1 == 2'):
+        for constraint in ('x is 1', 'x @ 1 == 2'):
             with self.subTest(constraint=constraint):
                 result = self.pair('def f(x: int):\n return x', assume=constraint)
                 self.assertEqual(result['status'], 'unsupported', result)

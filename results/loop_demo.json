@@ -1,6 +1,8 @@
 {
   "inductive": {
     "status": "equivalent",
+    "observation": "return type/value or exception class; stdout and final file contents are not compared",
+    "file_environment": null,
     "scope": "all inputs satisfying the constraint",
     "paths": [
       1,
@@ -38,6 +40,10 @@
           "call_cutoffs": 0,
           "sequence_elements": 0
         }
+      ],
+      "kernel_proofs": [
+        [],
+        []
       ],
       "loop_proofs": [
         [
@@ -98,11 +104,13 @@
           }
         ]
       ],
-      "elapsed_seconds": 0.01161
+      "elapsed_seconds": 0.012802
     }
   },
   "bounded_only": {
     "status": "incomplete",
+    "observation": "return type/value or exception class; stdout and final file contents are not compared",
+    "file_environment": null,
     "reason": "Execution coverage remains incomplete under the configured bounds",
     "loop_bound": 0,
     "call_bound": 8,
@@ -147,11 +155,15 @@
           "sequence_elements": 0
         }
       ],
+      "kernel_proofs": [
+        [],
+        []
+      ],
       "loop_proofs": [
         [],
         []
       ],
-      "elapsed_seconds": 0.003769
+      "elapsed_seconds": 0.004482
     }
   }
 }

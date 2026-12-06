@@ -12,6 +12,8 @@
       "expected": "different",
       "symbolic": {
         "status": "different",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
         "inputs": {
           "year": 100
         },
@@ -19,12 +21,14 @@
           "kind": "return",
           "value": false,
           "type": "bool",
+          "value_schema": "bool",
           "line": 3
         },
         "new": {
           "kind": "return",
           "value": true,
           "type": "bool",
+          "value_schema": "bool",
           "line": 3
         },
         "replay": {
@@ -33,6 +37,9 @@
             "kind": "return",
             "value": false,
             "type": "bool",
+            "value_schema": "bool",
+            "constraint_verified": true,
+            "input_domain_verified": true,
             "trace": [
               3
             ]
@@ -41,6 +48,9 @@
             "kind": "return",
             "value": true,
             "type": "bool",
+            "value_schema": "bool",
+            "constraint_verified": true,
+            "input_domain_verified": true,
             "trace": [
               3
             ]
@@ -84,28 +94,32 @@
               "sequence_elements": 0
             }
           ],
+          "kernel_proofs": [
+            [],
+            []
+          ],
           "loop_proofs": [
             [],
             []
           ],
-          "elapsed_seconds": 0.084996
+          "elapsed_seconds": 0.139199
         }
       },
       "random": [
         {
           "found": true,
           "samples": 196,
-          "seconds": 0.00019145799999975566
+          "seconds": 0.00020816600000017615
         },
         {
           "found": true,
           "samples": 70,
-          "seconds": 6.495799999939322e-05
+          "seconds": 6.929099999553046e-05
         },
         {
           "found": true,
           "samples": 108,
-          "seconds": 9.750000000252612e-05
+          "seconds": 0.0001057910000028528
         }
       ]
     },
@@ -115,6 +129,8 @@
       "expected": "equivalent",
       "symbolic": {
         "status": "equivalent",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
         "scope": "all inputs satisfying the constraint",
         "paths": [
           1,
@@ -153,28 +169,32 @@
               "sequence_elements": 0
             }
           ],
+          "kernel_proofs": [
+            [],
+            []
+          ],
           "loop_proofs": [
             [],
             []
           ],
-          "elapsed_seconds": 0.005829
+          "elapsed_seconds": 0.008949
         }
       },
       "random": [
         {
           "found": false,
-          "samples": 6003,
-          "seconds": 0.005829874999999873
+          "samples": 9466,
+          "seconds": 0.008949499999999944
         },
         {
           "found": false,
-          "samples": 5965,
-          "seconds": 0.005829959000003271
+          "samples": 9415,
+          "seconds": 0.008949208000004205
         },
         {
           "found": false,
-          "samples": 6001,
-          "seconds": 0.005829999999999558
+          "samples": 9614,
+          "seconds": 0.00894916699999726
         }
       ]
     },
@@ -184,28 +204,35 @@
       "expected": "different",
       "symbolic": {
         "status": "different",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
         "inputs": {
-          "y1": 3200,
-          "y2": 3200
+          "y1": 1,
+          "y2": 400
         },
         "old": {
           "kind": "return",
-          "value": 0,
+          "value": 96,
           "type": "int",
+          "value_schema": "int",
           "line": 6
         },
         "new": {
           "kind": "return",
-          "value": 1,
+          "value": 97,
           "type": "int",
+          "value_schema": "int",
           "line": 6
         },
         "replay": {
           "verified": true,
           "old": {
             "kind": "return",
-            "value": 0,
+            "value": 96,
             "type": "int",
+            "value_schema": "int",
+            "constraint_verified": true,
+            "input_domain_verified": true,
             "trace": [
               4,
               5,
@@ -214,8 +241,11 @@
           },
           "new": {
             "kind": "return",
-            "value": 1,
+            "value": 97,
             "type": "int",
+            "value_schema": "int",
+            "constraint_verified": true,
+            "input_domain_verified": true,
             "trace": [
               4,
               5,
@@ -262,28 +292,32 @@
               "sequence_elements": 0
             }
           ],
+          "kernel_proofs": [
+            [],
+            []
+          ],
           "loop_proofs": [
             [],
             []
           ],
-          "elapsed_seconds": 0.114712
+          "elapsed_seconds": 0.13301
         }
       },
       "random": [
         {
           "found": true,
           "samples": 3,
-          "seconds": 2.2208999997275214e-05
+          "seconds": 2.633400000462416e-05
         },
         {
           "found": true,
           "samples": 2,
-          "seconds": 7.207999999536696e-06
+          "seconds": 6.4159999979551685e-06
         },
         {
           "found": true,
           "samples": 7,
-          "seconds": 2.537499999988313e-05
+          "seconds": 2.8624999998783096e-05
         }
       ]
     },
@@ -293,6 +327,8 @@
       "expected": "equivalent",
       "symbolic": {
         "status": "equivalent",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
         "scope": "all inputs satisfying the constraint",
         "paths": [
           1,
@@ -332,28 +368,32 @@
               "sequence_elements": 0
             }
           ],
+          "kernel_proofs": [
+            [],
+            []
+          ],
           "loop_proofs": [
             [],
             []
           ],
-          "elapsed_seconds": 0.004398
+          "elapsed_seconds": 0.005753
         }
       },
       "random": [
         {
           "found": false,
-          "samples": 1694,
-          "seconds": 0.004399041999999298
+          "samples": 2221,
+          "seconds": 0.005753583000000617
         },
         {
           "found": false,
-          "samples": 1767,
-          "seconds": 0.004398791999999929
+          "samples": 2333,
+          "seconds": 0.005753458000000933
         },
         {
           "found": false,
-          "samples": 1799,
-          "seconds": 0.00439908300000269
+          "samples": 2325,
+          "seconds": 0.005753167000001724
         }
       ]
     },
@@ -363,6 +403,8 @@
       "expected": "different",
       "symbolic": {
         "status": "different",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
         "inputs": {
           "year": 101
         },
@@ -370,12 +412,14 @@
           "kind": "return",
           "value": 36524,
           "type": "int",
+          "value_schema": "int",
           "line": 4
         },
         "new": {
           "kind": "return",
           "value": 36526,
           "type": "int",
+          "value_schema": "int",
           "line": 4
         },
         "replay": {
@@ -384,6 +428,9 @@
             "kind": "return",
             "value": 36524,
             "type": "int",
+            "value_schema": "int",
+            "constraint_verified": true,
+            "input_domain_verified": true,
             "trace": [
               3,
               4
@@ -393,6 +440,9 @@
             "kind": "return",
             "value": 36526,
             "type": "int",
+            "value_schema": "int",
+            "constraint_verified": true,
+            "input_domain_verified": true,
             "trace": [
               3,
               4
@@ -437,28 +487,32 @@
               "sequence_elements": 0
             }
           ],
+          "kernel_proofs": [
+            [],
+            []
+          ],
           "loop_proofs": [
             [],
             []
           ],
-          "elapsed_seconds": 0.084478
+          "elapsed_seconds": 0.122847
         }
       },
       "random": [
         {
           "found": true,
           "samples": 1,
-          "seconds": 1.2167000001284123e-05
+          "seconds": 1.2707999999861386e-05
         },
         {
           "found": true,
           "samples": 1,
-          "seconds": 2.9999999995311555e-06
+          "seconds": 5.250000000955879e-06
         },
         {
           "found": true,
           "samples": 1,
-          "seconds": 2.375000001109129e-06
+          "seconds": 2.5410000006331757e-06
         }
       ]
     },
@@ -468,6 +522,8 @@
       "expected": "equivalent",
       "symbolic": {
         "status": "equivalent",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
         "scope": "all inputs satisfying the constraint",
         "paths": [
           1,
@@ -506,28 +562,32 @@
               "sequence_elements": 0
             }
           ],
+          "kernel_proofs": [
+            [],
+            []
+          ],
           "loop_proofs": [
             [],
             []
           ],
-          "elapsed_seconds": 0.004989
+          "elapsed_seconds": 0.006094
         }
       },
       "random": [
         {
           "found": false,
-          "samples": 4531,
-          "seconds": 0.0049894590000008066
+          "samples": 5795,
+          "seconds": 0.0060942089999969085
         },
         {
           "found": false,
-          "samples": 4869,
-          "seconds": 0.004989249999997725
+          "samples": 5974,
+          "seconds": 0.00609487499999517
         },
         {
           "found": false,
-          "samples": 4811,
-          "seconds": 0.004989457999997171
+          "samples": 5776,
+          "seconds": 0.006094582999999432
         }
       ]
     },
@@ -537,6 +597,8 @@
       "expected": "different",
       "symbolic": {
         "status": "different",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
         "inputs": {
           "x": 0,
           "y": 0
@@ -545,12 +607,14 @@
           "kind": "return",
           "value": 0,
           "type": "int",
+          "value_schema": "int",
           "line": 2
         },
         "new": {
           "kind": "return",
           "value": 1,
           "type": "int",
+          "value_schema": "int",
           "line": 2
         },
         "replay": {
@@ -559,6 +623,9 @@
             "kind": "return",
             "value": 0,
             "type": "int",
+            "value_schema": "int",
+            "constraint_verified": true,
+            "input_domain_verified": true,
             "trace": [
               2
             ]
@@ -567,6 +634,9 @@
             "kind": "return",
             "value": 1,
             "type": "int",
+            "value_schema": "int",
+            "constraint_verified": true,
+            "input_domain_verified": true,
             "trace": [
               2
             ]
@@ -611,28 +681,32 @@
               "sequence_elements": 0
             }
           ],
+          "kernel_proofs": [
+            [],
+            []
+          ],
           "loop_proofs": [
             [],
             []
           ],
-          "elapsed_seconds": 0.082619
+          "elapsed_seconds": 0.120294
         }
       },
       "random": [
         {
           "found": false,
-          "samples": 64588,
-          "seconds": 0.08261979199999914
+          "samples": 94854,
+          "seconds": 0.12029416699999729
         },
         {
           "found": false,
-          "samples": 63705,
-          "seconds": 0.08261983299999898
+          "samples": 95144,
+          "seconds": 0.12029470800000297
         },
         {
           "found": false,
-          "samples": 64304,
-          "seconds": 0.08261979100000261
+          "samples": 94230,
+          "seconds": 0.12029449999999997
         }
       ]
     },
@@ -642,6 +716,8 @@
       "expected": "equivalent",
       "symbolic": {
         "status": "equivalent",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
         "scope": "all inputs satisfying the constraint",
         "paths": [
           1,
@@ -681,28 +757,32 @@
               "sequence_elements": 0
             }
           ],
+          "kernel_proofs": [
+            [],
+            []
+          ],
           "loop_proofs": [
             [],
             []
           ],
-          "elapsed_seconds": 0.002962
+          "elapsed_seconds": 0.0044
         }
       },
       "random": [
         {
           "found": false,
-          "samples": 2498,
-          "seconds": 0.0029629590000013195
+          "samples": 3564,
+          "seconds": 0.004400624999995273
         },
         {
           "found": false,
-          "samples": 2374,
-          "seconds": 0.002962499999998869
+          "samples": 3593,
+          "seconds": 0.004400124999996535
         },
         {
           "found": false,
-          "samples": 2478,
-          "seconds": 0.002963000000001159
+          "samples": 3613,
+          "seconds": 0.004400125000003641
         }
       ]
     },
@@ -712,6 +792,8 @@
       "expected": "different",
       "symbolic": {
         "status": "different",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
         "inputs": {
           "x": 123456789
         },
@@ -719,12 +801,14 @@
           "kind": "return",
           "value": true,
           "type": "bool",
+          "value_schema": "bool",
           "line": 2
         },
         "new": {
           "kind": "return",
           "value": false,
           "type": "bool",
+          "value_schema": "bool",
           "line": 2
         },
         "replay": {
@@ -733,6 +817,9 @@
             "kind": "return",
             "value": true,
             "type": "bool",
+            "value_schema": "bool",
+            "constraint_verified": true,
+            "input_domain_verified": true,
             "trace": [
               2
             ]
@@ -741,6 +828,9 @@
             "kind": "return",
             "value": false,
             "type": "bool",
+            "value_schema": "bool",
+            "constraint_verified": true,
+            "input_domain_verified": true,
             "trace": [
               2
             ]
@@ -784,28 +874,32 @@
               "sequence_elements": 0
             }
           ],
+          "kernel_proofs": [
+            [],
+            []
+          ],
           "loop_proofs": [
             [],
             []
           ],
-          "elapsed_seconds": 0.084217
+          "elapsed_seconds": 0.122623
         }
       },
       "random": [
         {
           "found": false,
-          "samples": 95544,
-          "seconds": 0.084217332999998
+          "samples": 134453,
+          "seconds": 0.12262337500000342
         },
         {
           "found": false,
-          "samples": 96235,
-          "seconds": 0.08421758400000101
+          "samples": 133096,
+          "seconds": 0.12262391699999853
         },
         {
           "found": false,
-          "samples": 95668,
-          "seconds": 0.08421720799999832
+          "samples": 137475,
+          "seconds": 0.12262312499999695
         }
       ]
     },
@@ -815,6 +909,8 @@
       "expected": "different",
       "symbolic": {
         "status": "different",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
         "inputs": {
           "subtotal": 10000,
           "discount": 2000
@@ -823,12 +919,14 @@
           "kind": "return",
           "value": true,
           "type": "bool",
+          "value_schema": "bool",
           "line": 2
         },
         "new": {
           "kind": "return",
           "value": false,
           "type": "bool",
+          "value_schema": "bool",
           "line": 2
         },
         "replay": {
@@ -837,6 +935,9 @@
             "kind": "return",
             "value": true,
             "type": "bool",
+            "value_schema": "bool",
+            "constraint_verified": true,
+            "input_domain_verified": true,
             "trace": [
               2
             ]
@@ -845,6 +946,9 @@
             "kind": "return",
             "value": false,
             "type": "bool",
+            "value_schema": "bool",
+            "constraint_verified": true,
+            "input_domain_verified": true,
             "trace": [
               2
             ]
@@ -889,28 +993,32 @@
               "sequence_elements": 0
             }
           ],
+          "kernel_proofs": [
+            [],
+            []
+          ],
           "loop_proofs": [
             [],
             []
           ],
-          "elapsed_seconds": 0.083289
+          "elapsed_seconds": 0.121031
         }
       },
       "random": [
         {
           "found": false,
-          "samples": 38953,
-          "seconds": 0.08328924999999998
+          "samples": 56258,
+          "seconds": 0.12103145799999737
         },
         {
           "found": false,
-          "samples": 38779,
-          "seconds": 0.08328945800000298
+          "samples": 56160,
+          "seconds": 0.12103141700000464
         },
         {
           "found": false,
-          "samples": 38603,
-          "seconds": 0.0832892919999999
+          "samples": 55713,
+          "seconds": 0.12103145800000448
         }
       ]
     },
@@ -920,6 +1028,8 @@
       "expected": "different",
       "symbolic": {
         "status": "different",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
         "inputs": {
           "x": 100
         },
@@ -927,12 +1037,14 @@
           "kind": "return",
           "value": 1,
           "type": "int",
+          "value_schema": "int",
           "line": 3
         },
         "new": {
           "kind": "return",
           "value": 2,
           "type": "int",
+          "value_schema": "int",
           "line": 3
         },
         "replay": {
@@ -941,6 +1053,9 @@
             "kind": "return",
             "value": 1,
             "type": "int",
+            "value_schema": "int",
+            "constraint_verified": true,
+            "input_domain_verified": true,
             "trace": [
               2,
               3
@@ -950,6 +1065,9 @@
             "kind": "return",
             "value": 2,
             "type": "int",
+            "value_schema": "int",
+            "constraint_verified": true,
+            "input_domain_verified": true,
             "trace": [
               2,
               3
@@ -994,28 +1112,32 @@
               "sequence_elements": 0
             }
           ],
+          "kernel_proofs": [
+            [],
+            []
+          ],
           "loop_proofs": [
             [],
             []
           ],
-          "elapsed_seconds": 0.087835
+          "elapsed_seconds": 0.120721
         }
       },
       "random": [
         {
           "found": true,
           "samples": 1,
-          "seconds": 1.3917000000418511e-05
+          "seconds": 1.295900000286565e-05
         },
         {
           "found": true,
           "samples": 2,
-          "seconds": 4.3750000031650416e-06
+          "seconds": 6.082999995271621e-06
         },
         {
           "found": true,
           "samples": 1,
-          "seconds": 2.4170000010315107e-06
+          "seconds": 3.042000003006251e-06
         }
       ]
     },
@@ -1025,6 +1147,8 @@
       "expected": "different",
       "symbolic": {
         "status": "different",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
         "inputs": {
           "x": -1
         },
@@ -1032,12 +1156,14 @@
           "kind": "exception",
           "value": "AssertionError",
           "type": "exception",
+          "value_schema": "exception",
           "line": 2
         },
         "new": {
           "kind": "exception",
           "value": "ValueError",
           "type": "exception",
+          "value_schema": "exception",
           "line": 3
         },
         "replay": {
@@ -1046,6 +1172,9 @@
             "kind": "exception",
             "value": "AssertionError",
             "type": "exception",
+            "value_schema": "exception",
+            "constraint_verified": true,
+            "input_domain_verified": true,
             "trace": [
               2
             ]
@@ -1054,6 +1183,9 @@
             "kind": "exception",
             "value": "ValueError",
             "type": "exception",
+            "value_schema": "exception",
+            "constraint_verified": true,
+            "input_domain_verified": true,
             "trace": [
               2,
               3
@@ -1098,28 +1230,32 @@
               "sequence_elements": 0
             }
           ],
+          "kernel_proofs": [
+            [],
+            []
+          ],
           "loop_proofs": [
             [],
             []
           ],
-          "elapsed_seconds": 0.083678
+          "elapsed_seconds": 0.119396
         }
       },
       "random": [
         {
           "found": true,
           "samples": 3,
-          "seconds": 1.604200000215883e-05
+          "seconds": 1.5916000002391684e-05
         },
         {
           "found": true,
           "samples": 1,
-          "seconds": 2.87499999984675e-06
+          "seconds": 3.042000003006251e-06
         },
         {
           "found": true,
           "samples": 3,
-          "seconds": 4.540999999136375e-06
+          "seconds": 5.999999999062311e-06
         }
       ]
     },
@@ -1129,6 +1265,8 @@
       "expected": "equivalent",
       "symbolic": {
         "status": "equivalent",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
         "scope": "all inputs satisfying the constraint",
         "paths": [
           1,
@@ -1167,28 +1305,32 @@
               "sequence_elements": 0
             }
           ],
+          "kernel_proofs": [
+            [],
+            []
+          ],
           "loop_proofs": [
             [],
             []
           ],
-          "elapsed_seconds": 0.002659
+          "elapsed_seconds": 0.004352
         }
       },
       "random": [
         {
           "found": false,
-          "samples": 2695,
-          "seconds": 0.002659582999999799
+          "samples": 4374,
+          "seconds": 0.004352916999998513
         },
         {
           "found": false,
-          "samples": 2656,
-          "seconds": 0.0026595409999998765
+          "samples": 4404,
+          "seconds": 0.004352666999999144
         },
         {
           "found": false,
-          "samples": 2680,
-          "seconds": 0.002659957999998852
+          "samples": 4201,
+          "seconds": 0.0043534169999972505
         }
       ]
     },
@@ -1198,19 +1340,23 @@
       "expected": "different",
       "symbolic": {
         "status": "different",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
         "inputs": {
-          "x": 3
+          "x": 1
         },
         "old": {
           "kind": "return",
           "value": 0,
           "type": "int",
+          "value_schema": "int",
           "line": 2
         },
         "new": {
           "kind": "return",
           "value": 1,
           "type": "int",
+          "value_schema": "int",
           "line": 2
         },
         "replay": {
@@ -1219,6 +1365,9 @@
             "kind": "return",
             "value": 0,
             "type": "int",
+            "value_schema": "int",
+            "constraint_verified": true,
+            "input_domain_verified": true,
             "trace": [
               2
             ]
@@ -1227,6 +1376,9 @@
             "kind": "return",
             "value": 1,
             "type": "int",
+            "value_schema": "int",
+            "constraint_verified": true,
+            "input_domain_verified": true,
             "trace": [
               2
             ]
@@ -1270,28 +1422,32 @@
               "sequence_elements": 0
             }
           ],
+          "kernel_proofs": [
+            [],
+            []
+          ],
           "loop_proofs": [
             [],
             []
           ],
-          "elapsed_seconds": 0.082469
+          "elapsed_seconds": 0.120404
         }
       },
       "random": [
         {
           "found": true,
           "samples": 1,
-          "seconds": 9.750000000252612e-06
+          "seconds": 1.5292000000499684e-05
         },
         {
           "found": true,
           "samples": 1,
-          "seconds": 2.666000000317581e-06
+          "seconds": 2.6250000004779395e-06
         },
         {
           "found": true,
           "samples": 2,
-          "seconds": 3.417000002059467e-06
+          "seconds": 4.709000002378616e-06
         }
       ]
     },
@@ -1301,6 +1457,8 @@
       "expected": "equivalent",
       "symbolic": {
         "status": "equivalent",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
         "scope": "all inputs satisfying the constraint",
         "paths": [
           2,
@@ -1339,6 +1497,10 @@
               "sequence_elements": 0
             }
           ],
+          "kernel_proofs": [
+            [],
+            []
+          ],
           "loop_proofs": [
             [
               {
@@ -1349,7 +1511,7 @@
                 "step": 1,
                 "iterations": "If(n <= 0, 0, n)",
                 "invariant": {
-                  "total": "3*iteration!2513"
+                  "total": "3*iteration!2817"
                 },
                 "obligations": {
                   "initialization": "proved",
@@ -1360,34 +1522,34 @@
                 },
                 "ranking_function": "iterations - iteration",
                 "smt2": {
-                  "initialization": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and (and (<= 0 n) (>= 12 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x2435 (and (= 0 0))))\n(not $x2435)))\n(check-sat)\n",
-                  "preservation": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2513 () Int)\n(assert\n (and (and (and (<= 0 n) (>= 12 n)) (not or))))\n(assert\n true)\n(assert\n (let ((?x960 (* 3 iteration!2513)))\n(let ((?x2352 (+ 3 ?x960)))\n(let ((?x919 (+ ?x960 3)))\n(let (($x1128 (and (= ?x919 ?x2352))))\n(let (($x594 (>= iteration!2513 0)))\n(let (($x997 (and $x594 (< iteration!2513 (ite (<= n 0) 0 n)))))\n(let (($x996 (=> $x997 $x1128)))\n(not $x996)))))))))\n(check-sat)\n",
-                  "guard_before_exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2513 () Int)\n(assert\n (and (and (and (<= 0 n) (>= 12 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x594 (>= iteration!2513 0)))\n(let (($x997 (and $x594 (< iteration!2513 (ite (<= n 0) 0 n)))))\n(let (($x1560 (=> $x997 (< (+ 0 (* iteration!2513 1)) n))))\n(not $x1560)))))\n(check-sat)\n",
-                  "exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and (and (<= 0 n) (>= 12 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x400 (not (< (+ 0 (* (ite (<= n 0) 0 n) 1)) n))))\n(not $x400)))\n(check-sat)\n",
-                  "termination": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and (and (<= 0 n) (>= 12 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x1602 (<= n 0)))\n(let ((?x1025 (ite $x1602 0 n)))\n(let (($x818 (>= ?x1025 0)))\n(not $x818)))))\n(check-sat)\n"
+                  "initialization": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and (and (<= 0 n) (>= 12 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x530 (and (= 0 0))))\n(not $x530)))\n(check-sat)\n",
+                  "preservation": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2817 () Int)\n(assert\n (and (and (and (<= 0 n) (>= 12 n)) (not or))))\n(assert\n true)\n(assert\n (let ((?x52206 (* 3 iteration!2817)))\n(let ((?x1352 (+ 3 ?x52206)))\n(let ((?x50312 (+ ?x52206 3)))\n(let (($x54870 (and (= ?x50312 ?x1352))))\n(let (($x399 (>= iteration!2817 0)))\n(let (($x54305 (and $x399 (< iteration!2817 (ite (<= n 0) 0 n)))))\n(let (($x356 (=> $x54305 $x54870)))\n(not $x356)))))))))\n(check-sat)\n",
+                  "guard_before_exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2817 () Int)\n(assert\n (and (and (and (<= 0 n) (>= 12 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x399 (>= iteration!2817 0)))\n(let (($x54305 (and $x399 (< iteration!2817 (ite (<= n 0) 0 n)))))\n(let (($x53731 (=> $x54305 (< (+ 0 (* iteration!2817 1)) n))))\n(not $x53731)))))\n(check-sat)\n",
+                  "exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and (and (<= 0 n) (>= 12 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x53728 (not (< (+ 0 (* (ite (<= n 0) 0 n) 1)) n))))\n(not $x53728)))\n(check-sat)\n",
+                  "termination": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and (and (<= 0 n) (>= 12 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x47729 (<= n 0)))\n(let ((?x710 (ite $x47729 0 n)))\n(let (($x50282 (>= ?x710 0)))\n(not $x50282)))))\n(check-sat)\n"
                 }
               }
             ],
             []
           ],
-          "elapsed_seconds": 0.006102
+          "elapsed_seconds": 0.007713
         }
       },
       "random": [
         {
           "found": false,
-          "samples": 6223,
-          "seconds": 0.0061024580000008655
+          "samples": 7497,
+          "seconds": 0.007713875000000314
         },
         {
           "found": false,
-          "samples": 6085,
-          "seconds": 0.006102291999997789
+          "samples": 7285,
+          "seconds": 0.007713583000004576
         },
         {
           "found": false,
-          "samples": 5817,
-          "seconds": 0.006102084000001895
+          "samples": 7655,
+          "seconds": 0.007713334000001737
         }
       ]
     },
@@ -1397,6 +1559,8 @@
       "expected": "different",
       "symbolic": {
         "status": "different",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
         "inputs": {
           "n": 1
         },
@@ -1404,12 +1568,14 @@
           "kind": "return",
           "value": 3,
           "type": "int",
+          "value_schema": "int",
           "line": 5
         },
         "new": {
           "kind": "return",
           "value": 4,
           "type": "int",
+          "value_schema": "int",
           "line": 5
         },
         "replay": {
@@ -1418,6 +1584,9 @@
             "kind": "return",
             "value": 3,
             "type": "int",
+            "value_schema": "int",
+            "constraint_verified": true,
+            "input_domain_verified": true,
             "trace": [
               2,
               3,
@@ -1430,6 +1599,9 @@
             "kind": "return",
             "value": 4,
             "type": "int",
+            "value_schema": "int",
+            "constraint_verified": true,
+            "input_domain_verified": true,
             "trace": [
               2,
               3,
@@ -1477,6 +1649,10 @@
               "sequence_elements": 0
             }
           ],
+          "kernel_proofs": [
+            [],
+            []
+          ],
           "loop_proofs": [
             [
               {
@@ -1487,7 +1663,7 @@
                 "step": 1,
                 "iterations": "If(n <= 0, 0, n)",
                 "invariant": {
-                  "total": "3*iteration!2527"
+                  "total": "3*iteration!2831"
                 },
                 "obligations": {
                   "initialization": "proved",
@@ -1498,11 +1674,11 @@
                 },
                 "ranking_function": "iterations - iteration",
                 "smt2": {
-                  "initialization": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and (and (<= 0 n) (>= 12 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x709 (and (= 0 0))))\n(not $x709)))\n(check-sat)\n",
-                  "preservation": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2527 () Int)\n(assert\n (and (and (and (<= 0 n) (>= 12 n)) (not or))))\n(assert\n true)\n(assert\n (let ((?x59 (* 3 iteration!2527)))\n(let ((?x1154 (+ 3 ?x59)))\n(let ((?x1670 (+ ?x59 3)))\n(let (($x1139 (and (= ?x1670 ?x1154))))\n(let (($x791 (>= iteration!2527 0)))\n(let (($x170 (and $x791 (< iteration!2527 (ite (<= n 0) 0 n)))))\n(let (($x619 (=> $x170 $x1139)))\n(not $x619)))))))))\n(check-sat)\n",
-                  "guard_before_exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2527 () Int)\n(assert\n (and (and (and (<= 0 n) (>= 12 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x791 (>= iteration!2527 0)))\n(let (($x170 (and $x791 (< iteration!2527 (ite (<= n 0) 0 n)))))\n(let (($x1000 (=> $x170 (< (+ 0 (* iteration!2527 1)) n))))\n(not $x1000)))))\n(check-sat)\n",
-                  "exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and (and (<= 0 n) (>= 12 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x1197 (not (< (+ 0 (* (ite (<= n 0) 0 n) 1)) n))))\n(not $x1197)))\n(check-sat)\n",
-                  "termination": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and (and (<= 0 n) (>= 12 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x342 (<= n 0)))\n(let ((?x296 (ite $x342 0 n)))\n(let (($x30 (>= ?x296 0)))\n(not $x30)))))\n(check-sat)\n"
+                  "initialization": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and (and (<= 0 n) (>= 12 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x52720 (and (= 0 0))))\n(not $x52720)))\n(check-sat)\n",
+                  "preservation": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2831 () Int)\n(assert\n (and (and (and (<= 0 n) (>= 12 n)) (not or))))\n(assert\n true)\n(assert\n (let ((?x51238 (* 3 iteration!2831)))\n(let ((?x50755 (+ 3 ?x51238)))\n(let ((?x54717 (+ ?x51238 3)))\n(let (($x50748 (and (= ?x54717 ?x50755))))\n(let (($x5458 (>= iteration!2831 0)))\n(let (($x445 (and $x5458 (< iteration!2831 (ite (<= n 0) 0 n)))))\n(let (($x841 (=> $x445 $x50748)))\n(not $x841)))))))))\n(check-sat)\n",
+                  "guard_before_exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2831 () Int)\n(assert\n (and (and (and (<= 0 n) (>= 12 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x5458 (>= iteration!2831 0)))\n(let (($x445 (and $x5458 (< iteration!2831 (ite (<= n 0) 0 n)))))\n(let (($x51719 (=> $x445 (< (+ 0 (* iteration!2831 1)) n))))\n(not $x51719)))))\n(check-sat)\n",
+                  "exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and (and (<= 0 n) (>= 12 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x608 (not (< (+ 0 (* (ite (<= n 0) 0 n) 1)) n))))\n(not $x608)))\n(check-sat)\n",
+                  "termination": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and (and (<= 0 n) (>= 12 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x50775 (<= n 0)))\n(let ((?x426 (ite $x50775 0 n)))\n(let (($x49842 (>= ?x426 0)))\n(not $x49842)))))\n(check-sat)\n"
                 }
               }
             ],
@@ -1515,7 +1691,7 @@
                 "step": 1,
                 "iterations": "If(n <= 0, 0, n)",
                 "invariant": {
-                  "total": "4*iteration!2531"
+                  "total": "4*iteration!2835"
                 },
                 "obligations": {
                   "initialization": "proved",
@@ -1526,33 +1702,33 @@
                 },
                 "ranking_function": "iterations - iteration",
                 "smt2": {
-                  "initialization": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and (and (<= 0 n) (>= 12 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x1670 (and (= 0 0))))\n(not $x1670)))\n(check-sat)\n",
-                  "preservation": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2531 () Int)\n(assert\n (and (and (and (<= 0 n) (>= 12 n)) (not or))))\n(assert\n true)\n(assert\n (let ((?x1128 (* 4 iteration!2531)))\n(let ((?x1123 (+ 4 ?x1128)))\n(let ((?x533 (+ ?x1128 4)))\n(let (($x672 (and (= ?x533 ?x1123))))\n(let (($x673 (>= iteration!2531 0)))\n(let (($x1423 (and $x673 (< iteration!2531 (ite (<= n 0) 0 n)))))\n(let (($x307 (=> $x1423 $x672)))\n(not $x307)))))))))\n(check-sat)\n",
-                  "guard_before_exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2531 () Int)\n(assert\n (and (and (and (<= 0 n) (>= 12 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x673 (>= iteration!2531 0)))\n(let (($x1423 (and $x673 (< iteration!2531 (ite (<= n 0) 0 n)))))\n(let (($x2352 (=> $x1423 (< (+ 0 (* iteration!2531 1)) n))))\n(not $x2352)))))\n(check-sat)\n",
-                  "exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and (and (<= 0 n) (>= 12 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x791 (not (< (+ 0 (* (ite (<= n 0) 0 n) 1)) n))))\n(not $x791)))\n(check-sat)\n",
-                  "termination": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and (and (<= 0 n) (>= 12 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x342 (<= n 0)))\n(let ((?x296 (ite $x342 0 n)))\n(let (($x1197 (>= ?x296 0)))\n(not $x1197)))))\n(check-sat)\n"
+                  "initialization": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and (and (<= 0 n) (>= 12 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x54717 (and (= 0 0))))\n(not $x54717)))\n(check-sat)\n",
+                  "preservation": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2835 () Int)\n(assert\n (and (and (and (<= 0 n) (>= 12 n)) (not or))))\n(assert\n true)\n(assert\n (let ((?x1421 (* 4 iteration!2835)))\n(let ((?x287 (+ 4 ?x1421)))\n(let ((?x50312 (+ ?x1421 4)))\n(let (($x51201 (and (= ?x50312 ?x287))))\n(let (($x349 (>= iteration!2835 0)))\n(let (($x53728 (and $x349 (< iteration!2835 (ite (<= n 0) 0 n)))))\n(let (($x49836 (=> $x53728 $x51201)))\n(not $x49836)))))))))\n(check-sat)\n",
+                  "guard_before_exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2835 () Int)\n(assert\n (and (and (and (<= 0 n) (>= 12 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x349 (>= iteration!2835 0)))\n(let (($x53728 (and $x349 (< iteration!2835 (ite (<= n 0) 0 n)))))\n(let (($x1352 (=> $x53728 (< (+ 0 (* iteration!2835 1)) n))))\n(not $x1352)))))\n(check-sat)\n",
+                  "exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and (and (<= 0 n) (>= 12 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x5458 (not (< (+ 0 (* (ite (<= n 0) 0 n) 1)) n))))\n(not $x5458)))\n(check-sat)\n",
+                  "termination": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and (and (<= 0 n) (>= 12 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x50775 (<= n 0)))\n(let ((?x426 (ite $x50775 0 n)))\n(let (($x608 (>= ?x426 0)))\n(not $x608)))))\n(check-sat)\n"
                 }
               }
             ]
           ],
-          "elapsed_seconds": 0.087698
+          "elapsed_seconds": 0.125288
         }
       },
       "random": [
         {
           "found": true,
           "samples": 1,
-          "seconds": 1.162500000262412e-05
+          "seconds": 1.366600000096696e-05
         },
         {
           "found": true,
           "samples": 2,
-          "seconds": 4.7920000021406395e-06
+          "seconds": 5.208000004586211e-06
         },
         {
           "found": true,
           "samples": 1,
-          "seconds": 2.4170000010315107e-06
+          "seconds": 2.667000003953035e-06
         }
       ]
     },
@@ -1562,6 +1738,8 @@
       "expected": "equivalent",
       "symbolic": {
         "status": "equivalent",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
         "scope": "all inputs satisfying the constraint",
         "paths": [
           2,
@@ -1600,6 +1778,10 @@
               "sequence_elements": 0
             }
           ],
+          "kernel_proofs": [
+            [],
+            []
+          ],
           "loop_proofs": [
             [
               {
@@ -1610,7 +1792,7 @@
                 "step": 1,
                 "iterations": "If(n <= 0, 0, n)",
                 "invariant": {
-                  "total": "3*iteration!2536"
+                  "total": "3*iteration!2840"
                 },
                 "obligations": {
                   "initialization": "proved",
@@ -1621,11 +1803,11 @@
                 },
                 "ranking_function": "iterations - iteration",
                 "smt2": {
-                  "initialization": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and (and (<= 0 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x1139 (and (= 0 0))))\n(not $x1139)))\n(check-sat)\n",
-                  "preservation": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2536 () Int)\n(assert\n (and (and (and (<= 0 n)) (not or))))\n(assert\n true)\n(assert\n (let ((?x30 (* 3 iteration!2536)))\n(let ((?x997 (+ 3 ?x30)))\n(let ((?x894 (+ ?x30 3)))\n(let (($x1587 (and (= ?x894 ?x997))))\n(let (($x156 (>= iteration!2536 0)))\n(let (($x176 (and $x156 (< iteration!2536 (ite (<= n 0) 0 n)))))\n(let (($x919 (=> $x176 $x1587)))\n(not $x919)))))))))\n(check-sat)\n",
-                  "guard_before_exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2536 () Int)\n(assert\n (and (and (and (<= 0 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x156 (>= iteration!2536 0)))\n(let (($x176 (and $x156 (< iteration!2536 (ite (<= n 0) 0 n)))))\n(let (($x562 (=> $x176 (< (+ 0 (* iteration!2536 1)) n))))\n(not $x562)))))\n(check-sat)\n",
-                  "exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and (and (<= 0 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x59 (not (< (+ 0 (* (ite (<= n 0) 0 n) 1)) n))))\n(not $x59)))\n(check-sat)\n",
-                  "termination": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and (and (<= 0 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x227 (<= n 0)))\n(let ((?x97 (ite $x227 0 n)))\n(let (($x1217 (>= ?x97 0)))\n(not $x1217)))))\n(check-sat)\n"
+                  "initialization": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and (and (<= 0 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x75 (and (= 0 0))))\n(not $x75)))\n(check-sat)\n",
+                  "preservation": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2840 () Int)\n(assert\n (and (and (and (<= 0 n)) (not or))))\n(assert\n true)\n(assert\n (let ((?x49842 (* 3 iteration!2840)))\n(let ((?x530 (+ 3 ?x49842)))\n(let ((?x144 (+ ?x49842 3)))\n(let (($x782 (and (= ?x144 ?x530))))\n(let (($x54759 (>= iteration!2840 0)))\n(let (($x50745 (and $x54759 (< iteration!2840 (ite (<= n 0) 0 n)))))\n(let (($x164 (=> $x50745 $x782)))\n(not $x164)))))))))\n(check-sat)\n",
+                  "guard_before_exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2840 () Int)\n(assert\n (and (and (and (<= 0 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x54759 (>= iteration!2840 0)))\n(let (($x50745 (and $x54759 (< iteration!2840 (ite (<= n 0) 0 n)))))\n(let (($x51693 (=> $x50745 (< (+ 0 (* iteration!2840 1)) n))))\n(not $x51693)))))\n(check-sat)\n",
+                  "exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and (and (<= 0 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x51238 (not (< (+ 0 (* (ite (<= n 0) 0 n) 1)) n))))\n(not $x51238)))\n(check-sat)\n",
+                  "termination": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and (and (<= 0 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x54229 (<= n 0)))\n(let ((?x650 (ite $x54229 0 n)))\n(let (($x52111 (>= ?x650 0)))\n(not $x52111)))))\n(check-sat)\n"
                 }
               }
             ],
@@ -1638,7 +1820,7 @@
                 "step": 1,
                 "iterations": "If(n <= 0, 0, n)",
                 "invariant": {
-                  "total": "3*iteration!2540"
+                  "total": "3*iteration!2844"
                 },
                 "obligations": {
                   "initialization": "proved",
@@ -1649,33 +1831,33 @@
                 },
                 "ranking_function": "iterations - iteration",
                 "smt2": {
-                  "initialization": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and (and (<= 0 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x894 (and (= 0 0))))\n(not $x894)))\n(check-sat)\n",
-                  "preservation": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2540 () Int)\n(assert\n (and (and (and (<= 0 n)) (not or))))\n(assert\n true)\n(assert\n (let ((?x533 (* 3 iteration!2540)))\n(let ((?x594 (+ 3 ?x533)))\n(let ((?x400 (+ ?x533 3)))\n(let (($x74 (and (= ?x400 ?x594))))\n(let (($x673 (>= iteration!2540 0)))\n(let (($x2352 (and $x673 (< iteration!2540 (ite (<= n 0) 0 n)))))\n(let (($x324 (=> $x2352 $x74)))\n(not $x324)))))))))\n(check-sat)\n",
-                  "guard_before_exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2540 () Int)\n(assert\n (and (and (and (<= 0 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x673 (>= iteration!2540 0)))\n(let (($x2352 (and $x673 (< iteration!2540 (ite (<= n 0) 0 n)))))\n(let (($x1128 (=> $x2352 (< (+ 0 (* iteration!2540 1)) n))))\n(not $x1128)))))\n(check-sat)\n",
-                  "exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and (and (<= 0 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x2435 (not (< (+ 0 (* (ite (<= n 0) 0 n) 1)) n))))\n(not $x2435)))\n(check-sat)\n",
-                  "termination": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and (and (<= 0 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x227 (<= n 0)))\n(let ((?x97 (ite $x227 0 n)))\n(let (($x818 (>= ?x97 0)))\n(not $x818)))))\n(check-sat)\n"
+                  "initialization": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and (and (<= 0 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x144 (and (= 0 0))))\n(not $x144)))\n(check-sat)\n",
+                  "preservation": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2844 () Int)\n(assert\n (and (and (and (<= 0 n)) (not or))))\n(assert\n true)\n(assert\n (let ((?x53728 (* 3 iteration!2844)))\n(let ((?x54305 (+ 3 ?x53728)))\n(let ((?x52638 (+ ?x53728 3)))\n(let (($x1280 (and (= ?x52638 ?x54305))))\n(let (($x5458 (>= iteration!2844 0)))\n(let (($x1352 (and $x5458 (< iteration!2844 (ite (<= n 0) 0 n)))))\n(let (($x50312 (=> $x1352 $x1280)))\n(not $x50312)))))))))\n(check-sat)\n",
+                  "guard_before_exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2844 () Int)\n(assert\n (and (and (and (<= 0 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x5458 (>= iteration!2844 0)))\n(let (($x1352 (and $x5458 (< iteration!2844 (ite (<= n 0) 0 n)))))\n(let (($x1421 (=> $x1352 (< (+ 0 (* iteration!2844 1)) n))))\n(not $x1421)))))\n(check-sat)\n",
+                  "exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and (and (<= 0 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x215 (not (< (+ 0 (* (ite (<= n 0) 0 n) 1)) n))))\n(not $x215)))\n(check-sat)\n",
+                  "termination": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and (and (<= 0 n)) (not or))))\n(assert\n true)\n(assert\n (let (($x54229 (<= n 0)))\n(let ((?x650 (ite $x54229 0 n)))\n(let (($x48159 (>= ?x650 0)))\n(not $x48159)))))\n(check-sat)\n"
                 }
               }
             ]
           ],
-          "elapsed_seconds": 0.007777
+          "elapsed_seconds": 0.009366
         }
       },
       "random": [
         {
           "found": false,
-          "samples": 545,
-          "seconds": 0.007777167000000418
+          "samples": 654,
+          "seconds": 0.009376125000002844
         },
         {
           "found": false,
-          "samples": 516,
-          "seconds": 0.007797708000001791
+          "samples": 596,
+          "seconds": 0.009380416999995589
         },
         {
           "found": false,
-          "samples": 536,
-          "seconds": 0.0077867079999975886
+          "samples": 590,
+          "seconds": 0.009377541999995742
         }
       ]
     },
@@ -1685,6 +1867,8 @@
       "expected": "equivalent",
       "symbolic": {
         "status": "equivalent",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
         "scope": "all inputs satisfying the constraint",
         "paths": [
           1,
@@ -1723,6 +1907,10 @@
               "sequence_elements": 0
             }
           ],
+          "kernel_proofs": [
+            [],
+            []
+          ],
           "loop_proofs": [
             [
               {
@@ -1733,8 +1921,8 @@
                 "step": 1,
                 "iterations": "If(n <= 0, 0, n)",
                 "invariant": {
-                  "i": "iteration!2544",
-                  "total": "3*iteration!2544"
+                  "i": "iteration!2848",
+                  "total": "3*iteration!2848"
                 },
                 "obligations": {
                   "initialization": "proved",
@@ -1745,34 +1933,34 @@
                 },
                 "ranking_function": "iterations - iteration",
                 "smt2": {
-                  "initialization": "; benchmark generated from python API\n(set-info :status unknown)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x294 (= 0 0)))\n(let (($x818 (and $x294 $x294)))\n(not $x818))))\n(check-sat)\n",
-                  "preservation": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun iteration!2544 () Int)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let ((?x1423 (* 3 iteration!2544)))\n(let ((?x672 (+ 3 ?x1423)))\n(let ((?x1217 (+ ?x1423 3)))\n(let (($x569 (and (= (+ iteration!2544 1) (+ 1 iteration!2544)) (= ?x1217 ?x672))))\n(let (($x1146 (>= iteration!2544 0)))\n(let (($x683 (and $x1146 (< iteration!2544 (ite (<= n 0) 0 n)))))\n(let (($x714 (=> $x683 $x569)))\n(not $x714)))))))))\n(check-sat)\n",
-                  "guard_before_exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2544 () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x1146 (>= iteration!2544 0)))\n(let (($x683 (and $x1146 (< iteration!2544 (ite (<= n 0) 0 n)))))\n(let (($x2721 (=> $x683 (and (< iteration!2544 n)))))\n(not $x2721)))))\n(check-sat)\n",
-                  "exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x30 (not (and (< (ite (<= n 0) 0 n) n)))))\n(not $x30)))\n(check-sat)\n",
-                  "termination": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x296 (<= n 0)))\n(let ((?x2581 (ite $x296 0 n)))\n(let (($x997 (>= ?x2581 0)))\n(not $x997)))))\n(check-sat)\n"
+                  "initialization": "; benchmark generated from python API\n(set-info :status unknown)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x52218 (= 0 0)))\n(let (($x48159 (and $x52218 $x52218)))\n(not $x48159))))\n(check-sat)\n",
+                  "preservation": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun iteration!2848 () Int)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let ((?x52111 (* 3 iteration!2848)))\n(let ((?x51201 (+ 3 ?x52111)))\n(let ((?x52207 (+ ?x52111 3)))\n(let (($x52702 (and (= ?x52207 ?x51201) (= (+ iteration!2848 1) (+ 1 iteration!2848)))))\n(let (($x888 (>= iteration!2848 0)))\n(let (($x53750 (and $x888 (< iteration!2848 (ite (<= n 0) 0 n)))))\n(let (($x53731 (=> $x53750 $x52702)))\n(not $x53731)))))))))\n(check-sat)\n",
+                  "guard_before_exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2848 () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x888 (>= iteration!2848 0)))\n(let (($x53750 (and $x888 (< iteration!2848 (ite (<= n 0) 0 n)))))\n(let (($x349 (=> $x53750 (and (< iteration!2848 n)))))\n(not $x349)))))\n(check-sat)\n",
+                  "exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x53728 (not (and (< (ite (<= n 0) 0 n) n)))))\n(not $x53728)))\n(check-sat)\n",
+                  "termination": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x426 (<= n 0)))\n(let ((?x270 (ite $x426 0 n)))\n(let (($x51685 (>= ?x270 0)))\n(not $x51685)))))\n(check-sat)\n"
                 }
               }
             ],
             []
           ],
-          "elapsed_seconds": 0.004854
+          "elapsed_seconds": 0.005261
         }
       },
       "random": [
         {
           "found": false,
-          "samples": 707,
-          "seconds": 0.0048647919999993405
+          "samples": 777,
+          "seconds": 0.0052612920000001395
         },
         {
           "found": false,
-          "samples": 692,
-          "seconds": 0.00486983400000085
+          "samples": 763,
+          "seconds": 0.005265208000004407
         },
         {
           "found": false,
-          "samples": 693,
-          "seconds": 0.004858542000000909
+          "samples": 746,
+          "seconds": 0.005275375000003635
         }
       ]
     },
@@ -1782,6 +1970,8 @@
       "expected": "equivalent",
       "symbolic": {
         "status": "equivalent",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
         "scope": "all inputs satisfying the constraint",
         "paths": [
           1,
@@ -1820,6 +2010,10 @@
               "sequence_elements": 0
             }
           ],
+          "kernel_proofs": [
+            [],
+            []
+          ],
           "loop_proofs": [
             [
               {
@@ -1830,7 +2024,7 @@
                 "step": 2,
                 "iterations": "If(n >= 0, 1 + n/2, 0)",
                 "invariant": {
-                  "i": "2*iteration!2547"
+                  "i": "2*iteration!2851"
                 },
                 "obligations": {
                   "initialization": "proved",
@@ -1841,34 +2035,34 @@
                 },
                 "ranking_function": "iterations - iteration",
                 "smt2": {
-                  "initialization": "; benchmark generated from python API\n(set-info :status unknown)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x562 (and (= 0 0))))\n(not $x562)))\n(check-sat)\n",
-                  "preservation": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun iteration!2547 () Int)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let ((?x97 (* 2 iteration!2547)))\n(let ((?x1423 (+ 2 ?x97)))\n(let ((?x2116 (+ ?x97 2)))\n(let (($x1000 (and (= ?x2116 ?x1423))))\n(let ((?x1609 (ite (>= n 0) (+ 1 (div n 2)) 0)))\n(let (($x1217 (>= iteration!2547 0)))\n(let (($x30 (and $x1217 (< iteration!2547 ?x1609))))\n(let (($x1356 (=> $x30 $x1000)))\n(not $x1356))))))))))\n(check-sat)\n",
-                  "guard_before_exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2547 () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let ((?x1414 (div n 2)))\n(let ((?x672 (+ 1 ?x1414)))\n(let (($x2362 (>= n 0)))\n(let ((?x1609 (ite $x2362 ?x672 0)))\n(let (($x1217 (>= iteration!2547 0)))\n(let (($x30 (and $x1217 (< iteration!2547 ?x1609))))\n(let (($x683 (=> $x30 (and (<= (* 2 iteration!2547) n)))))\n(not $x683)))))))))\n(check-sat)\n",
-                  "exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x791 (<= (* 2 (ite (>= n 0) (+ 1 (div n 2)) 0)) n)))\n(let (($x2325 (not (and $x791))))\n(not $x2325))))\n(check-sat)\n",
-                  "termination": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x2362 (>= n 0)))\n(let ((?x1609 (ite $x2362 (+ 1 (div n 2)) 0)))\n(let (($x714 (>= ?x1609 0)))\n(not $x714)))))\n(check-sat)\n"
+                  "initialization": "; benchmark generated from python API\n(set-info :status unknown)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x53728 (and (= 0 0))))\n(not $x53728)))\n(check-sat)\n",
+                  "preservation": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun iteration!2851 () Int)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let ((?x650 (* 2 iteration!2851)))\n(let ((?x52111 (+ 2 ?x650)))\n(let ((?x53769 (+ ?x650 2)))\n(let (($x51719 (and (= ?x53769 ?x52111))))\n(let ((?x51201 (ite (>= n 0) (+ 1 (div n 2)) 0)))\n(let (($x54224 (>= iteration!2851 0)))\n(let (($x52207 (and $x54224 (< iteration!2851 ?x51201))))\n(let (($x6763 (=> $x52207 $x51719)))\n(not $x6763))))))))))\n(check-sat)\n",
+                  "guard_before_exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2851 () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let ((?x700 (div n 2)))\n(let ((?x356 (+ 1 ?x700)))\n(let (($x47367 (>= n 0)))\n(let ((?x51201 (ite $x47367 ?x356 0)))\n(let (($x54224 (>= iteration!2851 0)))\n(let (($x52207 (and $x54224 (< iteration!2851 ?x51201))))\n(let (($x53750 (=> $x52207 (and (<= (* 2 iteration!2851) n)))))\n(not $x53750)))))))))\n(check-sat)\n",
+                  "exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x52206 (<= (* 2 (ite (>= n 0) (+ 1 (div n 2)) 0)) n)))\n(let (($x51693 (not (and $x52206))))\n(not $x51693))))\n(check-sat)\n",
+                  "termination": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x47367 (>= n 0)))\n(let ((?x51201 (ite $x47367 (+ 1 (div n 2)) 0)))\n(let (($x54764 (>= ?x51201 0)))\n(not $x54764)))))\n(check-sat)\n"
                 }
               }
             ],
             []
           ],
-          "elapsed_seconds": 0.004166
+          "elapsed_seconds": 0.004758
         }
       },
       "random": [
         {
           "found": false,
-          "samples": 1505,
-          "seconds": 0.004170916000003189
+          "samples": 1649,
+          "seconds": 0.004763332999999648
         },
         {
           "found": false,
-          "samples": 1498,
-          "seconds": 0.00416958399999956
+          "samples": 1679,
+          "seconds": 0.004761375000001067
         },
         {
           "found": false,
-          "samples": 1458,
-          "seconds": 0.004168415999998842
+          "samples": 1621,
+          "seconds": 0.00476395799999807
         }
       ]
     },
@@ -1878,6 +2072,8 @@
       "expected": "equivalent",
       "symbolic": {
         "status": "equivalent",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
         "scope": "all inputs satisfying the constraint",
         "paths": [
           2,
@@ -1916,6 +2112,10 @@
               "sequence_elements": 0
             }
           ],
+          "kernel_proofs": [
+            [],
+            []
+          ],
           "loop_proofs": [
             [
               {
@@ -1926,7 +2126,7 @@
                 "step": -3,
                 "iterations": "If(n <= 0, 0, (2 + n)/3)",
                 "invariant": {
-                  "total": "2*iteration!2551"
+                  "total": "2*iteration!2855"
                 },
                 "obligations": {
                   "initialization": "proved",
@@ -1937,34 +2137,34 @@
                 },
                 "ranking_function": "iterations - iteration",
                 "smt2": {
-                  "initialization": "; benchmark generated from python API\n(set-info :status unknown)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x594 (and (= 0 0))))\n(not $x594)))\n(check-sat)\n",
-                  "preservation": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun iteration!2551 () Int)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let ((?x648 (* 2 iteration!2551)))\n(let ((?x791 (+ 2 ?x648)))\n(let ((?x683 (+ ?x648 2)))\n(let (($x400 (and (= ?x683 ?x791))))\n(let ((?x818 (ite (<= n 0) 0 (div (+ 2 n) 3))))\n(let (($x1217 (>= iteration!2551 0)))\n(let (($x2325 (and $x1217 (< iteration!2551 ?x818))))\n(let (($x176 (=> $x2325 $x400)))\n(not $x176))))))))))\n(check-sat)\n",
-                  "guard_before_exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun iteration!2551 () Int)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let ((?x1423 (+ 2 n)))\n(let ((?x2116 (div ?x1423 3)))\n(let (($x1000 (<= n 0)))\n(let ((?x818 (ite $x1000 0 ?x2116)))\n(let (($x1217 (>= iteration!2551 0)))\n(let (($x2325 (and $x1217 (< iteration!2551 ?x818))))\n(let (($x1356 (=> $x2325 (< 0 (+ n (* iteration!2551 (- 3)))))))\n(not $x1356)))))))))\n(check-sat)\n",
-                  "exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let ((?x1139 (+ n (* (ite (<= n 0) 0 (div (+ 2 n) 3)) (- 3)))))\n(let (($x59 (not (< 0 ?x1139))))\n(not $x59))))\n(check-sat)\n",
-                  "termination": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let ((?x1423 (+ 2 n)))\n(let ((?x2116 (div ?x1423 3)))\n(let (($x1000 (<= n 0)))\n(let ((?x818 (ite $x1000 0 ?x2116)))\n(let (($x562 (>= ?x818 0)))\n(not $x562)))))))\n(check-sat)\n"
+                  "initialization": "; benchmark generated from python API\n(set-info :status unknown)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x1106 (and (= 0 0))))\n(not $x1106)))\n(check-sat)\n",
+                  "preservation": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun iteration!2855 () Int)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let ((?x49835 (* 2 iteration!2855)))\n(let ((?x52206 (+ 2 ?x49835)))\n(let ((?x53750 (+ ?x49835 2)))\n(let (($x445 (and (= ?x53750 ?x52206))))\n(let ((?x1421 (ite (<= n 0) 0 (div (+ 2 n) 3))))\n(let (($x54224 (>= iteration!2855 0)))\n(let (($x51693 (and $x54224 (< iteration!2855 ?x1421))))\n(let (($x5458 (=> $x51693 $x445)))\n(not $x5458))))))))))\n(check-sat)\n",
+                  "guard_before_exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun iteration!2855 () Int)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let ((?x52111 (+ 2 n)))\n(let ((?x53769 (div ?x52111 3)))\n(let (($x51719 (<= n 0)))\n(let ((?x1421 (ite $x51719 0 ?x53769)))\n(let (($x54224 (>= iteration!2855 0)))\n(let (($x51693 (and $x54224 (< iteration!2855 ?x1421))))\n(let (($x6763 (=> $x51693 (< 0 (+ n (* iteration!2855 (- 3)))))))\n(not $x6763)))))))))\n(check-sat)\n",
+                  "exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let ((?x215 (+ n (* (ite (<= n 0) 0 (div (+ 2 n) 3)) (- 3)))))\n(let (($x1352 (not (< 0 ?x215))))\n(not $x1352))))\n(check-sat)\n",
+                  "termination": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let ((?x52111 (+ 2 n)))\n(let ((?x53769 (div ?x52111 3)))\n(let (($x51719 (<= n 0)))\n(let ((?x1421 (ite $x51719 0 ?x53769)))\n(let (($x53728 (>= ?x1421 0)))\n(not $x53728)))))))\n(check-sat)\n"
                 }
               }
             ],
             []
           ],
-          "elapsed_seconds": 0.004458
+          "elapsed_seconds": 0.005767
         }
       },
       "random": [
         {
           "found": false,
-          "samples": 2164,
-          "seconds": 0.004458208000002628
+          "samples": 2851,
+          "seconds": 0.0057699999999982765
         },
         {
           "found": false,
-          "samples": 2117,
-          "seconds": 0.004459457999999472
+          "samples": 2809,
+          "seconds": 0.005768250000002695
         },
         {
           "found": false,
-          "samples": 2035,
-          "seconds": 0.004458666000001443
+          "samples": 2684,
+          "seconds": 0.005767457999994008
         }
       ]
     },
@@ -1974,6 +2174,8 @@
       "expected": "incomplete",
       "symbolic": {
         "status": "incomplete",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
         "reason": "Execution coverage remains incomplete under the configured bounds",
         "loop_bound": 4,
         "call_bound": 8,
@@ -2018,11 +2220,15 @@
               "sequence_elements": 0
             }
           ],
+          "kernel_proofs": [
+            [],
+            []
+          ],
           "loop_proofs": [
             [],
             []
           ],
-          "elapsed_seconds": 0.011519
+          "elapsed_seconds": 0.009892
         }
       },
       "random": []
@@ -2033,6 +2239,8 @@
       "expected": "equivalent",
       "symbolic": {
         "status": "equivalent",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
         "scope": "all inputs satisfying the constraint",
         "paths": [
           2,
@@ -2071,6 +2279,10 @@
               "sequence_elements": 0
             }
           ],
+          "kernel_proofs": [
+            [],
+            []
+          ],
           "loop_proofs": [
             [
               {
@@ -2081,7 +2293,7 @@
                 "step": 1,
                 "iterations": "If(n <= 0, 0, n)",
                 "invariant": {
-                  "total": "(iteration!2562*(-1 + iteration!2562))/2"
+                  "total": "(iteration!2866*(-1 + iteration!2866))/2"
                 },
                 "obligations": {
                   "initialization": "proved",
@@ -2092,11 +2304,11 @@
                 },
                 "ranking_function": "iterations - iteration",
                 "smt2": {
-                  "initialization": "; benchmark generated from python API\n(set-info :status unknown)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x882 (and (= 0 0))))\n(not $x882)))\n(check-sat)\n",
-                  "preservation": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun iteration!2562 () Int)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let ((?x240 (div (* iteration!2562 (+ 1 iteration!2562)) 2)))\n(let ((?x1382 (+ 0 (* iteration!2562 1))))\n(let ((?x1392 (div (* iteration!2562 (+ (- 1) iteration!2562)) 2)))\n(let ((?x619 (+ ?x1392 ?x1382)))\n(let (($x439 (and (= ?x619 ?x240))))\n(let (($x23 (>= iteration!2562 0)))\n(let (($x1025 (and $x23 (< iteration!2562 (ite (<= n 0) 0 n)))))\n(let (($x239 (=> $x1025 $x439)))\n(not $x239))))))))))\n(check-sat)\n",
-                  "guard_before_exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2562 () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x23 (>= iteration!2562 0)))\n(let (($x1025 (and $x23 (< iteration!2562 (ite (<= n 0) 0 n)))))\n(let (($x672 (=> $x1025 (< (+ 0 (* iteration!2562 1)) n))))\n(not $x672)))))\n(check-sat)\n",
-                  "exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x526 (not (< (+ 0 (* (ite (<= n 0) 0 n) 1)) n))))\n(not $x526)))\n(check-sat)\n",
-                  "termination": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x559 (<= n 0)))\n(let ((?x236 (ite $x559 0 n)))\n(let (($x1505 (>= ?x236 0)))\n(not $x1505)))))\n(check-sat)\n"
+                  "initialization": "; benchmark generated from python API\n(set-info :status unknown)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x51711 (and (= 0 0))))\n(not $x51711)))\n(check-sat)\n",
+                  "preservation": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun iteration!2866 () Int)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let ((?x53173 (div (* iteration!2866 (+ 1 iteration!2866)) 2)))\n(let ((?x53200 (+ 0 (* iteration!2866 1))))\n(let ((?x349 (div (* iteration!2866 (+ (- 1) iteration!2866)) 2)))\n(let ((?x1121 (+ ?x349 ?x53200)))\n(let (($x47372 (and (= ?x1121 ?x53173))))\n(let (($x1122 (>= iteration!2866 0)))\n(let (($x841 (and $x1122 (< iteration!2866 (ite (<= n 0) 0 n)))))\n(let (($x52720 (=> $x841 $x47372)))\n(not $x52720))))))))))\n(check-sat)\n",
+                  "guard_before_exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2866 () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x1122 (>= iteration!2866 0)))\n(let (($x841 (and $x1122 (< iteration!2866 (ite (<= n 0) 0 n)))))\n(let (($x50775 (=> $x841 (< (+ 0 (* iteration!2866 1)) n))))\n(not $x50775)))))\n(check-sat)\n",
+                  "exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x722 (not (< (+ 0 (* (ite (<= n 0) 0 n) 1)) n))))\n(not $x722)))\n(check-sat)\n",
+                  "termination": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x52724 (<= n 0)))\n(let ((?x710 (ite $x52724 0 n)))\n(let (($x51648 (>= ?x710 0)))\n(not $x51648)))))\n(check-sat)\n"
                 }
               }
             ],
@@ -2109,8 +2321,8 @@
                 "step": 1,
                 "iterations": "If(n <= 0, 0, n)",
                 "invariant": {
-                  "i": "iteration!2566",
-                  "total": "(iteration!2566*(-1 + iteration!2566))/2"
+                  "i": "iteration!2870",
+                  "total": "(iteration!2870*(-1 + iteration!2870))/2"
                 },
                 "obligations": {
                   "initialization": "proved",
@@ -2121,33 +2333,33 @@
                 },
                 "ranking_function": "iterations - iteration",
                 "smt2": {
-                  "initialization": "; benchmark generated from python API\n(set-info :status unknown)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x640 (= 0 0)))\n(let (($x2045 (and $x640 $x640)))\n(not $x2045))))\n(check-sat)\n",
-                  "preservation": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun iteration!2566 () Int)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let ((?x1000 (div (* iteration!2566 (+ 1 iteration!2566)) 2)))\n(let ((?x2721 (div (* iteration!2566 (+ (- 1) iteration!2566)) 2)))\n(let ((?x296 (+ ?x2721 iteration!2566)))\n(let (($x1256 (and (= (+ iteration!2566 1) (+ 1 iteration!2566)) (= ?x296 ?x1000))))\n(let (($x530 (>= iteration!2566 0)))\n(let (($x590 (and $x530 (< iteration!2566 (ite (<= n 0) 0 n)))))\n(let (($x240 (=> $x590 $x1256)))\n(not $x240)))))))))\n(check-sat)\n",
-                  "guard_before_exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2566 () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x530 (>= iteration!2566 0)))\n(let (($x590 (and $x530 (< iteration!2566 (ite (<= n 0) 0 n)))))\n(let (($x632 (=> $x590 (and (< iteration!2566 n)))))\n(not $x632)))))\n(check-sat)\n",
-                  "exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x1475 (not (and (< (ite (<= n 0) 0 n) n)))))\n(not $x1475)))\n(check-sat)\n",
-                  "termination": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x559 (<= n 0)))\n(let ((?x236 (ite $x559 0 n)))\n(let (($x227 (>= ?x236 0)))\n(not $x227)))))\n(check-sat)\n"
+                  "initialization": "; benchmark generated from python API\n(set-info :status unknown)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x272 (= 0 0)))\n(let (($x52701 (and $x272 $x272)))\n(not $x52701))))\n(check-sat)\n",
+                  "preservation": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun iteration!2870 () Int)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let ((?x51201 (div (* iteration!2870 (+ 1 iteration!2870)) 2)))\n(let ((?x53750 (div (* iteration!2870 (+ (- 1) iteration!2870)) 2)))\n(let ((?x50312 (+ ?x53750 iteration!2870)))\n(let (($x47367 (and (= ?x50312 ?x51201) (= (+ iteration!2870 1) (+ 1 iteration!2870)))))\n(let (($x54293 (>= iteration!2870 0)))\n(let (($x356 (and $x54293 (< iteration!2870 (ite (<= n 0) 0 n)))))\n(let (($x490 (=> $x356 $x47367)))\n(not $x490)))))))))\n(check-sat)\n",
+                  "guard_before_exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2870 () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x54293 (>= iteration!2870 0)))\n(let (($x356 (and $x54293 (< iteration!2870 (ite (<= n 0) 0 n)))))\n(let (($x86 (=> $x356 (and (< iteration!2870 n)))))\n(not $x86)))))\n(check-sat)\n",
+                  "exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x838 (not (and (< (ite (<= n 0) 0 n) n)))))\n(not $x838)))\n(check-sat)\n",
+                  "termination": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x52724 (<= n 0)))\n(let ((?x710 (ite $x52724 0 n)))\n(let (($x841 (>= ?x710 0)))\n(not $x841)))))\n(check-sat)\n"
                 }
               }
             ]
           ],
-          "elapsed_seconds": 0.008946
+          "elapsed_seconds": 0.009533
         }
       },
       "random": [
         {
           "found": false,
-          "samples": 847,
-          "seconds": 0.00895075000000034
+          "samples": 918,
+          "seconds": 0.009547707999999488
         },
         {
           "found": false,
-          "samples": 819,
-          "seconds": 0.008961625000001305
+          "samples": 886,
+          "seconds": 0.009533957999998677
         },
         {
           "found": false,
-          "samples": 811,
-          "seconds": 0.008946207999997569
+          "samples": 865,
+          "seconds": 0.009558750000003613
         }
       ]
     },
@@ -2157,6 +2369,8 @@
       "expected": "different",
       "symbolic": {
         "status": "different",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
         "inputs": {
           "n": 1
         },
@@ -2164,12 +2378,14 @@
           "kind": "return",
           "value": 0,
           "type": "int",
+          "value_schema": "int",
           "line": 5
         },
         "new": {
           "kind": "return",
           "value": 1,
           "type": "int",
+          "value_schema": "int",
           "line": 7
         },
         "replay": {
@@ -2178,6 +2394,9 @@
             "kind": "return",
             "value": 0,
             "type": "int",
+            "value_schema": "int",
+            "constraint_verified": true,
+            "input_domain_verified": true,
             "trace": [
               2,
               3,
@@ -2190,6 +2409,9 @@
             "kind": "return",
             "value": 1,
             "type": "int",
+            "value_schema": "int",
+            "constraint_verified": true,
+            "input_domain_verified": true,
             "trace": [
               2,
               3,
@@ -2239,6 +2461,10 @@
               "sequence_elements": 0
             }
           ],
+          "kernel_proofs": [
+            [],
+            []
+          ],
           "loop_proofs": [
             [
               {
@@ -2249,7 +2475,7 @@
                 "step": 1,
                 "iterations": "If(n <= 0, 0, n)",
                 "invariant": {
-                  "total": "(iteration!2570*(-1 + iteration!2570))/2"
+                  "total": "(iteration!2874*(-1 + iteration!2874))/2"
                 },
                 "obligations": {
                   "initialization": "proved",
@@ -2260,11 +2486,11 @@
                 },
                 "ranking_function": "iterations - iteration",
                 "smt2": {
-                  "initialization": "; benchmark generated from python API\n(set-info :status unknown)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x530 (and (= 0 0))))\n(not $x530)))\n(check-sat)\n",
-                  "preservation": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun iteration!2570 () Int)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let ((?x1754 (div (* iteration!2570 (+ 1 iteration!2570)) 2)))\n(let ((?x1382 (+ 0 (* iteration!2570 1))))\n(let ((?x2095 (div (* iteration!2570 (+ (- 1) iteration!2570)) 2)))\n(let ((?x2432 (+ ?x2095 ?x1382)))\n(let (($x562 (and (= ?x2432 ?x1754))))\n(let (($x1392 (>= iteration!2570 0)))\n(let (($x649 (and $x1392 (< iteration!2570 (ite (<= n 0) 0 n)))))\n(let (($x156 (=> $x649 $x562)))\n(not $x156))))))))))\n(check-sat)\n",
-                  "guard_before_exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2570 () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x1392 (>= iteration!2570 0)))\n(let (($x649 (and $x1392 (< iteration!2570 (ite (<= n 0) 0 n)))))\n(let (($x1609 (=> $x649 (< (+ 0 (* iteration!2570 1)) n))))\n(not $x1609)))))\n(check-sat)\n",
-                  "exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x2045 (not (< (+ 0 (* (ite (<= n 0) 0 n) 1)) n))))\n(not $x2045)))\n(check-sat)\n",
-                  "termination": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x1505 (<= n 0)))\n(let ((?x1128 (ite $x1505 0 n)))\n(let (($x400 (>= ?x1128 0)))\n(not $x400)))))\n(check-sat)\n"
+                  "initialization": "; benchmark generated from python API\n(set-info :status unknown)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x54293 (and (= 0 0))))\n(not $x54293)))\n(check-sat)\n",
+                  "preservation": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun iteration!2874 () Int)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let ((?x54836 (div (* iteration!2874 (+ 1 iteration!2874)) 2)))\n(let ((?x53200 (+ 0 (* iteration!2874 1))))\n(let ((?x53744 (div (* iteration!2874 (+ (- 1) iteration!2874)) 2)))\n(let ((?x50745 (+ ?x53744 ?x53200)))\n(let (($x53728 (and (= ?x50745 ?x54836))))\n(let (($x1121 (>= iteration!2874 0)))\n(let (($x54764 (and $x1121 (< iteration!2874 (ite (<= n 0) 0 n)))))\n(let (($x1106 (=> $x54764 $x53728)))\n(not $x1106))))))))))\n(check-sat)\n",
+                  "guard_before_exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2874 () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x1121 (>= iteration!2874 0)))\n(let (($x54764 (and $x1121 (< iteration!2874 (ite (<= n 0) 0 n)))))\n(let (($x53769 (=> $x54764 (< (+ 0 (* iteration!2874 1)) n))))\n(not $x53769)))))\n(check-sat)\n",
+                  "exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x52701 (not (< (+ 0 (* (ite (<= n 0) 0 n) 1)) n))))\n(not $x52701)))\n(check-sat)\n",
+                  "termination": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x51648 (<= n 0)))\n(let ((?x530 (ite $x51648 0 n)))\n(let (($x53172 (>= ?x530 0)))\n(not $x53172)))))\n(check-sat)\n"
                 }
               }
             ],
@@ -2277,8 +2503,8 @@
                 "step": 1,
                 "iterations": "If(n <= 0, 0, n)",
                 "invariant": {
-                  "i": "iteration!2574",
-                  "total": "iteration!2574 + (iteration!2574*(-1 + iteration!2574))/2"
+                  "i": "iteration!2878",
+                  "total": "iteration!2878 + (iteration!2878*(-1 + iteration!2878))/2"
                 },
                 "obligations": {
                   "initialization": "proved",
@@ -2289,33 +2515,33 @@
                 },
                 "ranking_function": "iterations - iteration",
                 "smt2": {
-                  "initialization": "; benchmark generated from python API\n(set-info :status unknown)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x1754 (= 0 0)))\n(let (($x296 (and $x1754 $x1754)))\n(not $x296))))\n(check-sat)\n",
-                  "preservation": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun iteration!2574 () Int)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let ((?x107 (+ 1 iteration!2574 (div (* iteration!2574 (+ 1 iteration!2574)) 2))))\n(let ((?x1423 (+ iteration!2574 1)))\n(let ((?x683 (+ iteration!2574 (div (* iteration!2574 (+ (- 1) iteration!2574)) 2))))\n(let ((?x1818 (+ ?x683 ?x1423)))\n(let (($x709 (and (= ?x1423 (+ 1 iteration!2574)) (= ?x1818 ?x107))))\n(let (($x1197 (>= iteration!2574 0)))\n(let (($x2116 (and $x1197 (< iteration!2574 (ite (<= n 0) 0 n)))))\n(let (($x1382 (=> $x2116 $x709)))\n(not $x1382))))))))))\n(check-sat)\n",
-                  "guard_before_exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2574 () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x1197 (>= iteration!2574 0)))\n(let (($x2116 (and $x1197 (< iteration!2574 (ite (<= n 0) 0 n)))))\n(let (($x74 (=> $x2116 (and (< iteration!2574 n)))))\n(not $x74)))))\n(check-sat)\n",
-                  "exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x208 (not (and (< (ite (<= n 0) 0 n) n)))))\n(not $x208)))\n(check-sat)\n",
-                  "termination": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x1505 (<= n 0)))\n(let ((?x1128 (ite $x1505 0 n)))\n(let (($x1392 (>= ?x1128 0)))\n(not $x1392)))))\n(check-sat)\n"
+                  "initialization": "; benchmark generated from python API\n(set-info :status unknown)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x52720 (= 0 0)))\n(let (($x50312 (and $x52720 $x52720)))\n(not $x50312))))\n(check-sat)\n",
+                  "preservation": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun iteration!2878 () Int)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let ((?x54821 (+ 1 iteration!2878 (div (* iteration!2878 (+ 1 iteration!2878)) 2))))\n(let ((?x52111 (+ iteration!2878 1)))\n(let ((?x51150 (+ iteration!2878 (div (* iteration!2878 (+ (- 1) iteration!2878)) 2))))\n(let ((?x54266 (+ ?x51150 ?x52111)))\n(let (($x53750 (and (= ?x54266 ?x54821) (= ?x52111 (+ 1 iteration!2878)))))\n(let (($x52702 (>= iteration!2878 0)))\n(let (($x54836 (and $x52702 (< iteration!2878 (ite (<= n 0) 0 n)))))\n(let (($x53725 (=> $x54836 $x53750)))\n(not $x53725))))))))))\n(check-sat)\n",
+                  "guard_before_exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(declare-fun iteration!2878 () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x52702 (>= iteration!2878 0)))\n(let (($x54836 (and $x52702 (< iteration!2878 (ite (<= n 0) 0 n)))))\n(let (($x54229 (=> $x54836 (and (< iteration!2878 n)))))\n(not $x54229)))))\n(check-sat)\n",
+                  "exit": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x125 (not (and (< (ite (<= n 0) 0 n) n)))))\n(not $x125)))\n(check-sat)\n",
+                  "termination": "; benchmark generated from python API\n(set-info :status unknown)\n(declare-fun n () Int)\n(assert\n (and (and true (not or))))\n(assert\n true)\n(assert\n (let (($x51648 (<= n 0)))\n(let ((?x530 (ite $x51648 0 n)))\n(let (($x1121 (>= ?x530 0)))\n(not $x1121)))))\n(check-sat)\n"
                 }
               }
             ]
           ],
-          "elapsed_seconds": 0.089113
+          "elapsed_seconds": 0.126171
         }
       },
       "random": [
         {
           "found": true,
           "samples": 1,
-          "seconds": 3.500000000045134e-05
+          "seconds": 3.708300000226927e-05
         },
         {
           "found": true,
           "samples": 2,
-          "seconds": 3.0292000001708175e-05
+          "seconds": 2.7166000002409874e-05
         },
         {
           "found": true,
           "samples": 1,
-          "seconds": 1.0334000002387711e-05
+          "seconds": 1.0957999997174284e-05
         }
       ]
     },
@@ -2325,6 +2551,8 @@
       "expected": "unsupported",
       "symbolic": {
         "status": "unsupported",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
         "reason": "Line 2: power requires a constant integer exponent between 0 and 16",
         "input_types": {
           "x": "int"
@@ -2347,10 +2575,13 @@
               "sequence_elements": 0
             }
           ],
+          "kernel_proofs": [
+            []
+          ],
           "loop_proofs": [
             []
           ],
-          "elapsed_seconds": 0.003732
+          "elapsed_seconds": 0.001163
         }
       },
       "random": []
@@ -2361,6 +2592,8 @@
       "expected": "equivalent",
       "symbolic": {
         "status": "equivalent",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
         "scope": "all inputs satisfying the constraint",
         "paths": [
           1,
@@ -2399,28 +2632,32 @@
               "sequence_elements": 0
             }
           ],
+          "kernel_proofs": [
+            [],
+            []
+          ],
           "loop_proofs": [
             [],
             []
           ],
-          "elapsed_seconds": 0.002168
+          "elapsed_seconds": 0.003655
         }
       },
       "random": [
         {
           "found": false,
-          "samples": 2184,
-          "seconds": 0.0021682500000004268
+          "samples": 3386,
+          "seconds": 0.0036559999999994375
         },
         {
           "found": false,
-          "samples": 2087,
-          "seconds": 0.0021682500000004268
+          "samples": 3548,
+          "seconds": 0.003655250000001331
         },
         {
           "found": false,
-          "samples": 2132,
-          "seconds": 0.0021686669999994024
+          "samples": 3566,
+          "seconds": 0.0036556250000003843
         }
       ]
     },
@@ -2430,6 +2667,8 @@
       "expected": "different",
       "symbolic": {
         "status": "different",
+        "observation": "return type/value or exception class; stdout and final file contents are not compared",
+        "file_environment": null,
         "inputs": {
           "x": -2
         },
@@ -2437,12 +2676,14 @@
           "kind": "return",
           "value": 3,
           "type": "int",
+          "value_schema": "int",
           "line": 7
         },
         "new": {
           "kind": "return",
           "value": -3,
           "type": "int",
+          "value_schema": "int",
           "line": 7
         },
         "replay": {
@@ -2451,6 +2692,9 @@
             "kind": "return",
             "value": 3,
             "type": "int",
+            "value_schema": "int",
+            "constraint_verified": true,
+            "input_domain_verified": true,
             "trace": [
               2,
               5,
@@ -2463,6 +2707,9 @@
             "kind": "return",
             "value": -3,
             "type": "int",
+            "value_schema": "int",
+            "constraint_verified": true,
+            "input_domain_verified": true,
             "trace": [
               2,
               5,
@@ -2510,28 +2757,32 @@
               "sequence_elements": 0
             }
           ],
+          "kernel_proofs": [
+            [],
+            []
+          ],
           "loop_proofs": [
             [],
             []
           ],
-          "elapsed_seconds": 0.082684
+          "elapsed_seconds": 0.120617
         }
       },
       "random": [
         {
           "found": true,
           "samples": 3,
-          "seconds": 1.5957999998761352e-05
+          "seconds": 2.225000000066757e-05
         },
         {
           "found": true,
           "samples": 1,
-          "seconds": 2.8329999999243682e-06
+          "seconds": 3.999999997006398e-06
         },
         {
           "found": true,
           "samples": 3,
-          "seconds": 6.791000000561098e-06
+          "seconds": 6.1669999951163845e-06
         }
       ]
     }
@@ -2540,7 +2791,7 @@
     {
       "fixture": "branch_merging",
       "mode": "all",
-      "seconds": 0.011501,
+      "seconds": 0.013101,
       "states": 23,
       "solver_checks": 23,
       "pruned": 0,
@@ -2555,7 +2806,7 @@
     {
       "fixture": "branch_merging",
       "mode": "no_merge",
-      "seconds": 0.41189,
+      "seconds": 0.358275,
       "states": 216,
       "solver_checks": 216,
       "pruned": 30,
@@ -2570,7 +2821,7 @@
     {
       "fixture": "branch_merging",
       "mode": "no_prune",
-      "seconds": 0.008136,
+      "seconds": 0.009085,
       "states": 23,
       "solver_checks": 0,
       "pruned": 0,
@@ -2585,7 +2836,7 @@
     {
       "fixture": "branch_merging",
       "mode": "no_summaries",
-      "seconds": 0.010498,
+      "seconds": 0.011551,
       "states": 23,
       "solver_checks": 23,
       "pruned": 0,
@@ -2600,7 +2851,7 @@
     {
       "fixture": "branch_merging",
       "mode": "baseline",
-      "seconds": 0.613004,
+      "seconds": 0.618824,
       "states": 510,
       "solver_checks": 0,
       "pruned": 0,
@@ -2615,7 +2866,7 @@
     {
       "fixture": "infeasible_pruning",
       "mode": "all",
-      "seconds": 0.009311,
+      "seconds": 0.010013,
       "states": 23,
       "solver_checks": 23,
       "pruned": 7,
@@ -2630,7 +2881,7 @@
     {
       "fixture": "infeasible_pruning",
       "mode": "no_merge",
-      "seconds": 0.0085,
+      "seconds": 0.009709,
       "states": 23,
       "solver_checks": 23,
       "pruned": 7,
@@ -2645,7 +2896,7 @@
     {
       "fixture": "infeasible_pruning",
       "mode": "no_prune",
-      "seconds": 0.007666,
+      "seconds": 0.008491,
       "states": 23,
       "solver_checks": 0,
       "pruned": 0,
@@ -2660,7 +2911,7 @@
     {
       "fixture": "infeasible_pruning",
       "mode": "no_summaries",
-      "seconds": 0.008261,
+      "seconds": 0.009171,
       "states": 23,
       "solver_checks": 23,
       "pruned": 7,
@@ -2675,7 +2926,7 @@
     {
       "fixture": "infeasible_pruning",
       "mode": "baseline",
-      "seconds": 0.594148,
+      "seconds": 0.616131,
       "states": 510,
       "solver_checks": 0,
       "pruned": 0,
@@ -2690,7 +2941,7 @@
     {
       "fixture": "summary_reuse",
       "mode": "all",
-      "seconds": 0.006407,
+      "seconds": 0.010319,
       "states": 2,
       "solver_checks": 2,
       "pruned": 0,
@@ -2705,7 +2956,7 @@
     {
       "fixture": "summary_reuse",
       "mode": "no_merge",
-      "seconds": 0.005991,
+      "seconds": 0.009711,
       "states": 2,
       "solver_checks": 2,
       "pruned": 0,
@@ -2720,7 +2971,7 @@
     {
       "fixture": "summary_reuse",
       "mode": "no_prune",
-      "seconds": 0.005809,
+      "seconds": 0.009796,
       "states": 2,
       "solver_checks": 0,
       "pruned": 0,
@@ -2735,7 +2986,7 @@
     {
       "fixture": "summary_reuse",
       "mode": "no_summaries",
-      "seconds": 0.010906,
+      "seconds": 0.014734,
       "states": 21,
       "solver_checks": 21,
       "pruned": 0,
@@ -2750,7 +3001,7 @@
     {
       "fixture": "summary_reuse",
       "mode": "baseline",
-      "seconds": 0.009738,
+      "seconds": 0.013017,
       "states": 21,
       "solver_checks": 0,
       "pruned": 0,
@@ -2765,7 +3016,7 @@
     {
       "fixture": "unbounded_loop",
       "mode": "all",
-      "seconds": 0.007629,
+      "seconds": 0.00854,
       "states": 8,
       "solver_checks": 8,
       "pruned": 0,
@@ -2781,7 +3032,7 @@
     {
       "fixture": "unbounded_loop",
       "mode": "no_accelerate",
-      "seconds": 0.002891,
+      "seconds": 0.003552,
       "states": 4,
       "solver_checks": 6,
       "pruned": 0,

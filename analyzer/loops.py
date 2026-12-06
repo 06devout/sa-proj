@@ -27,7 +27,7 @@ def _assignments(body):
         targets = statement.targets if isinstance(statement, ast.Assign) else [statement.target]
         if len(targets) != 1 or not isinstance(targets[0], ast.Name) or statement.value is None:
             return None
-        if any(isinstance(node, ast.Call) for node in ast.walk(statement.value)):
+        if any(isinstance(node, (ast.Call, ast.BitXor)) for node in ast.walk(statement.value)):
             return None
         names.add(targets[0].id)
     return names
@@ -58,6 +58,8 @@ def _trip_count(start, stop, step, operator):
 
 def summarize(executor, node, initial):
     """Return an exact summary only after all induction obligations are UNSAT."""
+    if any(not isinstance(value, z3.ExprRef) for value in initial.env.values()):
+        return None
     changed = _assignments(node.body)
     if changed is None:
         return None
