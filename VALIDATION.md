@@ -19,7 +19,7 @@
 | 资源限制与未完成状态 | `Options`、API 状态分类 | 状态/路径对预算、循环上限、求解与复核超时 |
 | 真实来源评估 | `benchmarks/` | 4 个固定上游函数、哈希和函数体 AST 核对 |
 | 对照与消融实验 | `scripts/run_benchmarks.py` | 26 案例、17 消融运行、同预算随机基线 |
-| 人类可读报告 | `REPORT.md` | 覆盖算法、语义、证据、结果和局限 |
+| 人类可读报告 | `README.md` | 覆盖算法、语义、证据、结果和局限 |
 | 一键复现 | `scripts/verify.py` | `results/verification.json` |
 | CI 配置 | `.github/workflows/ci.yml` | 本地同命令已执行；远程尚待仓库推送后执行 |
 
